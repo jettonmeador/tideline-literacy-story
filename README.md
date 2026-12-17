@@ -1,2 +1,40 @@
-# tideline-literacy-story
-Interactive data story on world literacy (sample, Tideline Learning Studio)
+# Two centuries of learning to read
+
+An interactive data story about the share of the world's adults who can read, from 1820 to the latest year in the data. Made by Tideline Learning Studio for teacher professional development and high school world history classes.
+
+Open `index.html` in a browser. No build step or server needed.
+
+## The story
+
+One line chart stays on screen while 5 steps scroll past:
+
+1. **The starting point.** The 1820 world value as a big number.
+2. **The 1800s.** The world line draws itself forward to 1900.
+3. **The 1900s to today.** The line continues to 2016, with 3 notes at turning points.
+4. **Different starting lines.** Russia (highlighted) against Sweden, the United Kingdom and Haiti.
+5. **Explore.** Learners search for and pick up to 3 countries.
+
+Every chart state has a one-sentence summary (also announced to screen readers) and a Show table button.
+
+## Files
+
+| File | What it is |
+| --- | --- |
+| `index.html`, `story.css`, `story.js` | The page. Plain SVG and JavaScript, no libraries. |
+| `data/` | The CSV, the raw Our World in Data files and a note on source and license. See `data/README.md`. |
+| `docs/number-sources.md` | Every number shown on the page and the CSV line it comes from. Generated. |
+| `tokens.css`, `components.css`, `CLAUDE.md`, `scripts/check.cjs`, `assets/`, favicons | Copied from the Tideline brand kit. |
+
+## Scripts
+
+```bash
+node scripts/build-data.cjs        # rebuild data/literacy.csv and data/literacy.js from data/raw/
+node scripts/check.cjs index.html  # Tideline brand check: contrast, controls, phone width, tokens
+node scripts/verify-numbers.cjs    # every number on the page matches the CSV; writes docs/number-sources.md
+```
+
+The checks need Playwright and Chromium.
+
+## Data and license
+
+Data: Our World in Data, licensed under CC BY 4.0. See `data/README.md` for sources, cautions and how the CSV was built.

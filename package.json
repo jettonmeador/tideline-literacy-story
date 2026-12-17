@@ -1,0 +1,14 @@
+{
+  "name": "tideline-literacy-story",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Two centuries of learning to read: an interactive data story (Tideline Learning Studio)",
+  "scripts": {
+    "data": "node scripts/build-data.cjs",
+    "check": "node scripts/check.cjs index.html",
+    "verify": "node scripts/verify-numbers.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two centuries of learning to read · Tideline Learning Studio</title>
+<meta name="description" content="An interactive data story about the share of the world's adults who can read, from 1820 on. For teacher professional development and high school world history.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="story.css">
+</head>
+<body class="tl-base">
+<a class="skip-link" href="#explore">Skip to explore mode</a>
+
+<header class="tl-nav">
+  <div class="tl-nav__inner">
+    <a class="tl-nav__brand" href="#top"><img src="assets/logo-lockup.svg" alt="Tideline Learning Studio" width="210" height="64"></a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="intro" aria-labelledby="title">
+    <span class="tl-label">Data story · World history</span>
+    <h1 id="title" class="tl-h1">Two centuries of <em>learning to read</em></h1>
+    <hr class="tl-accent-rule">
+    <p class="tl-lead">Not long ago, most adults in the world couldn’t read. Scroll to see how that changed, then explore any country yourself.</p>
+    <p class="tl-small intro__note">Each figure is the share of adults (age 15 and over) who can read and write. Data: Our World in Data, CC BY 4.0. <a href="#about">About the data</a></p>
+  </section>
+
+  <div class="story" id="story">
+    <figure class="story__figure" aria-labelledby="chart-title">
+      <div class="chart-head">
+        <h2 id="chart-title" class="chart-head__title">Share of adults who can read and write</h2>
+        <button type="button" class="tl-btn tl-btn--secondary tl-btn--sm" id="table-toggle" aria-expanded="false" aria-controls="table-panel">Show table</button>
+      </div>
+      <div class="chart" id="chart">
+        <svg id="chart-svg" aria-hidden="true" focusable="false"></svg>
+      </div>
+      <figcaption class="chart-summary" id="chart-summary" aria-live="polite">In <span class="num" data-year-of="World|1820">1820</span>, an estimated <span class="num" data-entity="World" data-year="1820">12</span>% of the world’s adults could read and write.</figcaption>
+      <div class="table-panel" id="table-panel" hidden>
+        <table class="data-table" id="data-table"></table>
+      </div>
+    </figure>
+
+    <div class="story__steps">
+      <section class="step" data-step="1" aria-labelledby="s1-h">
+        <div class="tl-card step__card">
+          <span class="tl-label">Step 1 of 5 · The starting point</span>
+          <h2 id="s1-h" class="tl-card__title">Reading was rare</h2>
+          <p class="big-number" aria-hidden="true"><span class="num" data-entity="World" data-year="1820">12</span>%</p>
+          <p>In <span class="num" data-year-of="World|1820">1820</span>, an estimated <span class="num" data-entity="World" data-year="1820">12</span>% of the world’s adults could read and write. Most people lived their whole lives without reading a book, a letter or a sign.</p>
+        </div>
+      </section>
+
+      <section class="step" data-step="2" aria-labelledby="s2-h">
+        <div class="tl-card step__card">
+          <span class="tl-label">Step 2 of 5 · The 1800s</span>
+          <h2 id="s2-h" class="tl-card__title">A slow climb</h2>
+          <p class="big-number" aria-hidden="true"><span class="num" data-entity="World" data-year="1900">21</span>%</p>
+          <p>The world share reached <span class="num" data-entity="World" data-year="1870">19</span>% by <span class="num" data-year-of="World|1870">1870</span> and <span class="num" data-entity="World" data-year="1900">21</span>% by <span class="num" data-year-of="World|1900">1900</span>. Schooling was spreading in parts of Europe and North America, but most of the world was still left out.</p>
+          <p class="tl-small">A dashed line means the estimates are far apart in time. There are no world estimates between <span class="num" data-year-of="World|1820">1820</span> and <span class="num" data-year-of="World|1870">1870</span>.</p>
+        </div>
+      </section>
+
+      <section class="step" data-step="3" aria-labelledby="s3-h">
+        <div class="tl-card step__card">
+          <span class="tl-label">Step 3 of 5 · The 1900s to today</span>
+          <h2 id="s3-h" class="tl-card__title">The great acceleration</h2>
+          <p class="big-number" aria-hidden="true"><span class="num" data-entity="World" data-year="2016">86</span>%</p>
+          <p>Then the pace picked up. By <span class="num" data-year-of="World|2016">2016</span>, <span class="num" data-entity="World" data-year="2016">86</span>% of the world’s adults could read. Look for three turning points on the chart:</p>
+          <ul class="turns">
+            <li><strong>A pause.</strong> Between <span class="num" data-year-of="World|1920">1920</span> and <span class="num" data-year-of="World|1930">1930</span> the line barely moves, from <span class="num" data-entity="World" data-year="1920">32</span>% to <span class="num" data-entity="World" data-year="1930">33</span>%.</li>
+            <li><strong>A majority.</strong> By <span class="num" data-year-of="World|1950">1950</span>, <span class="num" data-entity="World" data-year="1950">56</span>% of adults could read: more than half, for the first time in this series. The sources change in <span class="num" data-year-of="World|1950">1950</span>, so part of this jump may come from different counting methods.</li>
+            <li><strong>Slowing near the top.</strong> From <span class="num" data-entity="World" data-year="2000">82</span>% in <span class="num" data-year-of="World|2000">2000</span>, gains get smaller as the share rises.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="step" data-step="4" aria-labelledby="s4-h">
+        <div class="tl-card step__card">
+          <span class="tl-label">Step 4 of 5 · Different starting lines</span>
+          <h2 id="s4-h" class="tl-card__title">Where you started mattered, but it didn’t decide everything</h2>
+          <p class="big-number" aria-hidden="true"><span class="num" data-entity="Russia" data-year="1820">8</span>% <span class="big-number__to">to</span> <span class="num" data-entity="Russia" data-year="2015" data-dp="1">99.7</span>%</p>
+          <p>In <span class="num" data-year-of="Sweden|1820">1820</span>, Sweden was already at <span class="num" data-entity="Sweden" data-year="1820">75</span>% and the United Kingdom at <span class="num" data-entity="United Kingdom" data-year="1820">53</span>%. <strong>Russia</strong> was at <span class="num" data-entity="Russia" data-year="1820">8</span>%, yet by <span class="num" data-year-of="Russia|2015">2015</span> it had reached <span class="num" data-entity="Russia" data-year="2015" data-dp="1">99.7</span>%.</p>
+          <p>Haiti was also at <span class="num" data-entity="Haiti" data-year="1900">8</span>% in <span class="num" data-year-of="Haiti|1900">1900</span>. Its climb came later and is still going: <span class="num" data-entity="Haiti" data-year="2015">61</span>% in <span class="num" data-year-of="Haiti|2015">2015</span>.</p>
+          <p class="tl-small">Russia, Sweden and the United Kingdom have no estimates for most of the 1900s, so their lines are dashed across that gap.</p>
+        </div>
+      </section>
+
+      <section class="step step--explore" data-step="5" id="explore" aria-labelledby="s5-h" tabindex="-1">
+        <div class="tl-card tl-card--accent step__card">
+          <span class="tl-label">Step 5 of 5 · Your turn</span>
+          <h2 id="s5-h" class="tl-card__title">Explore any country</h2>
+          <p>Pick up to 3 countries to compare with the world line. The first one you pick is highlighted. You can change that below.</p>
+
+          <div class="picked" id="picked-wrap">
+            <h3 class="picked__title" id="picked-h">On the chart</h3>
+            <ul class="picked__list" id="picked" aria-labelledby="picked-h"></ul>
+            <p class="tl-small picked__empty" id="picked-empty" hidden>No countries picked yet. The chart shows the world line only.</p>
+          </div>
+
+          <div class="tl-field picker">
+            <label class="tl-label-text" for="country-search">Search countries</label>
+            <p class="tl-hint" id="search-hint">Type to filter the list, then check a box to add a country.</p>
+            <input class="tl-input" type="search" id="country-search" autocomplete="off" aria-describedby="search-hint picker-status" aria-controls="country-list">
+          </div>
+          <p class="tl-small picker__status" id="picker-status" aria-live="polite"></p>
+          <fieldset class="picker__fieldset">
+            <legend class="visually-hidden">Countries</legend>
+            <ul class="picker__list" id="country-list"></ul>
+          </fieldset>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="after" id="about" aria-labelledby="about-h">
+    <div class="after__grid">
+      <div>
+        <h2 id="about-h" class="tl-h3">About the data</h2>
+        <p>The world line is Our World in Data’s <em>Global literacy since 1800</em> series. It is based on OECD (2014) <em>How Was Life?</em> for <span class="num" data-year-of="World|1820">1820</span> to <span class="num" data-year-of="World|1940">1940</span>, and UNESCO reports and statistics from <span class="num" data-year-of="World|1950">1950</span> on.</p>
+        <p>Country lines come from Our World in Data’s <em>Cross-country literacy rates</em> dataset, which combines the World Bank (UNESCO Institute for Statistics), the CIA World Factbook, Broadberry and O’Rourke (2010), the US National Center for Education Statistics and the Oxford Latin American Economic History Database.</p>
+        <p>Sources don’t always agree with each other, so treat small year-to-year changes with care. Dots mark each estimate. Dashed lines join estimates that are more than 20 years apart. Figures in the text are rounded to whole percentages unless shown with a decimal; tables show one decimal place.</p>
+        <p class="tl-small">Data: Our World in Data, <a href="https://ourworldindata.org/literacy">Literacy</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Downloaded from Our World in Data’s public <a href="https://github.com/owid/owid-datasets">owid-datasets</a> repository on GitHub. <a href="data/literacy.csv">Download the CSV used on this page</a>.</p>
+      </div>
+      <div>
+        <aside class="tl-callout tl-callout--tip" aria-labelledby="talk-h">
+          <span class="tl-callout__title" id="talk-h">Talk about it</span>
+          <ol class="talk">
+            <li>What might explain the pause between <span class="num" data-year-of="World|1920">1920</span> and <span class="num" data-year-of="World|1930">1930</span>? What else was happening in the world?</li>
+            <li>Russia and Haiti both started near <span class="num" data-entity="Russia" data-year="1820">8</span>%. What could make one country’s climb faster than another’s?</li>
+            <li>How would you check whether a sudden jump on the chart is real or a change in how people were counted?</li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p class="tl-fine">A Tideline Learning Studio data story. Data: Our World in Data (CC BY 4.0).</p>
+</footer>
+
+<script src="data/literacy.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

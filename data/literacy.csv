@@ -1,0 +1,1283 @@
+entity,year,literacy_rate_pct,series,source_file
+World,1820,12.04668918,world,owid-global-literacy-since-1800.csv
+World,1870,18.74055449,world,owid-global-literacy-since-1800.csv
+World,1880,19.6284556,world,owid-global-literacy-since-1800.csv
+World,1890,20.5163567,world,owid-global-literacy-since-1800.csv
+World,1900,21.40425781,world,owid-global-literacy-since-1800.csv
+World,1910,26.44560193,world,owid-global-literacy-since-1800.csv
+World,1920,31.62316322,world,owid-global-literacy-since-1800.csv
+World,1930,32.52762946,world,owid-global-literacy-since-1800.csv
+World,1940,41.87922436,world,owid-global-literacy-since-1800.csv
+World,1950,56,world,owid-global-literacy-since-1800.csv
+World,1960,60.7,world,owid-global-literacy-since-1800.csv
+World,1970,65.8,world,owid-global-literacy-since-1800.csv
+World,1980,70,world,owid-global-literacy-since-1800.csv
+World,1990,75.7,world,owid-global-literacy-since-1800.csv
+World,2000,81.9,world,owid-global-literacy-since-1800.csv
+World,2012,85.36389,world,owid-global-literacy-since-1800.csv
+World,2013,85.49051,world,owid-global-literacy-since-1800.csv
+World,2014,85.80934,world,owid-global-literacy-since-1800.csv
+World,2015,86.01721,world,owid-global-literacy-since-1800.csv
+World,2016,86.24776,world,owid-global-literacy-since-1800.csv
+Afghanistan,1979,18.157681,country,owid-cross-country-literacy-rates.csv
+Afghanistan,2011,31.741119,country,owid-cross-country-literacy-rates.csv
+Afghanistan,2015,38.168041,country,owid-cross-country-literacy-rates.csv
+Albania,2001,98.712982,country,owid-cross-country-literacy-rates.csv
+Albania,2008,95.938637,country,owid-cross-country-literacy-rates.csv
+Albania,2011,96.845299,country,owid-cross-country-literacy-rates.csv
+Albania,2012,97.246971,country,owid-cross-country-literacy-rates.csv
+Albania,2015,97.553902,country,owid-cross-country-literacy-rates.csv
+Algeria,1987,49.630878,country,owid-cross-country-literacy-rates.csv
+Algeria,2002,69.873497,country,owid-cross-country-literacy-rates.csv
+Algeria,2006,72.648682,country,owid-cross-country-literacy-rates.csv
+Algeria,2008,75.136047,country,owid-cross-country-literacy-rates.csv
+Algeria,2015,79.608398,country,owid-cross-country-literacy-rates.csv
+American Samoa,1980,97.344162,country,owid-cross-country-literacy-rates.csv
+Andorra,2011,100,country,owid-cross-country-literacy-rates.csv
+Angola,2001,67.405418,country,owid-cross-country-literacy-rates.csv
+Angola,2014,70.991089,country,owid-cross-country-literacy-rates.csv
+Angola,2015,71.164162,country,owid-cross-country-literacy-rates.csv
+Anguilla,1984,95,country,owid-cross-country-literacy-rates.csv
+Antigua and Barbuda,2001,98.949997,country,owid-cross-country-literacy-rates.csv
+Antigua and Barbuda,2014,98.949997,country,owid-cross-country-literacy-rates.csv
+Argentina,1900,51.299999,country,owid-cross-country-literacy-rates.csv
+Argentina,1910,60.400002,country,owid-cross-country-literacy-rates.csv
+Argentina,1920,68.199997,country,owid-cross-country-literacy-rates.csv
+Argentina,1930,74.900002,country,owid-cross-country-literacy-rates.csv
+Argentina,1940,81.699997,country,owid-cross-country-literacy-rates.csv
+Argentina,1950,87.599998,country,owid-cross-country-literacy-rates.csv
+Argentina,1960,91.400002,country,owid-cross-country-literacy-rates.csv
+Argentina,1970,93,country,owid-cross-country-literacy-rates.csv
+Argentina,1979,94.199997,country,owid-cross-country-literacy-rates.csv
+Argentina,1980,93.912857,country,owid-cross-country-literacy-rates.csv
+Argentina,1991,96.128197,country,owid-cross-country-literacy-rates.csv
+Argentina,2001,97.193314,country,owid-cross-country-literacy-rates.csv
+Argentina,2014,98.034019,country,owid-cross-country-literacy-rates.csv
+Argentina,2015,98.089973,country,owid-cross-country-literacy-rates.csv
+Armenia,1989,98.751961,country,owid-cross-country-literacy-rates.csv
+Armenia,2001,99.400162,country,owid-cross-country-literacy-rates.csv
+Armenia,2011,99.744408,country,owid-cross-country-literacy-rates.csv
+Armenia,2015,99.768417,country,owid-cross-country-literacy-rates.csv
+Aruba,2000,97.291252,country,owid-cross-country-literacy-rates.csv
+Aruba,2010,96.822639,country,owid-cross-country-literacy-rates.csv
+Aruba,2015,97.5242,country,owid-cross-country-literacy-rates.csv
+Australia,2003,99,country,owid-cross-country-literacy-rates.csv
+Austria,2011,98,country,owid-cross-country-literacy-rates.csv
+Azerbaijan,1999,98.791801,country,owid-cross-country-literacy-rates.csv
+Azerbaijan,2007,99.601913,country,owid-cross-country-literacy-rates.csv
+Azerbaijan,2009,99.759842,country,owid-cross-country-literacy-rates.csv
+Azerbaijan,2010,99.771141,country,owid-cross-country-literacy-rates.csv
+Azerbaijan,2011,99.778633,country,owid-cross-country-literacy-rates.csv
+Azerbaijan,2012,99.775772,country,owid-cross-country-literacy-rates.csv
+Azerbaijan,2013,99.78936,country,owid-cross-country-literacy-rates.csv
+Azerbaijan,2014,99.788986,country,owid-cross-country-literacy-rates.csv
+Azerbaijan,2015,99.80526,country,owid-cross-country-literacy-rates.csv
+Bahamas,2003,95.599998,country,owid-cross-country-literacy-rates.csv
+Bahrain,1981,69.75351,country,owid-cross-country-literacy-rates.csv
+Bahrain,1991,84.013832,country,owid-cross-country-literacy-rates.csv
+Bahrain,2001,86.548737,country,owid-cross-country-literacy-rates.csv
+Bahrain,2010,94.556793,country,owid-cross-country-literacy-rates.csv
+Bahrain,2015,95.717262,country,owid-cross-country-literacy-rates.csv
+Bangladesh,1981,29.22723,country,owid-cross-country-literacy-rates.csv
+Bangladesh,1991,35.319302,country,owid-cross-country-literacy-rates.csv
+Bangladesh,2001,47.4855,country,owid-cross-country-literacy-rates.csv
+Bangladesh,2014,60.575218,country,owid-cross-country-literacy-rates.csv
+Bangladesh,2015,61.493832,country,owid-cross-country-literacy-rates.csv
+Barbados,1970,99.268082,country,owid-cross-country-literacy-rates.csv
+Barbados,2002,99.699997,country,owid-cross-country-literacy-rates.csv
+Belarus,1989,97.883369,country,owid-cross-country-literacy-rates.csv
+Belarus,1999,99.590729,country,owid-cross-country-literacy-rates.csv
+Belarus,2009,99.617058,country,owid-cross-country-literacy-rates.csv
+Belarus,2015,99.722038,country,owid-cross-country-literacy-rates.csv
+Belgium,2003,99,country,owid-cross-country-literacy-rates.csv
+Belize,1991,70.298424,country,owid-cross-country-literacy-rates.csv
+Belize,2015,82.776817,country,owid-cross-country-literacy-rates.csv
+Benin,1979,16.48279,country,owid-cross-country-literacy-rates.csv
+Benin,1992,27.245251,country,owid-cross-country-literacy-rates.csv
+Benin,2002,34.657848,country,owid-cross-country-literacy-rates.csv
+Benin,2006,28.70211,country,owid-cross-country-literacy-rates.csv
+Benin,2015,38.44714,country,owid-cross-country-literacy-rates.csv
+Bermuda,2005,98,country,owid-cross-country-literacy-rates.csv
+Bhutan,2005,52.81469,country,owid-cross-country-literacy-rates.csv
+Bhutan,2012,57.0336,country,owid-cross-country-literacy-rates.csv
+Bhutan,2015,63.906818,country,owid-cross-country-literacy-rates.csv
+Bolivia,1900,18,country,owid-cross-country-literacy-rates.csv
+Bolivia,1910,20,country,owid-cross-country-literacy-rates.csv
+Bolivia,1920,22,country,owid-cross-country-literacy-rates.csv
+Bolivia,1930,25,country,owid-cross-country-literacy-rates.csv
+Bolivia,1940,28,country,owid-cross-country-literacy-rates.csv
+Bolivia,1950,32,country,owid-cross-country-literacy-rates.csv
+Bolivia,1960,44,country,owid-cross-country-literacy-rates.csv
+Bolivia,1970,58,country,owid-cross-country-literacy-rates.csv
+Bolivia,1971,59,country,owid-cross-country-literacy-rates.csv
+Bolivia,1972,60,country,owid-cross-country-literacy-rates.csv
+Bolivia,1973,61,country,owid-cross-country-literacy-rates.csv
+Bolivia,1974,62,country,owid-cross-country-literacy-rates.csv
+Bolivia,1975,63,country,owid-cross-country-literacy-rates.csv
+Bolivia,1976,63.208149,country,owid-cross-country-literacy-rates.csv
+Bolivia,1992,79.991768,country,owid-cross-country-literacy-rates.csv
+Bolivia,2001,86.723671,country,owid-cross-country-literacy-rates.csv
+Bolivia,2007,90.743469,country,owid-cross-country-literacy-rates.csv
+Bolivia,2008,90.698112,country,owid-cross-country-literacy-rates.csv
+Bolivia,2009,91.167831,country,owid-cross-country-literacy-rates.csv
+Bolivia,2011,92.226151,country,owid-cross-country-literacy-rates.csv
+Bolivia,2012,94.460571,country,owid-cross-country-literacy-rates.csv
+Bolivia,2015,95.141922,country,owid-cross-country-literacy-rates.csv
+Bosnia and Herzegovina,1991,87.82251,country,owid-cross-country-literacy-rates.csv
+Bosnia and Herzegovina,2000,96.663101,country,owid-cross-country-literacy-rates.csv
+Bosnia and Herzegovina,2014,98.377647,country,owid-cross-country-literacy-rates.csv
+Bosnia and Herzegovina,2015,98.485764,country,owid-cross-country-literacy-rates.csv
+Botswana,1991,68.58091,country,owid-cross-country-literacy-rates.csv
+Botswana,2003,81.188713,country,owid-cross-country-literacy-rates.csv
+Botswana,2014,87.707512,country,owid-cross-country-literacy-rates.csv
+Botswana,2015,88.224411,country,owid-cross-country-literacy-rates.csv
+Brazil,1900,35,country,owid-cross-country-literacy-rates.csv
+Brazil,1910,35,country,owid-cross-country-literacy-rates.csv
+Brazil,1920,35,country,owid-cross-country-literacy-rates.csv
+Brazil,1930,39,country,owid-cross-country-literacy-rates.csv
+Brazil,1940,44,country,owid-cross-country-literacy-rates.csv
+Brazil,1950,49,country,owid-cross-country-literacy-rates.csv
+Brazil,1960,60,country,owid-cross-country-literacy-rates.csv
+Brazil,1970,68,country,owid-cross-country-literacy-rates.csv
+Brazil,1979,75,country,owid-cross-country-literacy-rates.csv
+Brazil,1980,74.586731,country,owid-cross-country-literacy-rates.csv
+Brazil,2000,86.367882,country,owid-cross-country-literacy-rates.csv
+Brazil,2004,88.616241,country,owid-cross-country-literacy-rates.csv
+Brazil,2006,89.615227,country,owid-cross-country-literacy-rates.csv
+Brazil,2007,90.009369,country,owid-cross-country-literacy-rates.csv
+Brazil,2008,90.036621,country,owid-cross-country-literacy-rates.csv
+Brazil,2009,90.29821,country,owid-cross-country-literacy-rates.csv
+Brazil,2010,90.379181,country,owid-cross-country-literacy-rates.csv
+Brazil,2011,91.41124,country,owid-cross-country-literacy-rates.csv
+Brazil,2012,91.337852,country,owid-cross-country-literacy-rates.csv
+Brazil,2013,91.484238,country,owid-cross-country-literacy-rates.csv
+Brazil,2015,92.586807,country,owid-cross-country-literacy-rates.csv
+British Virgin Islands,1991,97.800003,country,owid-cross-country-literacy-rates.csv
+Brunei,1981,77.834213,country,owid-cross-country-literacy-rates.csv
+Brunei,1991,87.804176,country,owid-cross-country-literacy-rates.csv
+Brunei,2001,92.671127,country,owid-cross-country-literacy-rates.csv
+Brunei,2011,96.085564,country,owid-cross-country-literacy-rates.csv
+Brunei,2015,96.656532,country,owid-cross-country-literacy-rates.csv
+Bulgaria,2001,98.20356,country,owid-cross-country-literacy-rates.csv
+Bulgaria,2011,98.352448,country,owid-cross-country-literacy-rates.csv
+Bulgaria,2015,98.38858,country,owid-cross-country-literacy-rates.csv
+Burkina Faso,1975,8.6851501,country,owid-cross-country-literacy-rates.csv
+Burkina Faso,1991,13.56923,country,owid-cross-country-literacy-rates.csv
+Burkina Faso,1996,12.84817,country,owid-cross-country-literacy-rates.csv
+Burkina Faso,2003,21.82292,country,owid-cross-country-literacy-rates.csv
+Burkina Faso,2005,23.55372,country,owid-cross-country-literacy-rates.csv
+Burkina Faso,2006,22.47258,country,owid-cross-country-literacy-rates.csv
+Burkina Faso,2007,28.72921,country,owid-cross-country-literacy-rates.csv
+Burkina Faso,2014,34.599411,country,owid-cross-country-literacy-rates.csv
+Burkina Faso,2015,37.7467,country,owid-cross-country-literacy-rates.csv
+Burundi,1979,22.508551,country,owid-cross-country-literacy-rates.csv
+Burundi,1990,37.38472,country,owid-cross-country-literacy-rates.csv
+Burundi,2000,59.303619,country,owid-cross-country-literacy-rates.csv
+Burundi,2008,86.947868,country,owid-cross-country-literacy-rates.csv
+Burundi,2015,85.496094,country,owid-cross-country-literacy-rates.csv
+Cambodia,1998,67.33503,country,owid-cross-country-literacy-rates.csv
+Cambodia,2004,73.609947,country,owid-cross-country-literacy-rates.csv
+Cambodia,2008,77.58654,country,owid-cross-country-literacy-rates.csv
+Cambodia,2009,73.900032,country,owid-cross-country-literacy-rates.csv
+Cambodia,2015,78.34594,country,owid-cross-country-literacy-rates.csv
+Cameroon,1976,41.216209,country,owid-cross-country-literacy-rates.csv
+Cameroon,2000,68.409157,country,owid-cross-country-literacy-rates.csv
+Cameroon,2007,70.679939,country,owid-cross-country-literacy-rates.csv
+Cameroon,2010,71.290512,country,owid-cross-country-literacy-rates.csv
+Cameroon,2015,74.98558,country,owid-cross-country-literacy-rates.csv
+Canada,2003,99,country,owid-cross-country-literacy-rates.csv
+Cape Verde,1990,62.79686,country,owid-cross-country-literacy-rates.csv
+Cape Verde,2004,80.019722,country,owid-cross-country-literacy-rates.csv
+Cape Verde,2012,85.327789,country,owid-cross-country-literacy-rates.csv
+Cape Verde,2015,88.465424,country,owid-cross-country-literacy-rates.csv
+Cayman Islands,2007,98.867821,country,owid-cross-country-literacy-rates.csv
+Central African Republic,1975,18.23617,country,owid-cross-country-literacy-rates.csv
+Central African Republic,1988,33.62442,country,owid-cross-country-literacy-rates.csv
+Central African Republic,2000,50.645168,country,owid-cross-country-literacy-rates.csv
+Central African Republic,2010,36.752609,country,owid-cross-country-literacy-rates.csv
+Central African Republic,2015,36.752609,country,owid-cross-country-literacy-rates.csv
+Chad,1993,10.89465,country,owid-cross-country-literacy-rates.csv
+Chad,2000,25.654209,country,owid-cross-country-literacy-rates.csv
+Chad,2004,28.38143,country,owid-cross-country-literacy-rates.csv
+Chad,2014,39.049671,country,owid-cross-country-literacy-rates.csv
+Chad,2015,40.018242,country,owid-cross-country-literacy-rates.csv
+Chile,1900,43,country,owid-cross-country-literacy-rates.csv
+Chile,1910,53,country,owid-cross-country-literacy-rates.csv
+Chile,1920,63,country,owid-cross-country-literacy-rates.csv
+Chile,1930,75,country,owid-cross-country-literacy-rates.csv
+Chile,1940,73,country,owid-cross-country-literacy-rates.csv
+Chile,1950,79,country,owid-cross-country-literacy-rates.csv
+Chile,1960,84,country,owid-cross-country-literacy-rates.csv
+Chile,1970,88,country,owid-cross-country-literacy-rates.csv
+Chile,1979,91,country,owid-cross-country-literacy-rates.csv
+Chile,1980,92,country,owid-cross-country-literacy-rates.csv
+Chile,1982,91.128403,country,owid-cross-country-literacy-rates.csv
+Chile,1992,94.291138,country,owid-cross-country-literacy-rates.csv
+Chile,2002,95.716621,country,owid-cross-country-literacy-rates.csv
+Chile,2008,98.64901,country,owid-cross-country-literacy-rates.csv
+Chile,2009,98.55368,country,owid-cross-country-literacy-rates.csv
+Chile,2011,96.703011,country,owid-cross-country-literacy-rates.csv
+Chile,2013,96.270683,country,owid-cross-country-literacy-rates.csv
+Chile,2015,96.627548,country,owid-cross-country-literacy-rates.csv
+China,1982,65.505089,country,owid-cross-country-literacy-rates.csv
+China,1990,77.785057,country,owid-cross-country-literacy-rates.csv
+China,2000,90.920212,country,owid-cross-country-literacy-rates.csv
+China,2010,95.124481,country,owid-cross-country-literacy-rates.csv
+China,2015,96.357452,country,owid-cross-country-literacy-rates.csv
+Colombia,1900,34,country,owid-cross-country-literacy-rates.csv
+Colombia,1910,39,country,owid-cross-country-literacy-rates.csv
+Colombia,1920,44,country,owid-cross-country-literacy-rates.csv
+Colombia,1930,52,country,owid-cross-country-literacy-rates.csv
+Colombia,1940,57,country,owid-cross-country-literacy-rates.csv
+Colombia,1950,62,country,owid-cross-country-literacy-rates.csv
+Colombia,1960,70,country,owid-cross-country-literacy-rates.csv
+Colombia,1970,78,country,owid-cross-country-literacy-rates.csv
+Colombia,1971,79,country,owid-cross-country-literacy-rates.csv
+Colombia,1972,79,country,owid-cross-country-literacy-rates.csv
+Colombia,1973,80,country,owid-cross-country-literacy-rates.csv
+Colombia,1974,81,country,owid-cross-country-literacy-rates.csv
+Colombia,1975,81,country,owid-cross-country-literacy-rates.csv
+Colombia,1976,82,country,owid-cross-country-literacy-rates.csv
+Colombia,1977,82,country,owid-cross-country-literacy-rates.csv
+Colombia,1978,83,country,owid-cross-country-literacy-rates.csv
+Colombia,1979,84,country,owid-cross-country-literacy-rates.csv
+Colombia,1980,84,country,owid-cross-country-literacy-rates.csv
+Colombia,1981,85,country,owid-cross-country-literacy-rates.csv
+Colombia,1993,91.063087,country,owid-cross-country-literacy-rates.csv
+Colombia,1996,91.207161,country,owid-cross-country-literacy-rates.csv
+Colombia,2004,92.80378,country,owid-cross-country-literacy-rates.csv
+Colombia,2005,92.848663,country,owid-cross-country-literacy-rates.csv
+Colombia,2006,92.299683,country,owid-cross-country-literacy-rates.csv
+Colombia,2007,92.651787,country,owid-cross-country-literacy-rates.csv
+Colombia,2008,93.378181,country,owid-cross-country-literacy-rates.csv
+Colombia,2009,93.24469,country,owid-cross-country-literacy-rates.csv
+Colombia,2010,93.37233,country,owid-cross-country-literacy-rates.csv
+Colombia,2011,93.580528,country,owid-cross-country-literacy-rates.csv
+Colombia,2014,94.183456,country,owid-cross-country-literacy-rates.csv
+Colombia,2015,94.577057,country,owid-cross-country-literacy-rates.csv
+Comoros,1980,47.919231,country,owid-cross-country-literacy-rates.csv
+Comoros,2000,68.489227,country,owid-cross-country-literacy-rates.csv
+Comoros,2014,77.573273,country,owid-cross-country-literacy-rates.csv
+Comoros,2015,78.13739,country,owid-cross-country-literacy-rates.csv
+Congo,2011,79.311172,country,owid-cross-country-literacy-rates.csv
+Congo,2015,79.311172,country,owid-cross-country-literacy-rates.csv
+Cook Islands,2011,95,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1900,36,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1910,46,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1920,57,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1930,67,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1940,73,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1950,79,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1960,83,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1970,88,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1971,89,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1972,89,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1973,89,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1974,90,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1975,90,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1976,90,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1977,91,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1978,91,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1979,91,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1980,92,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1981,92,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1982,92,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1983,92,country,owid-cross-country-literacy-rates.csv
+Costa Rica,1984,92.629044,country,owid-cross-country-literacy-rates.csv
+Costa Rica,2000,94.868187,country,owid-cross-country-literacy-rates.csv
+Costa Rica,2011,97.406578,country,owid-cross-country-literacy-rates.csv
+Costa Rica,2015,97.647247,country,owid-cross-country-literacy-rates.csv
+Cote d'Ivoire,1988,34.139278,country,owid-cross-country-literacy-rates.csv
+Cote d'Ivoire,1998,36.350239,country,owid-cross-country-literacy-rates.csv
+Cote d'Ivoire,2000,48.740761,country,owid-cross-country-literacy-rates.csv
+Cote d'Ivoire,2012,40.981628,country,owid-cross-country-literacy-rates.csv
+Cote d'Ivoire,2015,43.26532,country,owid-cross-country-literacy-rates.csv
+Croatia,1991,96.701553,country,owid-cross-country-literacy-rates.csv
+Croatia,2001,98.146683,country,owid-cross-country-literacy-rates.csv
+Croatia,2011,99.125359,country,owid-cross-country-literacy-rates.csv
+Croatia,2015,99.272591,country,owid-cross-country-literacy-rates.csv
+Cuba,1900,46,country,owid-cross-country-literacy-rates.csv
+Cuba,1910,57,country,owid-cross-country-literacy-rates.csv
+Cuba,1920,64,country,owid-cross-country-literacy-rates.csv
+Cuba,1930,71,country,owid-cross-country-literacy-rates.csv
+Cuba,1940,76,country,owid-cross-country-literacy-rates.csv
+Cuba,1950,78,country,owid-cross-country-literacy-rates.csv
+Cuba,1960,79,country,owid-cross-country-literacy-rates.csv
+Cuba,1970,89,country,owid-cross-country-literacy-rates.csv
+Cuba,1971,90,country,owid-cross-country-literacy-rates.csv
+Cuba,1972,90,country,owid-cross-country-literacy-rates.csv
+Cuba,1973,90,country,owid-cross-country-literacy-rates.csv
+Cuba,1974,91,country,owid-cross-country-literacy-rates.csv
+Cuba,1975,91,country,owid-cross-country-literacy-rates.csv
+Cuba,1976,91,country,owid-cross-country-literacy-rates.csv
+Cuba,1977,92,country,owid-cross-country-literacy-rates.csv
+Cuba,1978,92,country,owid-cross-country-literacy-rates.csv
+Cuba,1979,92,country,owid-cross-country-literacy-rates.csv
+Cuba,1980,93,country,owid-cross-country-literacy-rates.csv
+Cuba,1981,97.846649,country,owid-cross-country-literacy-rates.csv
+Cuba,2002,99.799072,country,owid-cross-country-literacy-rates.csv
+Cuba,2012,99.752533,country,owid-cross-country-literacy-rates.csv
+Cuba,2015,99.710716,country,owid-cross-country-literacy-rates.csv
+Cyprus,1992,94.362473,country,owid-cross-country-literacy-rates.csv
+Cyprus,2001,96.803627,country,owid-cross-country-literacy-rates.csv
+Cyprus,2011,98.678429,country,owid-cross-country-literacy-rates.csv
+Cyprus,2015,99.059776,country,owid-cross-country-literacy-rates.csv
+Czech Republic,2011,99,country,owid-cross-country-literacy-rates.csv
+Democratic Republic of Congo,2001,67.172989,country,owid-cross-country-literacy-rates.csv
+Democratic Republic of Congo,2007,61.205551,country,owid-cross-country-literacy-rates.csv
+Democratic Republic of Congo,2012,75.017189,country,owid-cross-country-literacy-rates.csv
+Democratic Republic of Congo,2015,77.221672,country,owid-cross-country-literacy-rates.csv
+Denmark,2003,99,country,owid-cross-country-literacy-rates.csv
+Djibouti,2003,67.900002,country,owid-cross-country-literacy-rates.csv
+Dominica,2003,94,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1920,29,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1930,26,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1940,30,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1950,43,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1960,64,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1970,67,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1971,68,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1972,68,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1973,69,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1974,70,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1975,70,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1976,71,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1977,72,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1978,73,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1979,73,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1980,74,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,1981,73.064568,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,2002,86.996468,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,2007,88.244461,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,2010,89.538727,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,2011,90.10627,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,2012,90.155182,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,2013,90.858147,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,2014,91.763771,country,owid-cross-country-literacy-rates.csv
+Dominican Republic,2015,92.465424,country,owid-cross-country-literacy-rates.csv
+Ecuador,1900,33,country,owid-cross-country-literacy-rates.csv
+Ecuador,1910,38,country,owid-cross-country-literacy-rates.csv
+Ecuador,1920,42,country,owid-cross-country-literacy-rates.csv
+Ecuador,1930,46,country,owid-cross-country-literacy-rates.csv
+Ecuador,1940,51,country,owid-cross-country-literacy-rates.csv
+Ecuador,1950,56,country,owid-cross-country-literacy-rates.csv
+Ecuador,1960,65,country,owid-cross-country-literacy-rates.csv
+Ecuador,1970,74,country,owid-cross-country-literacy-rates.csv
+Ecuador,1971,75,country,owid-cross-country-literacy-rates.csv
+Ecuador,1972,76,country,owid-cross-country-literacy-rates.csv
+Ecuador,1973,77,country,owid-cross-country-literacy-rates.csv
+Ecuador,1974,77,country,owid-cross-country-literacy-rates.csv
+Ecuador,1975,78,country,owid-cross-country-literacy-rates.csv
+Ecuador,1976,79,country,owid-cross-country-literacy-rates.csv
+Ecuador,1977,80,country,owid-cross-country-literacy-rates.csv
+Ecuador,1978,80,country,owid-cross-country-literacy-rates.csv
+Ecuador,1979,81,country,owid-cross-country-literacy-rates.csv
+Ecuador,1980,82,country,owid-cross-country-literacy-rates.csv
+Ecuador,1981,82,country,owid-cross-country-literacy-rates.csv
+Ecuador,1982,83.552689,country,owid-cross-country-literacy-rates.csv
+Ecuador,1990,88.298759,country,owid-cross-country-literacy-rates.csv
+Ecuador,2001,90.984032,country,owid-cross-country-literacy-rates.csv
+Ecuador,2007,84.192719,country,owid-cross-country-literacy-rates.csv
+Ecuador,2009,84.206963,country,owid-cross-country-literacy-rates.csv
+Ecuador,2010,91.854042,country,owid-cross-country-literacy-rates.csv
+Ecuador,2011,91.586899,country,owid-cross-country-literacy-rates.csv
+Ecuador,2012,92.064728,country,owid-cross-country-literacy-rates.csv
+Ecuador,2013,93.294632,country,owid-cross-country-literacy-rates.csv
+Ecuador,2014,94.222649,country,owid-cross-country-literacy-rates.csv
+Ecuador,2015,94.515472,country,owid-cross-country-literacy-rates.csv
+Egypt,1976,38.196758,country,owid-cross-country-literacy-rates.csv
+Egypt,1986,44.423988,country,owid-cross-country-literacy-rates.csv
+Egypt,1996,55.587002,country,owid-cross-country-literacy-rates.csv
+Egypt,2005,71.408859,country,owid-cross-country-literacy-rates.csv
+Egypt,2006,66.369911,country,owid-cross-country-literacy-rates.csv
+Egypt,2010,72.047852,country,owid-cross-country-literacy-rates.csv
+Egypt,2012,73.865593,country,owid-cross-country-literacy-rates.csv
+Egypt,2013,75.06073,country,owid-cross-country-literacy-rates.csv
+Egypt,2015,75.842621,country,owid-cross-country-literacy-rates.csv
+El Salvador,1900,26,country,owid-cross-country-literacy-rates.csv
+El Salvador,1910,27,country,owid-cross-country-literacy-rates.csv
+El Salvador,1920,27,country,owid-cross-country-literacy-rates.csv
+El Salvador,1930,28,country,owid-cross-country-literacy-rates.csv
+El Salvador,1940,35,country,owid-cross-country-literacy-rates.csv
+El Salvador,1950,42,country,owid-cross-country-literacy-rates.csv
+El Salvador,1960,48,country,owid-cross-country-literacy-rates.csv
+El Salvador,1970,58,country,owid-cross-country-literacy-rates.csv
+El Salvador,1971,59,country,owid-cross-country-literacy-rates.csv
+El Salvador,1972,60,country,owid-cross-country-literacy-rates.csv
+El Salvador,1973,61,country,owid-cross-country-literacy-rates.csv
+El Salvador,1974,61,country,owid-cross-country-literacy-rates.csv
+El Salvador,1975,62,country,owid-cross-country-literacy-rates.csv
+El Salvador,1992,74.143158,country,owid-cross-country-literacy-rates.csv
+El Salvador,2004,80.778358,country,owid-cross-country-literacy-rates.csv
+El Salvador,2006,83.559464,country,owid-cross-country-literacy-rates.csv
+El Salvador,2007,82.028633,country,owid-cross-country-literacy-rates.csv
+El Salvador,2008,83.951302,country,owid-cross-country-literacy-rates.csv
+El Salvador,2009,84.10289,country,owid-cross-country-literacy-rates.csv
+El Salvador,2010,84.492722,country,owid-cross-country-literacy-rates.csv
+El Salvador,2011,85.493988,country,owid-cross-country-literacy-rates.csv
+El Salvador,2013,86.767578,country,owid-cross-country-literacy-rates.csv
+El Salvador,2015,87.648216,country,owid-cross-country-literacy-rates.csv
+Equatorial Guinea,2000,88.308296,country,owid-cross-country-literacy-rates.csv
+Equatorial Guinea,2014,94.956741,country,owid-cross-country-literacy-rates.csv
+Equatorial Guinea,2015,95.195663,country,owid-cross-country-literacy-rates.csv
+Eritrea,2002,52.51395,country,owid-cross-country-literacy-rates.csv
+Eritrea,2014,72.790489,country,owid-cross-country-literacy-rates.csv
+Eritrea,2015,73.845253,country,owid-cross-country-literacy-rates.csv
+Estonia,1989,99.72644,country,owid-cross-country-literacy-rates.csv
+Estonia,2000,99.767197,country,owid-cross-country-literacy-rates.csv
+Estonia,2011,99.885788,country,owid-cross-country-literacy-rates.csv
+Estonia,2015,99.823509,country,owid-cross-country-literacy-rates.csv
+Ethiopia,1994,27.01136,country,owid-cross-country-literacy-rates.csv
+Ethiopia,2004,35.900002,country,owid-cross-country-literacy-rates.csv
+Ethiopia,2005,29.820339,country,owid-cross-country-literacy-rates.csv
+Ethiopia,2007,38.995979,country,owid-cross-country-literacy-rates.csv
+Ethiopia,2015,49.031521,country,owid-cross-country-literacy-rates.csv
+Fiji,2003,93.699997,country,owid-cross-country-literacy-rates.csv
+Finland,2000,100,country,owid-cross-country-literacy-rates.csv
+France,1820,38,country,owid-cross-country-literacy-rates.csv
+France,1870,69,country,owid-cross-country-literacy-rates.csv
+France,2003,99,country,owid-cross-country-literacy-rates.csv
+French Polynesia,1977,98,country,owid-cross-country-literacy-rates.csv
+Gabon,1993,72.233673,country,owid-cross-country-literacy-rates.csv
+Gabon,2004,81.84552,country,owid-cross-country-literacy-rates.csv
+Gabon,2012,82.283798,country,owid-cross-country-literacy-rates.csv
+Gabon,2015,83.237877,country,owid-cross-country-literacy-rates.csv
+Gambia,2000,36.81773,country,owid-cross-country-literacy-rates.csv
+Gambia,2014,54.387562,country,owid-cross-country-literacy-rates.csv
+Gambia,2015,55.572762,country,owid-cross-country-literacy-rates.csv
+Georgia,2002,99.652351,country,owid-cross-country-literacy-rates.csv
+Georgia,2014,99.752243,country,owid-cross-country-literacy-rates.csv
+Georgia,2015,99.759621,country,owid-cross-country-literacy-rates.csv
+Germany,2003,99,country,owid-cross-country-literacy-rates.csv
+Ghana,2000,57.897469,country,owid-cross-country-literacy-rates.csv
+Ghana,2010,71.49707,country,owid-cross-country-literacy-rates.csv
+Ghana,2015,76.575897,country,owid-cross-country-literacy-rates.csv
+Gibraltar,2011,80,country,owid-cross-country-literacy-rates.csv
+Greece,1981,90.512321,country,owid-cross-country-literacy-rates.csv
+Greece,1991,92.610451,country,owid-cross-country-literacy-rates.csv
+Greece,2001,95.994362,country,owid-cross-country-literacy-rates.csv
+Greece,2014,97.532379,country,owid-cross-country-literacy-rates.csv
+Greece,2015,95.29287,country,owid-cross-country-literacy-rates.csv
+Greenland,2001,100,country,owid-cross-country-literacy-rates.csv
+Grenada,1970,97.794472,country,owid-cross-country-literacy-rates.csv
+Grenada,2003,96,country,owid-cross-country-literacy-rates.csv
+Guam,1980,96.420647,country,owid-cross-country-literacy-rates.csv
+Guam,1990,99.369148,country,owid-cross-country-literacy-rates.csv
+Guam,2015,99.78904,country,owid-cross-country-literacy-rates.csv
+Guatemala,1900,12,country,owid-cross-country-literacy-rates.csv
+Guatemala,1910,13,country,owid-cross-country-literacy-rates.csv
+Guatemala,1920,15,country,owid-cross-country-literacy-rates.csv
+Guatemala,1930,19,country,owid-cross-country-literacy-rates.csv
+Guatemala,1940,24,country,owid-cross-country-literacy-rates.csv
+Guatemala,1950,29,country,owid-cross-country-literacy-rates.csv
+Guatemala,1960,35,country,owid-cross-country-literacy-rates.csv
+Guatemala,1970,45,country,owid-cross-country-literacy-rates.csv
+Guatemala,1971,46,country,owid-cross-country-literacy-rates.csv
+Guatemala,1972,47,country,owid-cross-country-literacy-rates.csv
+Guatemala,1973,48,country,owid-cross-country-literacy-rates.csv
+Guatemala,1974,48,country,owid-cross-country-literacy-rates.csv
+Guatemala,1975,49,country,owid-cross-country-literacy-rates.csv
+Guatemala,1976,50,country,owid-cross-country-literacy-rates.csv
+Guatemala,1977,51,country,owid-cross-country-literacy-rates.csv
+Guatemala,1978,52,country,owid-cross-country-literacy-rates.csv
+Guatemala,1979,52,country,owid-cross-country-literacy-rates.csv
+Guatemala,1994,64.211639,country,owid-cross-country-literacy-rates.csv
+Guatemala,2002,69.10173,country,owid-cross-country-literacy-rates.csv
+Guatemala,2012,78.264862,country,owid-cross-country-literacy-rates.csv
+Guatemala,2013,77.038673,country,owid-cross-country-literacy-rates.csv
+Guatemala,2014,81.285896,country,owid-cross-country-literacy-rates.csv
+Guatemala,2015,79.074211,country,owid-cross-country-literacy-rates.csv
+Guinea,1996,20.553749,country,owid-cross-country-literacy-rates.csv
+Guinea,2003,29.70402,country,owid-cross-country-literacy-rates.csv
+Guinea,2010,25.307739,country,owid-cross-country-literacy-rates.csv
+Guinea,2015,30.47279,country,owid-cross-country-literacy-rates.csv
+Guinea-Bissau,1979,19.95825,country,owid-cross-country-literacy-rates.csv
+Guinea-Bissau,2000,41.357769,country,owid-cross-country-literacy-rates.csv
+Guinea-Bissau,2014,58.729321,country,owid-cross-country-literacy-rates.csv
+Guinea-Bissau,2015,59.77285,country,owid-cross-country-literacy-rates.csv
+Guyana,2009,84.994011,country,owid-cross-country-literacy-rates.csv
+Guyana,2015,87.535316,country,owid-cross-country-literacy-rates.csv
+Haiti,1900,8,country,owid-cross-country-literacy-rates.csv
+Haiti,1910,8,country,owid-cross-country-literacy-rates.csv
+Haiti,1920,8,country,owid-cross-country-literacy-rates.csv
+Haiti,1930,8,country,owid-cross-country-literacy-rates.csv
+Haiti,1940,9,country,owid-cross-country-literacy-rates.csv
+Haiti,1950,11,country,owid-cross-country-literacy-rates.csv
+Haiti,1960,16,country,owid-cross-country-literacy-rates.csv
+Haiti,1970,22,country,owid-cross-country-literacy-rates.csv
+Haiti,1971,23,country,owid-cross-country-literacy-rates.csv
+Haiti,1972,24,country,owid-cross-country-literacy-rates.csv
+Haiti,1973,25,country,owid-cross-country-literacy-rates.csv
+Haiti,1974,25,country,owid-cross-country-literacy-rates.csv
+Haiti,1975,26,country,owid-cross-country-literacy-rates.csv
+Haiti,1976,27,country,owid-cross-country-literacy-rates.csv
+Haiti,1977,28,country,owid-cross-country-literacy-rates.csv
+Haiti,1978,29,country,owid-cross-country-literacy-rates.csv
+Haiti,1979,30,country,owid-cross-country-literacy-rates.csv
+Haiti,1980,31,country,owid-cross-country-literacy-rates.csv
+Haiti,1981,31,country,owid-cross-country-literacy-rates.csv
+Haiti,1982,34.734692,country,owid-cross-country-literacy-rates.csv
+Haiti,2003,58.7439,country,owid-cross-country-literacy-rates.csv
+Haiti,2006,48.68502,country,owid-cross-country-literacy-rates.csv
+Haiti,2015,60.68935,country,owid-cross-country-literacy-rates.csv
+Honduras,1900,28,country,owid-cross-country-literacy-rates.csv
+Honduras,1910,30,country,owid-cross-country-literacy-rates.csv
+Honduras,1920,32,country,owid-cross-country-literacy-rates.csv
+Honduras,1930,33,country,owid-cross-country-literacy-rates.csv
+Honduras,1940,35,country,owid-cross-country-literacy-rates.csv
+Honduras,1950,40,country,owid-cross-country-literacy-rates.csv
+Honduras,1960,44,country,owid-cross-country-literacy-rates.csv
+Honduras,1970,53,country,owid-cross-country-literacy-rates.csv
+Honduras,1971,54,country,owid-cross-country-literacy-rates.csv
+Honduras,1972,55,country,owid-cross-country-literacy-rates.csv
+Honduras,1973,56,country,owid-cross-country-literacy-rates.csv
+Honduras,1974,57,country,owid-cross-country-literacy-rates.csv
+Honduras,1975,58,country,owid-cross-country-literacy-rates.csv
+Honduras,1976,58,country,owid-cross-country-literacy-rates.csv
+Honduras,1977,59,country,owid-cross-country-literacy-rates.csv
+Honduras,1978,60,country,owid-cross-country-literacy-rates.csv
+Honduras,1979,61,country,owid-cross-country-literacy-rates.csv
+Honduras,1980,61,country,owid-cross-country-literacy-rates.csv
+Honduras,1981,62,country,owid-cross-country-literacy-rates.csv
+Honduras,1982,63,country,owid-cross-country-literacy-rates.csv
+Honduras,1983,64,country,owid-cross-country-literacy-rates.csv
+Honduras,1984,64,country,owid-cross-country-literacy-rates.csv
+Honduras,1985,65,country,owid-cross-country-literacy-rates.csv
+Honduras,1986,66,country,owid-cross-country-literacy-rates.csv
+Honduras,1987,66,country,owid-cross-country-literacy-rates.csv
+Honduras,1988,67,country,owid-cross-country-literacy-rates.csv
+Honduras,1989,68,country,owid-cross-country-literacy-rates.csv
+Honduras,2001,80.011032,country,owid-cross-country-literacy-rates.csv
+Honduras,2007,83.588989,country,owid-cross-country-literacy-rates.csv
+Honduras,2010,84.755363,country,owid-cross-country-literacy-rates.csv
+Honduras,2011,85.123306,country,owid-cross-country-literacy-rates.csv
+Honduras,2012,85.355553,country,owid-cross-country-literacy-rates.csv
+Honduras,2013,85.464417,country,owid-cross-country-literacy-rates.csv
+Honduras,2014,87.197533,country,owid-cross-country-literacy-rates.csv
+Honduras,2015,88.424583,country,owid-cross-country-literacy-rates.csv
+Hong Kong,2002,93.5,country,owid-cross-country-literacy-rates.csv
+Hungary,1980,98.858292,country,owid-cross-country-literacy-rates.csv
+Hungary,1994,98.982071,country,owid-cross-country-literacy-rates.csv
+Hungary,2004,99.029221,country,owid-cross-country-literacy-rates.csv
+Hungary,2014,99.050117,country,owid-cross-country-literacy-rates.csv
+Hungary,2015,99.380882,country,owid-cross-country-literacy-rates.csv
+Iceland,2003,99,country,owid-cross-country-literacy-rates.csv
+India,1981,40.763592,country,owid-cross-country-literacy-rates.csv
+India,1991,48.222069,country,owid-cross-country-literacy-rates.csv
+India,2001,61.014561,country,owid-cross-country-literacy-rates.csv
+India,2006,62.754471,country,owid-cross-country-literacy-rates.csv
+India,2011,69.302559,country,owid-cross-country-literacy-rates.csv
+India,2015,72.225304,country,owid-cross-country-literacy-rates.csv
+Indonesia,1980,67.312668,country,owid-cross-country-literacy-rates.csv
+Indonesia,1990,81.519852,country,owid-cross-country-literacy-rates.csv
+Indonesia,2004,90.384789,country,owid-cross-country-literacy-rates.csv
+Indonesia,2006,91.982269,country,owid-cross-country-literacy-rates.csv
+Indonesia,2008,92.192299,country,owid-cross-country-literacy-rates.csv
+Indonesia,2009,92.581703,country,owid-cross-country-literacy-rates.csv
+Indonesia,2011,92.811913,country,owid-cross-country-literacy-rates.csv
+Indonesia,2014,95.116219,country,owid-cross-country-literacy-rates.csv
+Indonesia,2015,95.437683,country,owid-cross-country-literacy-rates.csv
+Iran,1976,36.518398,country,owid-cross-country-literacy-rates.csv
+Iran,1986,52.319759,country,owid-cross-country-literacy-rates.csv
+Iran,1991,65.531403,country,owid-cross-country-literacy-rates.csv
+Iran,1996,73.060249,country,owid-cross-country-literacy-rates.csv
+Iran,2002,77,country,owid-cross-country-literacy-rates.csv
+Iran,2005,82.4412,country,owid-cross-country-literacy-rates.csv
+Iran,2006,82.331322,country,owid-cross-country-literacy-rates.csv
+Iran,2008,82.962303,country,owid-cross-country-literacy-rates.csv
+Iran,2012,83.625992,country,owid-cross-country-literacy-rates.csv
+Iran,2013,84.626801,country,owid-cross-country-literacy-rates.csv
+Iran,2015,87.172531,country,owid-cross-country-literacy-rates.csv
+Iraq,2000,74.0522,country,owid-cross-country-literacy-rates.csv
+Iraq,2014,79.5187,country,owid-cross-country-literacy-rates.csv
+Iraq,2015,79.721764,country,owid-cross-country-literacy-rates.csv
+Ireland,2003,99,country,owid-cross-country-literacy-rates.csv
+Israel,1983,91.751411,country,owid-cross-country-literacy-rates.csv
+Israel,2004,97.099998,country,owid-cross-country-literacy-rates.csv
+Italy,1820,22,country,owid-cross-country-literacy-rates.csv
+Italy,1870,32,country,owid-cross-country-literacy-rates.csv
+Italy,1981,96.460541,country,owid-cross-country-literacy-rates.csv
+Italy,2001,98.416618,country,owid-cross-country-literacy-rates.csv
+Italy,2011,98.848282,country,owid-cross-country-literacy-rates.csv
+Italy,2015,99.015793,country,owid-cross-country-literacy-rates.csv
+Jamaica,1999,79.92012,country,owid-cross-country-literacy-rates.csv
+Jamaica,2014,88.132248,country,owid-cross-country-literacy-rates.csv
+Jamaica,2015,88.499901,country,owid-cross-country-literacy-rates.csv
+Japan,2002,99,country,owid-cross-country-literacy-rates.csv
+Jordan,1979,66.796806,country,owid-cross-country-literacy-rates.csv
+Jordan,2003,89.892319,country,owid-cross-country-literacy-rates.csv
+Jordan,2005,91.130753,country,owid-cross-country-literacy-rates.csv
+Jordan,2007,92.199577,country,owid-cross-country-literacy-rates.csv
+Jordan,2010,92.551041,country,owid-cross-country-literacy-rates.csv
+Jordan,2011,95.904449,country,owid-cross-country-literacy-rates.csv
+Jordan,2012,97.89032,country,owid-cross-country-literacy-rates.csv
+Jordan,2015,98.014351,country,owid-cross-country-literacy-rates.csv
+Kazakhstan,1989,97.529381,country,owid-cross-country-literacy-rates.csv
+Kazakhstan,1999,99.512657,country,owid-cross-country-literacy-rates.csv
+Kazakhstan,2009,99.732407,country,owid-cross-country-literacy-rates.csv
+Kazakhstan,2015,99.787849,country,owid-cross-country-literacy-rates.csv
+Kenya,2000,82.22908,country,owid-cross-country-literacy-rates.csv
+Kenya,2007,72.157028,country,owid-cross-country-literacy-rates.csv
+Kenya,2015,78.023399,country,owid-cross-country-literacy-rates.csv
+Kosovo,2007,91.900002,country,owid-cross-country-literacy-rates.csv
+Kuwait,1975,59.564388,country,owid-cross-country-literacy-rates.csv
+Kuwait,1980,67.517662,country,owid-cross-country-literacy-rates.csv
+Kuwait,1985,74.490868,country,owid-cross-country-literacy-rates.csv
+Kuwait,1995,78.3955,country,owid-cross-country-literacy-rates.csv
+Kuwait,2005,93.27446,country,owid-cross-country-literacy-rates.csv
+Kuwait,2006,93.28212,country,owid-cross-country-literacy-rates.csv
+Kuwait,2007,93.664192,country,owid-cross-country-literacy-rates.csv
+Kuwait,2008,93.906212,country,owid-cross-country-literacy-rates.csv
+Kuwait,2012,95.513168,country,owid-cross-country-literacy-rates.csv
+Kuwait,2013,95.585823,country,owid-cross-country-literacy-rates.csv
+Kuwait,2015,96.117706,country,owid-cross-country-literacy-rates.csv
+Kyrgyzstan,1999,98.701607,country,owid-cross-country-literacy-rates.csv
+Kyrgyzstan,2009,99.241402,country,owid-cross-country-literacy-rates.csv
+Kyrgyzstan,2015,99.50132,country,owid-cross-country-literacy-rates.csv
+Laos,1995,60.251331,country,owid-cross-country-literacy-rates.csv
+Laos,2000,69.583122,country,owid-cross-country-literacy-rates.csv
+Laos,2001,68.73439,country,owid-cross-country-literacy-rates.csv
+Laos,2005,72.702263,country,owid-cross-country-literacy-rates.csv
+Laos,2015,79.867462,country,owid-cross-country-literacy-rates.csv
+Latvia,1989,99.452301,country,owid-cross-country-literacy-rates.csv
+Latvia,2000,99.746567,country,owid-cross-country-literacy-rates.csv
+Latvia,2011,99.895897,country,owid-cross-country-literacy-rates.csv
+Latvia,2015,99.892693,country,owid-cross-country-literacy-rates.csv
+Lebanon,2007,89.612442,country,owid-cross-country-literacy-rates.csv
+Lebanon,2015,94.051102,country,owid-cross-country-literacy-rates.csv
+Lesotho,2000,86.254433,country,owid-cross-country-literacy-rates.csv
+Lesotho,2009,75.800201,country,owid-cross-country-literacy-rates.csv
+Lesotho,2015,79.360931,country,owid-cross-country-literacy-rates.csv
+Liberia,1984,32.10677,country,owid-cross-country-literacy-rates.csv
+Liberia,1994,42.66605,country,owid-cross-country-literacy-rates.csv
+Liberia,2004,43.108372,country,owid-cross-country-literacy-rates.csv
+Liberia,2007,42.941078,country,owid-cross-country-literacy-rates.csv
+Liberia,2015,47.60014,country,owid-cross-country-literacy-rates.csv
+Libya,1984,60.164391,country,owid-cross-country-literacy-rates.csv
+Libya,1994,76.505203,country,owid-cross-country-literacy-rates.csv
+Libya,2004,85.416817,country,owid-cross-country-literacy-rates.csv
+Libya,2014,91.041443,country,owid-cross-country-literacy-rates.csv
+Libya,2015,91.38887,country,owid-cross-country-literacy-rates.csv
+Liechtenstein,2011,100,country,owid-cross-country-literacy-rates.csv
+Lithuania,1989,98.441269,country,owid-cross-country-literacy-rates.csv
+Lithuania,2001,99.645752,country,owid-cross-country-literacy-rates.csv
+Lithuania,2011,99.815598,country,owid-cross-country-literacy-rates.csv
+Lithuania,2015,99.82328,country,owid-cross-country-literacy-rates.csv
+Luxembourg,2000,100,country,owid-cross-country-literacy-rates.csv
+Macao,1981,90.378181,country,owid-cross-country-literacy-rates.csv
+Macao,2001,91.295372,country,owid-cross-country-literacy-rates.csv
+Macao,2006,93.499748,country,owid-cross-country-literacy-rates.csv
+Macao,2011,95.640038,country,owid-cross-country-literacy-rates.csv
+Macao,2015,96.2276,country,owid-cross-country-literacy-rates.csv
+Macedonia,1994,94.058746,country,owid-cross-country-literacy-rates.csv
+Macedonia,2002,96.128929,country,owid-cross-country-literacy-rates.csv
+Macedonia,2014,97.751747,country,owid-cross-country-literacy-rates.csv
+Macedonia,2015,97.843758,country,owid-cross-country-literacy-rates.csv
+Madagascar,2000,70.686172,country,owid-cross-country-literacy-rates.csv
+Madagascar,2009,64.480911,country,owid-cross-country-literacy-rates.csv
+Madagascar,2015,64.656303,country,owid-cross-country-literacy-rates.csv
+Malawi,1987,48.536652,country,owid-cross-country-literacy-rates.csv
+Malawi,1998,64.134247,country,owid-cross-country-literacy-rates.csv
+Malawi,2010,61.309719,country,owid-cross-country-literacy-rates.csv
+Malawi,2015,65.963829,country,owid-cross-country-literacy-rates.csv
+Malaysia,1980,69.516327,country,owid-cross-country-literacy-rates.csv
+Malaysia,1991,82.915367,country,owid-cross-country-literacy-rates.csv
+Malaysia,2000,88.687759,country,owid-cross-country-literacy-rates.csv
+Malaysia,2010,93.117889,country,owid-cross-country-literacy-rates.csv
+Malaysia,2015,94.636993,country,owid-cross-country-literacy-rates.csv
+Maldives,1977,82.299957,country,owid-cross-country-literacy-rates.csv
+Maldives,1985,92.230049,country,owid-cross-country-literacy-rates.csv
+Maldives,1990,96.018257,country,owid-cross-country-literacy-rates.csv
+Maldives,1995,96.3265,country,owid-cross-country-literacy-rates.csv
+Maldives,2000,96.3265,country,owid-cross-country-literacy-rates.csv
+Maldives,2006,98.397903,country,owid-cross-country-literacy-rates.csv
+Maldives,2015,99.321022,country,owid-cross-country-literacy-rates.csv
+Mali,1976,9.4338102,country,owid-cross-country-literacy-rates.csv
+Mali,1998,19.04497,country,owid-cross-country-literacy-rates.csv
+Mali,2003,24,country,owid-cross-country-literacy-rates.csv
+Mali,2006,26.17655,country,owid-cross-country-literacy-rates.csv
+Mali,2010,31.099751,country,owid-cross-country-literacy-rates.csv
+Mali,2011,33.56094,country,owid-cross-country-literacy-rates.csv
+Mali,2015,33.068871,country,owid-cross-country-literacy-rates.csv
+Malta,1985,85.653717,country,owid-cross-country-literacy-rates.csv
+Malta,1995,87.868698,country,owid-cross-country-literacy-rates.csv
+Malta,2005,92.363091,country,owid-cross-country-literacy-rates.csv
+Malta,2011,93.307358,country,owid-cross-country-literacy-rates.csv
+Malta,2015,94.066612,country,owid-cross-country-literacy-rates.csv
+Marshall Islands,2011,98.265083,country,owid-cross-country-literacy-rates.csv
+Marshall Islands,2015,98.265083,country,owid-cross-country-literacy-rates.csv
+Mauritania,2000,51.20768,country,owid-cross-country-literacy-rates.csv
+Mauritania,2007,45.50378,country,owid-cross-country-literacy-rates.csv
+Mauritania,2015,52.123562,country,owid-cross-country-literacy-rates.csv
+Mauritius,1990,79.86866,country,owid-cross-country-literacy-rates.csv
+Mauritius,2000,84.303093,country,owid-cross-country-literacy-rates.csv
+Mauritius,2011,89.24984,country,owid-cross-country-literacy-rates.csv
+Mauritius,2012,91.766006,country,owid-cross-country-literacy-rates.csv
+Mauritius,2013,91.490028,country,owid-cross-country-literacy-rates.csv
+Mauritius,2014,92.474762,country,owid-cross-country-literacy-rates.csv
+Mauritius,2015,90.616043,country,owid-cross-country-literacy-rates.csv
+Mexico,1900,24,country,owid-cross-country-literacy-rates.csv
+Mexico,1910,30,country,owid-cross-country-literacy-rates.csv
+Mexico,1920,35,country,owid-cross-country-literacy-rates.csv
+Mexico,1930,36,country,owid-cross-country-literacy-rates.csv
+Mexico,1940,46,country,owid-cross-country-literacy-rates.csv
+Mexico,1950,60,country,owid-cross-country-literacy-rates.csv
+Mexico,1960,65,country,owid-cross-country-literacy-rates.csv
+Mexico,1970,75,country,owid-cross-country-literacy-rates.csv
+Mexico,1979,82,country,owid-cross-country-literacy-rates.csv
+Mexico,1980,82.989243,country,owid-cross-country-literacy-rates.csv
+Mexico,1990,87.556152,country,owid-cross-country-literacy-rates.csv
+Mexico,2000,90.535622,country,owid-cross-country-literacy-rates.csv
+Mexico,2002,90.274651,country,owid-cross-country-literacy-rates.csv
+Mexico,2004,90.953743,country,owid-cross-country-literacy-rates.csv
+Mexico,2005,91.630272,country,owid-cross-country-literacy-rates.csv
+Mexico,2006,91.73452,country,owid-cross-country-literacy-rates.csv
+Mexico,2007,92.795174,country,owid-cross-country-literacy-rates.csv
+Mexico,2008,92.925598,country,owid-cross-country-literacy-rates.csv
+Mexico,2009,93.441879,country,owid-cross-country-literacy-rates.csv
+Mexico,2010,93.068939,country,owid-cross-country-literacy-rates.csv
+Mexico,2011,93.519981,country,owid-cross-country-literacy-rates.csv
+Mexico,2012,94.228401,country,owid-cross-country-literacy-rates.csv
+Mexico,2013,93.962852,country,owid-cross-country-literacy-rates.csv
+Mexico,2014,94.555878,country,owid-cross-country-literacy-rates.csv
+Mexico,2015,94.545593,country,owid-cross-country-literacy-rates.csv
+Micronesia,1980,89,country,owid-cross-country-literacy-rates.csv
+Moldova,1989,96.377548,country,owid-cross-country-literacy-rates.csv
+Moldova,2000,96.653801,country,owid-cross-country-literacy-rates.csv
+Moldova,2014,99.34346,country,owid-cross-country-literacy-rates.csv
+Moldova,2015,99.244392,country,owid-cross-country-literacy-rates.csv
+Monaco,2003,99,country,owid-cross-country-literacy-rates.csv
+Mongolia,2000,97.768852,country,owid-cross-country-literacy-rates.csv
+Mongolia,2010,98.257004,country,owid-cross-country-literacy-rates.csv
+Mongolia,2015,98.367638,country,owid-cross-country-literacy-rates.csv
+Montenegro,1981,89.635109,country,owid-cross-country-literacy-rates.csv
+Montenegro,1991,93.462997,country,owid-cross-country-literacy-rates.csv
+Montenegro,2003,97.77346,country,owid-cross-country-literacy-rates.csv
+Montenegro,2011,98.442207,country,owid-cross-country-literacy-rates.csv
+Montenegro,2015,98.719948,country,owid-cross-country-literacy-rates.csv
+Montserrat,1970,97,country,owid-cross-country-literacy-rates.csv
+Morocco,1982,30.257799,country,owid-cross-country-literacy-rates.csv
+Morocco,1994,41.594109,country,owid-cross-country-literacy-rates.csv
+Morocco,2004,52.306259,country,owid-cross-country-literacy-rates.csv
+Morocco,2008,55.147919,country,owid-cross-country-literacy-rates.csv
+Morocco,2009,56.083672,country,owid-cross-country-literacy-rates.csv
+Morocco,2011,67.08416,country,owid-cross-country-literacy-rates.csv
+Morocco,2015,71.710548,country,owid-cross-country-literacy-rates.csv
+Mozambique,1980,27.10178,country,owid-cross-country-literacy-rates.csv
+Mozambique,1997,38.707878,country,owid-cross-country-literacy-rates.csv
+Mozambique,2003,48.15884,country,owid-cross-country-literacy-rates.csv
+Mozambique,2009,50.583809,country,owid-cross-country-literacy-rates.csv
+Mozambique,2015,58.836552,country,owid-cross-country-literacy-rates.csv
+Myanmar,1983,78.570412,country,owid-cross-country-literacy-rates.csv
+Myanmar,2000,89.941757,country,owid-cross-country-literacy-rates.csv
+Myanmar,2014,92.923157,country,owid-cross-country-literacy-rates.csv
+Myanmar,2015,93.09005,country,owid-cross-country-literacy-rates.csv
+Namibia,1991,75.816582,country,owid-cross-country-literacy-rates.csv
+Namibia,2001,85.041283,country,owid-cross-country-literacy-rates.csv
+Namibia,2007,76.486588,country,owid-cross-country-literacy-rates.csv
+Namibia,2011,89.400993,country,owid-cross-country-literacy-rates.csv
+Namibia,2015,90.820503,country,owid-cross-country-literacy-rates.csv
+Nepal,1981,20.573669,country,owid-cross-country-literacy-rates.csv
+Nepal,1991,32.97559,country,owid-cross-country-literacy-rates.csv
+Nepal,2001,48.608971,country,owid-cross-country-literacy-rates.csv
+Nepal,2011,59.627251,country,owid-cross-country-literacy-rates.csv
+Nepal,2015,64.663643,country,owid-cross-country-literacy-rates.csv
+Netherlands,2003,99,country,owid-cross-country-literacy-rates.csv
+New Caledonia,1976,91.300369,country,owid-cross-country-literacy-rates.csv
+New Caledonia,1989,93.080627,country,owid-cross-country-literacy-rates.csv
+New Caledonia,1996,96.137917,country,owid-cross-country-literacy-rates.csv
+New Caledonia,2014,96.806671,country,owid-cross-country-literacy-rates.csv
+New Caledonia,2015,96.93782,country,owid-cross-country-literacy-rates.csv
+New Zealand,2003,99,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1920,39,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1930,39,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1940,38,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1950,38,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1960,47,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1970,57,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1971,57,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1972,58,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1973,58,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1974,59,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1975,59,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1976,59,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1977,60,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1978,60,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1979,61,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1980,61,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1981,61,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1982,62,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1983,62,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1984,63,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1985,63,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1986,63,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1987,64,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1988,64,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1989,64,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1990,65,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1991,65,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1992,65,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1993,66,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1994,66,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1995,67,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1996,67,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1997,67,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1998,68,country,owid-cross-country-literacy-rates.csv
+Nicaragua,1999,68,country,owid-cross-country-literacy-rates.csv
+Nicaragua,2000,66,country,owid-cross-country-literacy-rates.csv
+Nicaragua,2001,76.677132,country,owid-cross-country-literacy-rates.csv
+Nicaragua,2005,78.002983,country,owid-cross-country-literacy-rates.csv
+Nicaragua,2015,82.471848,country,owid-cross-country-literacy-rates.csv
+Niger,2001,14.37604,country,owid-cross-country-literacy-rates.csv
+Niger,2005,28.672421,country,owid-cross-country-literacy-rates.csv
+Niger,2012,15.4567,country,owid-cross-country-literacy-rates.csv
+Niger,2015,19.1026,country,owid-cross-country-literacy-rates.csv
+Nigeria,1991,55.446751,country,owid-cross-country-literacy-rates.csv
+Nigeria,2003,54.773178,country,owid-cross-country-literacy-rates.csv
+Nigeria,2008,51.07766,country,owid-cross-country-literacy-rates.csv
+Nigeria,2015,59.568081,country,owid-cross-country-literacy-rates.csv
+Niue,2011,95,country,owid-cross-country-literacy-rates.csv
+North Korea,2008,99.99826,country,owid-cross-country-literacy-rates.csv
+North Korea,2015,99.999237,country,owid-cross-country-literacy-rates.csv
+Northern Mariana Islands,1980,97,country,owid-cross-country-literacy-rates.csv
+Norway,2011,100,country,owid-cross-country-literacy-rates.csv
+Oman,2003,81.363312,country,owid-cross-country-literacy-rates.csv
+Oman,2008,86.62114,country,owid-cross-country-literacy-rates.csv
+Oman,2010,87.201721,country,owid-cross-country-literacy-rates.csv
+Oman,2014,91.981201,country,owid-cross-country-literacy-rates.csv
+Oman,2015,93.971649,country,owid-cross-country-literacy-rates.csv
+Pakistan,1981,25.725189,country,owid-cross-country-literacy-rates.csv
+Pakistan,1998,42.69931,country,owid-cross-country-literacy-rates.csv
+Pakistan,2005,49.873638,country,owid-cross-country-literacy-rates.csv
+Pakistan,2006,54.151211,country,owid-cross-country-literacy-rates.csv
+Pakistan,2008,55.526371,country,owid-cross-country-literacy-rates.csv
+Pakistan,2009,54.892639,country,owid-cross-country-literacy-rates.csv
+Pakistan,2010,55.375191,country,owid-cross-country-literacy-rates.csv
+Pakistan,2011,54.738022,country,owid-cross-country-literacy-rates.csv
+Pakistan,2012,56.764339,country,owid-cross-country-literacy-rates.csv
+Pakistan,2013,55.59499,country,owid-cross-country-literacy-rates.csv
+Pakistan,2015,56.440311,country,owid-cross-country-literacy-rates.csv
+Palau,1980,91.921417,country,owid-cross-country-literacy-rates.csv
+Palau,1994,94.433296,country,owid-cross-country-literacy-rates.csv
+Palau,2004,96.989799,country,owid-cross-country-literacy-rates.csv
+Palau,2013,99.523972,country,owid-cross-country-literacy-rates.csv
+Palau,2015,99.523972,country,owid-cross-country-literacy-rates.csv
+Palestine,1997,86.062889,country,owid-cross-country-literacy-rates.csv
+Palestine,2004,92.279968,country,owid-cross-country-literacy-rates.csv
+Palestine,2006,93.449966,country,owid-cross-country-literacy-rates.csv
+Palestine,2007,93.882141,country,owid-cross-country-literacy-rates.csv
+Palestine,2008,94.058647,country,owid-cross-country-literacy-rates.csv
+Palestine,2009,94.599167,country,owid-cross-country-literacy-rates.csv
+Palestine,2010,94.932007,country,owid-cross-country-literacy-rates.csv
+Palestine,2011,95.267242,country,owid-cross-country-literacy-rates.csv
+Palestine,2012,95.913757,country,owid-cross-country-literacy-rates.csv
+Palestine,2013,96.284859,country,owid-cross-country-literacy-rates.csv
+Palestine,2014,96.428421,country,owid-cross-country-literacy-rates.csv
+Palestine,2015,96.668037,country,owid-cross-country-literacy-rates.csv
+Panama,1900,17,country,owid-cross-country-literacy-rates.csv
+Panama,1910,27,country,owid-cross-country-literacy-rates.csv
+Panama,1920,42,country,owid-cross-country-literacy-rates.csv
+Panama,1930,46,country,owid-cross-country-literacy-rates.csv
+Panama,1940,58,country,owid-cross-country-literacy-rates.csv
+Panama,1950,67,country,owid-cross-country-literacy-rates.csv
+Panama,1960,73,country,owid-cross-country-literacy-rates.csv
+Panama,1970,79,country,owid-cross-country-literacy-rates.csv
+Panama,1971,80,country,owid-cross-country-literacy-rates.csv
+Panama,1972,80,country,owid-cross-country-literacy-rates.csv
+Panama,1973,81,country,owid-cross-country-literacy-rates.csv
+Panama,1974,81,country,owid-cross-country-literacy-rates.csv
+Panama,1975,82,country,owid-cross-country-literacy-rates.csv
+Panama,1976,83,country,owid-cross-country-literacy-rates.csv
+Panama,1977,83,country,owid-cross-country-literacy-rates.csv
+Panama,1978,84,country,owid-cross-country-literacy-rates.csv
+Panama,1979,84,country,owid-cross-country-literacy-rates.csv
+Panama,1980,88.071739,country,owid-cross-country-literacy-rates.csv
+Panama,1990,88.779861,country,owid-cross-country-literacy-rates.csv
+Panama,2000,91.89962,country,owid-cross-country-literacy-rates.csv
+Panama,2010,94.094116,country,owid-cross-country-literacy-rates.csv
+Panama,2015,95.038231,country,owid-cross-country-literacy-rates.csv
+Papua New Guinea,2000,57.343262,country,owid-cross-country-literacy-rates.csv
+Papua New Guinea,2014,63.096088,country,owid-cross-country-literacy-rates.csv
+Papua New Guinea,2015,63.433491,country,owid-cross-country-literacy-rates.csv
+Paraguay,1900,31,country,owid-cross-country-literacy-rates.csv
+Paraguay,1910,38,country,owid-cross-country-literacy-rates.csv
+Paraguay,1920,45,country,owid-cross-country-literacy-rates.csv
+Paraguay,1930,52,country,owid-cross-country-literacy-rates.csv
+Paraguay,1940,59,country,owid-cross-country-literacy-rates.csv
+Paraguay,1950,66,country,owid-cross-country-literacy-rates.csv
+Paraguay,1960,73,country,owid-cross-country-literacy-rates.csv
+Paraguay,1970,80,country,owid-cross-country-literacy-rates.csv
+Paraguay,1971,80,country,owid-cross-country-literacy-rates.csv
+Paraguay,1972,81,country,owid-cross-country-literacy-rates.csv
+Paraguay,1973,82,country,owid-cross-country-literacy-rates.csv
+Paraguay,1974,82,country,owid-cross-country-literacy-rates.csv
+Paraguay,1975,83,country,owid-cross-country-literacy-rates.csv
+Paraguay,1976,84,country,owid-cross-country-literacy-rates.csv
+Paraguay,1977,84,country,owid-cross-country-literacy-rates.csv
+Paraguay,1978,85,country,owid-cross-country-literacy-rates.csv
+Paraguay,1979,85,country,owid-cross-country-literacy-rates.csv
+Paraguay,1980,86,country,owid-cross-country-literacy-rates.csv
+Paraguay,1981,86,country,owid-cross-country-literacy-rates.csv
+Paraguay,1982,87,country,owid-cross-country-literacy-rates.csv
+Paraguay,1992,90.27182,country,owid-cross-country-literacy-rates.csv
+Paraguay,2007,94.55822,country,owid-cross-country-literacy-rates.csv
+Paraguay,2008,93.292084,country,owid-cross-country-literacy-rates.csv
+Paraguay,2009,93.754242,country,owid-cross-country-literacy-rates.csv
+Paraguay,2010,93.870918,country,owid-cross-country-literacy-rates.csv
+Paraguay,2014,94.616722,country,owid-cross-country-literacy-rates.csv
+Paraguay,2015,95.53611,country,owid-cross-country-literacy-rates.csv
+Peru,1900,24,country,owid-cross-country-literacy-rates.csv
+Peru,1910,29,country,owid-cross-country-literacy-rates.csv
+Peru,1920,33,country,owid-cross-country-literacy-rates.csv
+Peru,1930,37,country,owid-cross-country-literacy-rates.csv
+Peru,1940,42,country,owid-cross-country-literacy-rates.csv
+Peru,1950,51,country,owid-cross-country-literacy-rates.csv
+Peru,1960,60,country,owid-cross-country-literacy-rates.csv
+Peru,1970,72,country,owid-cross-country-literacy-rates.csv
+Peru,1979,79,country,owid-cross-country-literacy-rates.csv
+Peru,1980,79,country,owid-cross-country-literacy-rates.csv
+Peru,1981,81.918457,country,owid-cross-country-literacy-rates.csv
+Peru,1993,87.150627,country,owid-cross-country-literacy-rates.csv
+Peru,2004,87.669853,country,owid-cross-country-literacy-rates.csv
+Peru,2005,87.908669,country,owid-cross-country-literacy-rates.csv
+Peru,2006,88.699341,country,owid-cross-country-literacy-rates.csv
+Peru,2007,89.590813,country,owid-cross-country-literacy-rates.csv
+Peru,2012,93.841721,country,owid-cross-country-literacy-rates.csv
+Peru,2014,93.707947,country,owid-cross-country-literacy-rates.csv
+Peru,2015,94.374352,country,owid-cross-country-literacy-rates.csv
+Philippines,1980,83.31723,country,owid-cross-country-literacy-rates.csv
+Philippines,1990,93.573898,country,owid-cross-country-literacy-rates.csv
+Philippines,2000,92.60006,country,owid-cross-country-literacy-rates.csv
+Philippines,2003,92.590691,country,owid-cross-country-literacy-rates.csv
+Philippines,2008,95.420097,country,owid-cross-country-literacy-rates.csv
+Philippines,2013,96.398003,country,owid-cross-country-literacy-rates.csv
+Philippines,2015,96.618027,country,owid-cross-country-literacy-rates.csv
+Poland,1978,98.742737,country,owid-cross-country-literacy-rates.csv
+Poland,1994,99.402367,country,owid-cross-country-literacy-rates.csv
+Poland,2004,99.617943,country,owid-cross-country-literacy-rates.csv
+Poland,2014,99.774109,country,owid-cross-country-literacy-rates.csv
+Poland,2015,99.787422,country,owid-cross-country-literacy-rates.csv
+Portugal,1981,79.435608,country,owid-cross-country-literacy-rates.csv
+Portugal,1991,87.947853,country,owid-cross-country-literacy-rates.csv
+Portugal,2011,94.477051,country,owid-cross-country-literacy-rates.csv
+Portugal,2015,95.428108,country,owid-cross-country-literacy-rates.csv
+Puerto Rico,1980,86.746063,country,owid-cross-country-literacy-rates.csv
+Puerto Rico,1990,89.622498,country,owid-cross-country-literacy-rates.csv
+Puerto Rico,2004,90.529343,country,owid-cross-country-literacy-rates.csv
+Puerto Rico,2010,91.965233,country,owid-cross-country-literacy-rates.csv
+Puerto Rico,2015,93.329422,country,owid-cross-country-literacy-rates.csv
+Qatar,1986,75.63504,country,owid-cross-country-literacy-rates.csv
+Qatar,1997,83.262161,country,owid-cross-country-literacy-rates.csv
+Qatar,2004,88.962387,country,owid-cross-country-literacy-rates.csv
+Qatar,2007,93.082741,country,owid-cross-country-literacy-rates.csv
+Qatar,2008,93.989731,country,owid-cross-country-literacy-rates.csv
+Qatar,2009,94.724289,country,owid-cross-country-literacy-rates.csv
+Qatar,2010,96.283737,country,owid-cross-country-literacy-rates.csv
+Qatar,2011,96.406868,country,owid-cross-country-literacy-rates.csv
+Qatar,2012,96.678589,country,owid-cross-country-literacy-rates.csv
+Qatar,2013,97.477852,country,owid-cross-country-literacy-rates.csv
+Qatar,2014,97.746689,country,owid-cross-country-literacy-rates.csv
+Qatar,2015,97.757088,country,owid-cross-country-literacy-rates.csv
+Romania,1992,96.709976,country,owid-cross-country-literacy-rates.csv
+Romania,2002,97.297592,country,owid-cross-country-literacy-rates.csv
+Romania,2011,98.604286,country,owid-cross-country-literacy-rates.csv
+Romania,2015,98.757027,country,owid-cross-country-literacy-rates.csv
+Russia,1820,8,country,owid-cross-country-literacy-rates.csv
+Russia,1870,15,country,owid-cross-country-literacy-rates.csv
+Russia,1989,97.986053,country,owid-cross-country-literacy-rates.csv
+Russia,2002,99.440971,country,owid-cross-country-literacy-rates.csv
+Russia,2010,99.684273,country,owid-cross-country-literacy-rates.csv
+Russia,2015,99.719566,country,owid-cross-country-literacy-rates.csv
+Rwanda,1978,38.243431,country,owid-cross-country-literacy-rates.csv
+Rwanda,1991,57.853489,country,owid-cross-country-literacy-rates.csv
+Rwanda,2000,64.888603,country,owid-cross-country-literacy-rates.csv
+Rwanda,2010,65.852272,country,owid-cross-country-literacy-rates.csv
+Rwanda,2012,68.331032,country,owid-cross-country-literacy-rates.csv
+Rwanda,2015,71.2435,country,owid-cross-country-literacy-rates.csv
+Saint Helena,1987,97,country,owid-cross-country-literacy-rates.csv
+Saint Kitts and Nevis,2003,97.800003,country,owid-cross-country-literacy-rates.csv
+Saint Lucia,2001,90.099998,country,owid-cross-country-literacy-rates.csv
+Saint Pierre and Miquelon,1982,99,country,owid-cross-country-literacy-rates.csv
+Saint Vincent and the Grenadines,1970,95.632156,country,owid-cross-country-literacy-rates.csv
+Samoa,1991,97.944328,country,owid-cross-country-literacy-rates.csv
+Samoa,2004,98.540482,country,owid-cross-country-literacy-rates.csv
+Samoa,2011,98.973259,country,owid-cross-country-literacy-rates.csv
+Samoa,2015,99.015007,country,owid-cross-country-literacy-rates.csv
+San Marino,2011,96,country,owid-cross-country-literacy-rates.csv
+Sao Tome and Principe,1981,57.324261,country,owid-cross-country-literacy-rates.csv
+Sao Tome and Principe,1991,73.242416,country,owid-cross-country-literacy-rates.csv
+Sao Tome and Principe,2001,84.908508,country,owid-cross-country-literacy-rates.csv
+Sao Tome and Principe,2008,69.536392,country,owid-cross-country-literacy-rates.csv
+Sao Tome and Principe,2012,90.143097,country,owid-cross-country-literacy-rates.csv
+Sao Tome and Principe,2015,91.747108,country,owid-cross-country-literacy-rates.csv
+Saudi Arabia,1992,70.821648,country,owid-cross-country-literacy-rates.csv
+Saudi Arabia,2000,79.350937,country,owid-cross-country-literacy-rates.csv
+Saudi Arabia,2004,82.857742,country,owid-cross-country-literacy-rates.csv
+Saudi Arabia,2013,94.426338,country,owid-cross-country-literacy-rates.csv
+Saudi Arabia,2015,94.842369,country,owid-cross-country-literacy-rates.csv
+Senegal,1988,26.868851,country,owid-cross-country-literacy-rates.csv
+Senegal,2002,39.275249,country,owid-cross-country-literacy-rates.csv
+Senegal,2006,41.891151,country,owid-cross-country-literacy-rates.csv
+Senegal,2009,49.695129,country,owid-cross-country-literacy-rates.csv
+Senegal,2011,52.05196,country,owid-cross-country-literacy-rates.csv
+Senegal,2013,42.817501,country,owid-cross-country-literacy-rates.csv
+Senegal,2015,55.624851,country,owid-cross-country-literacy-rates.csv
+Serbia,2003,96.39724,country,owid-cross-country-literacy-rates.csv
+Serbia,2011,97.96241,country,owid-cross-country-literacy-rates.csv
+Serbia,2015,98.002892,country,owid-cross-country-literacy-rates.csv
+Seychelles,1987,84.229218,country,owid-cross-country-literacy-rates.csv
+Seychelles,1994,87.81115,country,owid-cross-country-literacy-rates.csv
+Seychelles,2002,91.836456,country,owid-cross-country-literacy-rates.csv
+Seychelles,2010,93.954231,country,owid-cross-country-literacy-rates.csv
+Seychelles,2015,95.321083,country,owid-cross-country-literacy-rates.csv
+Sierra Leone,2004,34.82679,country,owid-cross-country-literacy-rates.csv
+Sierra Leone,2014,47.186241,country,owid-cross-country-literacy-rates.csv
+Sierra Leone,2015,48.4319,country,owid-cross-country-literacy-rates.csv
+Singapore,1980,82.906052,country,owid-cross-country-literacy-rates.csv
+Singapore,1990,89.096001,country,owid-cross-country-literacy-rates.csv
+Singapore,2000,92.5494,country,owid-cross-country-literacy-rates.csv
+Singapore,2010,95.85733,country,owid-cross-country-literacy-rates.csv
+Singapore,2011,96.179337,country,owid-cross-country-literacy-rates.csv
+Singapore,2012,96.36306,country,owid-cross-country-literacy-rates.csv
+Singapore,2013,96.540154,country,owid-cross-country-literacy-rates.csv
+Singapore,2014,96.71666,country,owid-cross-country-literacy-rates.csv
+Singapore,2015,96.774628,country,owid-cross-country-literacy-rates.csv
+Slovakia,2004,99.599998,country,owid-cross-country-literacy-rates.csv
+Slovenia,1991,99.524521,country,owid-cross-country-literacy-rates.csv
+Slovenia,2004,99.651787,country,owid-cross-country-literacy-rates.csv
+Slovenia,2014,99.710052,country,owid-cross-country-literacy-rates.csv
+Slovenia,2015,99.71476,country,owid-cross-country-literacy-rates.csv
+Solomon Islands,1999,76.599998,country,owid-cross-country-literacy-rates.csv
+Solomon Islands,2011,84.099998,country,owid-cross-country-literacy-rates.csv
+Somalia,2001,37.799999,country,owid-cross-country-literacy-rates.csv
+South Africa,1980,76.200493,country,owid-cross-country-literacy-rates.csv
+South Africa,1996,82.4021,country,owid-cross-country-literacy-rates.csv
+South Africa,2007,88.717247,country,owid-cross-country-literacy-rates.csv
+South Africa,2009,92.894859,country,owid-cross-country-literacy-rates.csv
+South Africa,2010,92.877319,country,owid-cross-country-literacy-rates.csv
+South Africa,2011,93.102142,country,owid-cross-country-literacy-rates.csv
+South Africa,2012,93.729469,country,owid-cross-country-literacy-rates.csv
+South Africa,2014,94.1399,country,owid-cross-country-literacy-rates.csv
+South Africa,2015,94.597939,country,owid-cross-country-literacy-rates.csv
+South Korea,2008,97.965942,country,owid-cross-country-literacy-rates.csv
+South Sudan,2008,26.83128,country,owid-cross-country-literacy-rates.csv
+South Sudan,2015,31.97625,country,owid-cross-country-literacy-rates.csv
+Spain,1820,20,country,owid-cross-country-literacy-rates.csv
+Spain,1870,30,country,owid-cross-country-literacy-rates.csv
+Spain,1981,92.809769,country,owid-cross-country-literacy-rates.csv
+Spain,1991,96.494972,country,owid-cross-country-literacy-rates.csv
+Spain,2004,97.165123,country,owid-cross-country-literacy-rates.csv
+Spain,2005,97.750687,country,owid-cross-country-literacy-rates.csv
+Spain,2007,97.938843,country,owid-cross-country-literacy-rates.csv
+Spain,2008,97.630608,country,owid-cross-country-literacy-rates.csv
+Spain,2009,97.679268,country,owid-cross-country-literacy-rates.csv
+Spain,2010,97.748901,country,owid-cross-country-literacy-rates.csv
+Spain,2011,97.783752,country,owid-cross-country-literacy-rates.csv
+Spain,2012,97.894539,country,owid-cross-country-literacy-rates.csv
+Spain,2013,98.079132,country,owid-cross-country-literacy-rates.csv
+Spain,2014,98.093979,country,owid-cross-country-literacy-rates.csv
+Spain,2015,98.11451,country,owid-cross-country-literacy-rates.csv
+Sri Lanka,1981,86.777924,country,owid-cross-country-literacy-rates.csv
+Sri Lanka,2001,90.682747,country,owid-cross-country-literacy-rates.csv
+Sri Lanka,2006,90.80883,country,owid-cross-country-literacy-rates.csv
+Sri Lanka,2008,90.557953,country,owid-cross-country-literacy-rates.csv
+Sri Lanka,2010,91.181358,country,owid-cross-country-literacy-rates.csv
+Sri Lanka,2015,92.614166,country,owid-cross-country-literacy-rates.csv
+Sudan,2000,61.345871,country,owid-cross-country-literacy-rates.csv
+Sudan,2008,53.51738,country,owid-cross-country-literacy-rates.csv
+Sudan,2015,58.601318,country,owid-cross-country-literacy-rates.csv
+Suriname,2004,89.598061,country,owid-cross-country-literacy-rates.csv
+Suriname,2008,94.620941,country,owid-cross-country-literacy-rates.csv
+Suriname,2010,94.675751,country,owid-cross-country-literacy-rates.csv
+Suriname,2015,95.538986,country,owid-cross-country-literacy-rates.csv
+Swaziland,1976,55.325039,country,owid-cross-country-literacy-rates.csv
+Swaziland,1986,67.23938,country,owid-cross-country-literacy-rates.csv
+Swaziland,2000,81.660698,country,owid-cross-country-literacy-rates.csv
+Swaziland,2010,83.098289,country,owid-cross-country-literacy-rates.csv
+Swaziland,2015,87.470192,country,owid-cross-country-literacy-rates.csv
+Sweden,1820,75,country,owid-cross-country-literacy-rates.csv
+Sweden,1870,80,country,owid-cross-country-literacy-rates.csv
+Sweden,2003,99,country,owid-cross-country-literacy-rates.csv
+Switzerland,2003,99,country,owid-cross-country-literacy-rates.csv
+Syria,1981,55.654499,country,owid-cross-country-literacy-rates.csv
+Syria,2002,82.888252,country,owid-cross-country-literacy-rates.csv
+Syria,2004,80.844521,country,owid-cross-country-literacy-rates.csv
+Syria,2014,85.915817,country,owid-cross-country-literacy-rates.csv
+Syria,2015,86.303932,country,owid-cross-country-literacy-rates.csv
+Taiwan,2003,96.099998,country,owid-cross-country-literacy-rates.csv
+Tajikistan,1989,97.694023,country,owid-cross-country-literacy-rates.csv
+Tajikistan,2000,99.451248,country,owid-cross-country-literacy-rates.csv
+Tajikistan,2014,99.76841,country,owid-cross-country-literacy-rates.csv
+Tajikistan,2015,99.781052,country,owid-cross-country-literacy-rates.csv
+Tanzania,1988,59.1138,country,owid-cross-country-literacy-rates.csv
+Tanzania,2002,69.430901,country,owid-cross-country-literacy-rates.csv
+Tanzania,2010,67.800697,country,owid-cross-country-literacy-rates.csv
+Tanzania,2012,78.100594,country,owid-cross-country-literacy-rates.csv
+Tanzania,2015,80.359497,country,owid-cross-country-literacy-rates.csv
+Thailand,1980,87.981758,country,owid-cross-country-literacy-rates.csv
+Thailand,2000,92.646538,country,owid-cross-country-literacy-rates.csv
+Thailand,2005,93.506477,country,owid-cross-country-literacy-rates.csv
+Thailand,2010,96.430908,country,owid-cross-country-literacy-rates.csv
+Thailand,2013,93.702072,country,owid-cross-country-literacy-rates.csv
+Thailand,2015,93.983017,country,owid-cross-country-literacy-rates.csv
+Timor,2001,37.599998,country,owid-cross-country-literacy-rates.csv
+Timor,2007,50.599998,country,owid-cross-country-literacy-rates.csv
+Timor,2010,58.308979,country,owid-cross-country-literacy-rates.csv
+Timor,2015,64.066139,country,owid-cross-country-literacy-rates.csv
+Togo,2000,53.177601,country,owid-cross-country-literacy-rates.csv
+Togo,2006,56.888371,country,owid-cross-country-literacy-rates.csv
+Togo,2009,57.09338,country,owid-cross-country-literacy-rates.csv
+Togo,2011,60.409939,country,owid-cross-country-literacy-rates.csv
+Togo,2015,66.53759,country,owid-cross-country-literacy-rates.csv
+Tonga,1976,99.592461,country,owid-cross-country-literacy-rates.csv
+Tonga,1996,98.905373,country,owid-cross-country-literacy-rates.csv
+Tonga,2006,99.018463,country,owid-cross-country-literacy-rates.csv
+Tonga,2011,99.385529,country,owid-cross-country-literacy-rates.csv
+Tonga,2015,99.397858,country,owid-cross-country-literacy-rates.csv
+Trinidad and Tobago,1980,94.970322,country,owid-cross-country-literacy-rates.csv
+Trinidad and Tobago,1990,96.938553,country,owid-cross-country-literacy-rates.csv
+Trinidad and Tobago,2004,98.288513,country,owid-cross-country-literacy-rates.csv
+Trinidad and Tobago,2014,98.919487,country,owid-cross-country-literacy-rates.csv
+Trinidad and Tobago,2015,98.969582,country,owid-cross-country-literacy-rates.csv
+Tunisia,1984,48.190701,country,owid-cross-country-literacy-rates.csv
+Tunisia,1994,59.06181,country,owid-cross-country-literacy-rates.csv
+Tunisia,2004,74.296997,country,owid-cross-country-literacy-rates.csv
+Tunisia,2007,77.190399,country,owid-cross-country-literacy-rates.csv
+Tunisia,2008,77.561127,country,owid-cross-country-literacy-rates.csv
+Tunisia,2010,79.130577,country,owid-cross-country-literacy-rates.csv
+Tunisia,2011,79.653908,country,owid-cross-country-literacy-rates.csv
+Tunisia,2012,80.21875,country,owid-cross-country-literacy-rates.csv
+Tunisia,2015,81.054192,country,owid-cross-country-literacy-rates.csv
+Turkey,1975,61.627682,country,owid-cross-country-literacy-rates.csv
+Turkey,1980,65.694344,country,owid-cross-country-literacy-rates.csv
+Turkey,1985,75.968239,country,owid-cross-country-literacy-rates.csv
+Turkey,1990,79.232452,country,owid-cross-country-literacy-rates.csv
+Turkey,2004,87.365494,country,owid-cross-country-literacy-rates.csv
+Turkey,2005,88.229057,country,owid-cross-country-literacy-rates.csv
+Turkey,2006,88.119392,country,owid-cross-country-literacy-rates.csv
+Turkey,2007,88.655899,country,owid-cross-country-literacy-rates.csv
+Turkey,2009,90.816719,country,owid-cross-country-literacy-rates.csv
+Turkey,2010,92.660599,country,owid-cross-country-literacy-rates.csv
+Turkey,2011,94.106087,country,owid-cross-country-literacy-rates.csv
+Turkey,2012,94.919746,country,owid-cross-country-literacy-rates.csv
+Turkey,2013,95.25666,country,owid-cross-country-literacy-rates.csv
+Turkey,2014,95.439629,country,owid-cross-country-literacy-rates.csv
+Turkey,2015,95.688103,country,owid-cross-country-literacy-rates.csv
+Turkmenistan,1995,98.77832,country,owid-cross-country-literacy-rates.csv
+Turkmenistan,2014,99.672852,country,owid-cross-country-literacy-rates.csv
+Turkmenistan,2015,99.692932,country,owid-cross-country-literacy-rates.csv
+Turks and Caicos Islands,1970,98,country,owid-cross-country-literacy-rates.csv
+Uganda,1991,56.10738,country,owid-cross-country-literacy-rates.csv
+Uganda,2002,68.142509,country,owid-cross-country-literacy-rates.csv
+Uganda,2006,71.373138,country,owid-cross-country-literacy-rates.csv
+Uganda,2010,73.211884,country,owid-cross-country-literacy-rates.csv
+Uganda,2012,70.198219,country,owid-cross-country-literacy-rates.csv
+Uganda,2015,73.809837,country,owid-cross-country-literacy-rates.csv
+Ukraine,2001,99.430412,country,owid-cross-country-literacy-rates.csv
+Ukraine,2014,99.753471,country,owid-cross-country-literacy-rates.csv
+Ukraine,2015,99.764107,country,owid-cross-country-literacy-rates.csv
+United Arab Emirates,1975,53.514881,country,owid-cross-country-literacy-rates.csv
+United Arab Emirates,1985,71.235298,country,owid-cross-country-literacy-rates.csv
+United Arab Emirates,2005,90.033852,country,owid-cross-country-literacy-rates.csv
+United Arab Emirates,2015,92.986366,country,owid-cross-country-literacy-rates.csv
+United Kingdom,1820,53,country,owid-cross-country-literacy-rates.csv
+United Kingdom,1870,76,country,owid-cross-country-literacy-rates.csv
+United Kingdom,2003,99,country,owid-cross-country-literacy-rates.csv
+United States,1870,80,country,owid-cross-country-literacy-rates.csv
+United States,1880,83,country,owid-cross-country-literacy-rates.csv
+United States,1890,86.699997,country,owid-cross-country-literacy-rates.csv
+United States,1900,89.300003,country,owid-cross-country-literacy-rates.csv
+United States,1910,92.300003,country,owid-cross-country-literacy-rates.csv
+United States,1920,94,country,owid-cross-country-literacy-rates.csv
+United States,1930,95.699997,country,owid-cross-country-literacy-rates.csv
+United States,1940,97.099998,country,owid-cross-country-literacy-rates.csv
+United States,1947,97.300003,country,owid-cross-country-literacy-rates.csv
+United States,1950,96.800003,country,owid-cross-country-literacy-rates.csv
+United States,1952,97.5,country,owid-cross-country-literacy-rates.csv
+United States,1959,97.800003,country,owid-cross-country-literacy-rates.csv
+United States,1969,99,country,owid-cross-country-literacy-rates.csv
+United States,1979,99.400002,country,owid-cross-country-literacy-rates.csv
+United States,2003,99,country,owid-cross-country-literacy-rates.csv
+Uruguay,1900,59,country,owid-cross-country-literacy-rates.csv
+Uruguay,1910,65,country,owid-cross-country-literacy-rates.csv
+Uruguay,1920,70,country,owid-cross-country-literacy-rates.csv
+Uruguay,1930,76,country,owid-cross-country-literacy-rates.csv
+Uruguay,1940,81,country,owid-cross-country-literacy-rates.csv
+Uruguay,1950,86,country,owid-cross-country-literacy-rates.csv
+Uruguay,1960,89,country,owid-cross-country-literacy-rates.csv
+Uruguay,1970,93,country,owid-cross-country-literacy-rates.csv
+Uruguay,1971,93,country,owid-cross-country-literacy-rates.csv
+Uruguay,1972,93,country,owid-cross-country-literacy-rates.csv
+Uruguay,1973,93,country,owid-cross-country-literacy-rates.csv
+Uruguay,1974,94,country,owid-cross-country-literacy-rates.csv
+Uruguay,1975,93.861069,country,owid-cross-country-literacy-rates.csv
+Uruguay,1985,95.379982,country,owid-cross-country-literacy-rates.csv
+Uruguay,1996,96.781807,country,owid-cross-country-literacy-rates.csv
+Uruguay,2006,97.789627,country,owid-cross-country-literacy-rates.csv
+Uruguay,2007,97.863892,country,owid-cross-country-literacy-rates.csv
+Uruguay,2008,98.163559,country,owid-cross-country-literacy-rates.csv
+Uruguay,2009,98.267899,country,owid-cross-country-literacy-rates.csv
+Uruguay,2010,98.072708,country,owid-cross-country-literacy-rates.csv
+Uruguay,2011,98.335899,country,owid-cross-country-literacy-rates.csv
+Uruguay,2012,98.395943,country,owid-cross-country-literacy-rates.csv
+Uruguay,2013,98.363869,country,owid-cross-country-literacy-rates.csv
+Uruguay,2014,98.435928,country,owid-cross-country-literacy-rates.csv
+Uruguay,2015,98.442101,country,owid-cross-country-literacy-rates.csv
+Uzbekistan,2000,98.642578,country,owid-cross-country-literacy-rates.csv
+Uzbekistan,2013,99.994858,country,owid-cross-country-literacy-rates.csv
+Uzbekistan,2014,99.980553,country,owid-cross-country-literacy-rates.csv
+Uzbekistan,2015,99.995193,country,owid-cross-country-literacy-rates.csv
+Vanuatu,1979,52.87392,country,owid-cross-country-literacy-rates.csv
+Vanuatu,1994,68.46003,country,owid-cross-country-literacy-rates.csv
+Vanuatu,1999,74,country,owid-cross-country-literacy-rates.csv
+Vanuatu,2004,78.080978,country,owid-cross-country-literacy-rates.csv
+Vanuatu,2014,84.510811,country,owid-cross-country-literacy-rates.csv
+Vanuatu,2015,85.058678,country,owid-cross-country-literacy-rates.csv
+Vatican,2011,100,country,owid-cross-country-literacy-rates.csv
+Venezuela,1900,28,country,owid-cross-country-literacy-rates.csv
+Venezuela,1910,29,country,owid-cross-country-literacy-rates.csv
+Venezuela,1920,32,country,owid-cross-country-literacy-rates.csv
+Venezuela,1930,36,country,owid-cross-country-literacy-rates.csv
+Venezuela,1940,42,country,owid-cross-country-literacy-rates.csv
+Venezuela,1950,51,country,owid-cross-country-literacy-rates.csv
+Venezuela,1960,62,country,owid-cross-country-literacy-rates.csv
+Venezuela,1970,76,country,owid-cross-country-literacy-rates.csv
+Venezuela,1971,77,country,owid-cross-country-literacy-rates.csv
+Venezuela,1972,78,country,owid-cross-country-literacy-rates.csv
+Venezuela,1973,79,country,owid-cross-country-literacy-rates.csv
+Venezuela,1974,80,country,owid-cross-country-literacy-rates.csv
+Venezuela,1975,80,country,owid-cross-country-literacy-rates.csv
+Venezuela,1976,81,country,owid-cross-country-literacy-rates.csv
+Venezuela,1977,82,country,owid-cross-country-literacy-rates.csv
+Venezuela,1978,83,country,owid-cross-country-literacy-rates.csv
+Venezuela,1979,83,country,owid-cross-country-literacy-rates.csv
+Venezuela,1980,84,country,owid-cross-country-literacy-rates.csv
+Venezuela,1981,84.732201,country,owid-cross-country-literacy-rates.csv
+Venezuela,1990,89.825249,country,owid-cross-country-literacy-rates.csv
+Venezuela,2001,92.979828,country,owid-cross-country-literacy-rates.csv
+Venezuela,2007,95.15464,country,owid-cross-country-literacy-rates.csv
+Venezuela,2009,95.511993,country,owid-cross-country-literacy-rates.csv
+Venezuela,2011,94.770218,country,owid-cross-country-literacy-rates.csv
+Venezuela,2015,95.399246,country,owid-cross-country-literacy-rates.csv
+Vietnam,1979,83.825943,country,owid-cross-country-literacy-rates.csv
+Vietnam,1989,87.596451,country,owid-cross-country-literacy-rates.csv
+Vietnam,1999,90.278297,country,owid-cross-country-literacy-rates.csv
+Vietnam,2000,90.156128,country,owid-cross-country-literacy-rates.csv
+Vietnam,2009,93.520447,country,owid-cross-country-literacy-rates.csv
+Vietnam,2015,94.514267,country,owid-cross-country-literacy-rates.csv
+Virgin Islands,2005,90,country,owid-cross-country-literacy-rates.csv
+Wallis and Futuna,1969,50,country,owid-cross-country-literacy-rates.csv
+Yemen,1994,37.09,country,owid-cross-country-literacy-rates.csv
+Yemen,2004,54.199181,country,owid-cross-country-literacy-rates.csv
+Yemen,2014,68.789421,country,owid-cross-country-literacy-rates.csv
+Yemen,2015,69.961952,country,owid-cross-country-literacy-rates.csv
+Zambia,1990,64.99826,country,owid-cross-country-literacy-rates.csv
+Zambia,1999,68.001793,country,owid-cross-country-literacy-rates.csv
+Zambia,2002,69.149223,country,owid-cross-country-literacy-rates.csv
+Zambia,2007,61.428291,country,owid-cross-country-literacy-rates.csv
+Zambia,2010,83.007668,country,owid-cross-country-literacy-rates.csv
+Zambia,2015,85.117264,country,owid-cross-country-literacy-rates.csv
+Zimbabwe,1982,77.794167,country,owid-cross-country-literacy-rates.csv
+Zimbabwe,1992,83.512581,country,owid-cross-country-literacy-rates.csv
+Zimbabwe,2011,83.58271,country,owid-cross-country-literacy-rates.csv
+Zimbabwe,2015,86.873482,country,owid-cross-country-literacy-rates.csv
