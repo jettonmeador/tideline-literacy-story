@@ -64,8 +64,8 @@
   const GAP_YEARS = 20; // estimates further apart than this are joined with a dashed line
   const firstYear = world[0].year, lastYear = world[world.length - 1].year;
 
-  const COMPARE = { highlight: 'Russia', others: ['Sweden', 'United Kingdom', 'Haiti'] };
-  const explore = { picked: ['India'], highlight: 'India' };
+  const COMPARE = { highlight: 'India', others: ['Italy', 'Mexico'] };
+  const explore = { picked: ['Brazil'], highlight: 'Brazil' };
 
   function stateFor(step) {
     switch (step) {
@@ -81,9 +81,10 @@
   }
 
   const NOTES = [
+    // below: the note hangs under the point and reads to the right (used where the line above is busy).
     { year: 1930, lines: ['1920 to 1930', 'A pause: ' + pct(WORLD, 1920) + ' to ' + pct(WORLD, 1930)] },
-    { year: 1950, lines: ['1950: ' + pct(WORLD, 1950), 'Most adults can read'] },
-    { year: 2000, lines: ['2000: ' + pct(WORLD, 2000), 'Gains slow near the top'] }
+    { year: 1950, below: true, lines: ['1950: ' + pct(WORLD, 1950), 'A dip to question'] },
+    { year: 1975, lines: ['1975: ' + pct(WORLD, 1975), 'A clear majority'] }
   ];
 
   function rangeText(entity) {
@@ -97,8 +98,8 @@
     switch (s.step) {
       case 1: return `In ${firstYear}, an estimated ${pct(WORLD, firstYear)} of the world’s adults could read and write.`;
       case 2: return `World adult literacy rose slowly, from ${pct(WORLD, firstYear)} in ${firstYear} to ${pct(WORLD, 1900)} in 1900.`;
-      case 3: return `World adult literacy climbed from ${pct(WORLD, 1900)} in 1900 to ${pct(WORLD, lastYear)} in ${lastYear}, with a pause between 1920 and 1930, a majority by 1950 and slower gains after 2000.`;
-      case 4: return `Sweden started at ${pct('Sweden', 1820)} in 1820, the United Kingdom at ${pct('United Kingdom', 1820)} in 1820 and Russia (highlighted) at ${pct('Russia', 1820)} in 1820; Russia reached ${pct('Russia', 2015)} in 2015 and Haiti rose from ${pct('Haiti', 1900)} in 1900 to ${pct('Haiti', 2015)} in 2015, while the world reached ${pct(WORLD, lastYear)} in ${lastYear}.`;
+      case 3: return `World adult literacy climbed from ${pct(WORLD, 1900)} in 1900 to ${pct(WORLD, lastYear)} in ${lastYear}, with a pause between 1920 and 1930, a dip from ${pct(WORLD, 1940)} in 1940 to ${pct(WORLD, 1950)} in 1950 that may reflect changes in counting, and ${pct(WORLD, 1975)} by 1975.`;
+      case 4: return `India (highlighted) rose from ${pct('India', 1901)} in 1901 to ${pct('India', 2024)} in 2024, Mexico from ${pct('Mexico', 1900)} in 1900 to ${pct('Mexico', 2024)} in 2024 and Italy from ${pct('Italy', 1901)} in 1901 to ${pct('Italy', 2019)} in 2019, while the world reached ${pct(WORLD, lastYear)} in ${lastYear}.`;
       default: {
         const parts = [];
         if (s.highlight) parts.push(`${s.highlight} (highlighted) ${rangeText(s.highlight)}`);
@@ -174,7 +175,12 @@
       if (solid) el('path', { d: solid, class: cls }, g);
       if (dashed) el('path', { d: dashed, class: cls + ' chart-gap' }, g);
       const r = kind === 'main' ? 3.5 : kind === 'highlight' ? 3 : 2.5;
-      pts.forEach(p => el('circle', { cx: x(p.year), cy: y(p.value), r, class: 'chart-dot--' + kind }, g));
+      // A dot marks each estimate, except inside runs of yearly estimates, where dots would blur into the line.
+      pts.forEach((p, i) => {
+        const dense = i > 0 && i < pts.length - 1 && p.year - pts[i - 1].year <= 2 && pts[i + 1].year - p.year <= 2;
+        const c = el('circle', { cx: x(p.year), cy: y(p.value), r, class: 'chart-dot--' + kind }, g);
+        if (dense) c.setAttribute('visibility', 'hidden');
+      });
       return g;
     }
 
@@ -233,10 +239,11 @@
         const p = world.find(d => d.year === n.year);
         const px = x(p.year), py = y(p.value);
         const lift = narrow ? 14 : 22;
-        const bottom = py - lift;
-        el('line', { x1: px, x2: px, y1: py - 6, y2: bottom, class: 'chart-note-line' }, over);
+        const end = n.below ? py + lift : py - lift;
+        el('line', { x1: px, x2: px, y1: n.below ? py + 6 : py - 6, y2: end, class: 'chart-note-line' }, over);
         el('circle', { cx: px, cy: py, r: 6, class: 'chart-note-dot' }, over);
-        const t = el('text', { x: px, y: bottom - 4 - (n.lines.length - 1) * (lineH - 1), 'text-anchor': 'end', class: 'chart-note chart-halo' }, over);
+        const ty = n.below ? end + lineH : end - 4 - (n.lines.length - 1) * (lineH - 1);
+        const t = el('text', { x: px, y: ty, 'text-anchor': n.below ? 'start' : 'end', class: 'chart-note chart-halo' }, over);
         n.lines.forEach((ln, i) => {
           const sp = el('tspan', { x: px, dy: i ? lineH - 1 : 0, class: i ? '' : 'chart-note__year' }, t);
           sp.textContent = ln;

@@ -1,19 +1,18 @@
 #!/usr/bin/env node
 /*
-  Build data/literacy.csv and data/literacy.js from the two raw
-  Our World in Data files in data/raw/.
+  Build data/literacy.csv and data/literacy.js from the raw Our World in
+  Data file in data/raw/ (chart "Literate and illiterate world population",
+  https://ourworldindata.org/grapher/literate-and-illiterate-world-population).
 
-  - World series: data/raw/owid-global-literacy-since-1800.csv
-    (column "Literate world population ..."). Rows from 1820 on.
-    OWID notes its 1800 row is a copy of 1820, so the story starts in 1820.
-  - Country series: data/raw/owid-cross-country-literacy-rates.csv.
-    Rows from 1820 on. World Bank regional and income-group aggregates
-    and that file's own "World" rows are left out, so every country line
-    is a country or territory and the only world line is the one above.
-
-  Values are copied exactly as published (no rounding). The page rounds
-  for display only. literacy.js is the same rows as a script, so the
-  page also works when opened straight from disk (file://).
+  - Uses the "Literate" column: share of adults (15+) who can read and write.
+  - Rows from 1820 on (the story's first year; earlier rows are 50- to
+    100-year period estimates for a few European countries).
+  - "World" becomes the world series. Regional (SDG) and income-group
+    aggregates are left out, so every other line is a country or territory
+    (historical states such as the USSR stay in).
+  - Values are copied exactly as published (no rounding). The page rounds
+    for display only. literacy.js is the same rows as a script, so the
+    page also works when opened straight from disk (file://).
 
   Usage: node scripts/build-data.cjs
 */
@@ -21,12 +20,13 @@ const fs = require('fs');
 const path = require('path');
 
 const root = path.resolve(__dirname, '..');
-const raw = f => fs.readFileSync(path.join(root, 'data/raw', f), 'utf8');
+const RAW = 'owid-literate-and-illiterate-world-population.csv';
+const text = fs.readFileSync(path.join(root, 'data/raw', RAW), 'utf8');
 
 // Minimal CSV parser (handles quoted fields with commas).
-function parse(text) {
+function parse(t) {
   const rows = [];
-  for (const line of text.split(/\r?\n/)) {
+  for (const line of t.split(/\r?\n/)) {
     if (!line.trim()) continue;
     const out = []; let cur = '', q = false;
     for (let i = 0; i < line.length; i++) {
@@ -43,41 +43,29 @@ function parse(text) {
 }
 
 const START = 1820;
-const AGGREGATES = new Set([
-  'World', 'Arab World', 'Caribbean small states', 'Central Europe and the Baltics',
-  'Early-demographic dividend', 'East Asia & Pacific', 'East Asia & Pacific (IDA & IBRD)',
-  'East Asia & Pacific (excluding high income)', 'Europe & Central Asia',
-  'Europe & Central Asia (IDA & IBRD)', 'Europe & Central Asia (excluding high income)',
-  'Fragile and conflict affected situations', 'Heavily indebted poor countries (HIPC)',
-  'IBRD only', 'IDA & IBRD total', 'IDA blend', 'IDA only', 'IDA total',
-  'Late-demographic dividend', 'Latin America & Caribbean', 'Latin America & Caribbean (IDA & IBRD)',
-  'Latin America & Caribbean (excluding high income)', 'Least developed countries: UN classification',
-  'Low income', 'Lower middle income', 'Middle East & North Africa', 'Middle East & North Africa (IDA & IBRD)',
-  'Middle East & North Africa (excluding high income)', 'Middle income', 'Other small states',
-  'Pacific island small states', 'Pre-demographic dividend', 'Small states', 'South Asia',
-  'South Asia (IDA & IBRD)', 'Sub-Saharan Africa', 'Sub-Saharan Africa (IDA & IBRD)',
-  'Sub-Saharan Africa (excluding high income)', 'Upper middle income'
-]);
+const isAggregate = e => / \(SDG\)$/.test(e) || /income countries$/.test(e);
+
+const [header, ...body] = parse(text);
+const col = name => { const i = header.indexOf(name); if (i < 0) throw new Error(`Column "${name}" not found in ${RAW}`); return i; };
+const iE = col('Entity'), iY = col('Year'), iL = col('Literate');
 
 const out = [];
-const world = parse(raw('owid-global-literacy-since-1800.csv'));
-for (const [entity, year, lit] of world.slice(1)) {
-  if (+year >= START) out.push({ entity, year: +year, value: lit, series: 'world', source: 'owid-global-literacy-since-1800.csv' });
-}
-const countries = parse(raw('owid-cross-country-literacy-rates.csv'));
-for (const [entity, year, lit] of countries.slice(1)) {
-  if (+year >= START && !AGGREGATES.has(entity)) out.push({ entity, year: +year, value: lit, series: 'country', source: 'owid-cross-country-literacy-rates.csv' });
+for (const r of body) {
+  const entity = r[iE], year = +r[iY], lit = r[iL];
+  if (year < START || lit === '' || isAggregate(entity)) continue;
+  out.push({ entity, year, value: lit, series: entity === 'World' ? 'world' : 'country' });
 }
 out.sort((a, b) => (a.series === b.series ? 0 : a.series === 'world' ? -1 : 1) || a.entity.localeCompare(b.entity) || a.year - b.year);
 
 const csvField = s => /[",]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
-const header = 'entity,year,literacy_rate_pct,series,source_file';
-const lines = out.map(r => [r.entity, r.year, r.value, r.series, r.source].map(String).map(csvField).join(','));
-fs.writeFileSync(path.join(root, 'data/literacy.csv'), [header, ...lines].join('\n') + '\n');
+const head = 'entity,year,literacy_rate_pct,series';
+const lines = out.map(r => [r.entity, r.year, r.value, r.series].map(String).map(csvField).join(','));
+fs.writeFileSync(path.join(root, 'data/literacy.csv'), [head, ...lines].join('\n') + '\n');
 
 const js = '/* Generated by scripts/build-data.cjs from data/literacy.csv. Do not edit by hand. */\n' +
-  'window.LITERACY_CSV = ' + JSON.stringify([header, ...lines].join('\n')) + ';\n';
+  'window.LITERACY_CSV = ' + JSON.stringify([head, ...lines].join('\n')) + ';\n';
 fs.writeFileSync(path.join(root, 'data/literacy.js'), js);
 
+const world = out.filter(r => r.series === 'world');
 const nCountries = new Set(out.filter(r => r.series === 'country').map(r => r.entity)).size;
-console.log(`Wrote ${out.length} rows (${out.filter(r => r.series === 'world').length} world, ${nCountries} countries and territories).`);
+console.log(`Wrote ${out.length} rows: world ${world[0].year} to ${world[world.length - 1].year} (${world.length} rows), ${nCountries} countries and territories.`);

@@ -10,8 +10,8 @@ One line chart stays on screen while 5 steps scroll past:
 
 1. **The starting point.** The 1820 world value as a big number.
 2. **The 1800s.** The world line draws itself forward to 1900.
-3. **The 1900s to today.** The line continues to 2016, with 3 notes at turning points.
-4. **Different starting lines.** Russia (highlighted) against Sweden, the United Kingdom and Haiti.
+3. **The 1900s to today.** The line continues to 2024, with 3 notes at turning points.
+4. **Different starting lines.** India (highlighted) against Mexico and Italy.
 5. **Explore.** Learners search for and pick up to 3 countries.
 
 Every chart state has a one-sentence summary (also announced to screen readers) and a Show table button.
@@ -21,7 +21,7 @@ Every chart state has a one-sentence summary (also announced to screen readers) 
 | File | What it is |
 | --- | --- |
 | `index.html`, `story.css`, `story.js` | The page. Plain SVG and JavaScript, no libraries. |
-| `data/` | The CSV, the raw Our World in Data files and a note on source and license. See `data/README.md`. |
+| `data/` | The CSV, the raw Our World in Data download and a note on source and license. See `data/README.md`. |
 | `docs/number-sources.md` | Every number shown on the page and the CSV line it comes from. Generated. |
 | `tokens.css`, `components.css`, `CLAUDE.md`, `scripts/check.cjs`, `assets/`, favicons | Copied from the Tideline brand kit. |
 
@@ -29,6 +29,7 @@ Every chart state has a one-sentence summary (also announced to screen readers) 
 
 ```bash
 node scripts/build-data.cjs        # rebuild data/literacy.csv and data/literacy.js from data/raw/
+node scripts/fill-numbers.cjs      # write CSV values into the number spans in index.html
 node scripts/check.cjs index.html  # Tideline brand check: contrast, controls, phone width, tokens
 node scripts/verify-numbers.cjs    # every number on the page matches the CSV; writes docs/number-sources.md
 ```

@@ -74,4 +74,4 @@ Save finished work to `main` unless told otherwise.
 - The rules above are copied unchanged from the brand kit (github.com/jettonmeador/brand-kit). Project notes follow.
 - Every number on the page must come from `data/literacy.csv`. In the prose, wrap numbers in `<span class="num" data-entity=".." data-year="..">` or `data-year-of="Entity|Year"`. The script fills them from the data, and `node scripts/verify-numbers.cjs` fails if any of them, or any chart label or summary, doesn't match the CSV.
 - After changing the page, run `node scripts/check.cjs index.html` and `node scripts/verify-numbers.cjs`, then look at desktop and phone screenshots.
-- To refresh the data, replace the files in `data/raw/`, run `node scripts/build-data.cjs`, then check the step text still holds.
+- To refresh the data, replace the files in `data/raw/`, run `node scripts/build-data.cjs` and `node scripts/fill-numbers.cjs`, then check the step text still says something true.
