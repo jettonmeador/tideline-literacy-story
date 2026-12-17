@@ -1,56 +1,14 @@
 /* =====================================================================
    Two centuries of learning to read · story script
    Plain SVG, no libraries. Every number shown comes from
-   data/literacy.csv (loaded as data/literacy.js).
+   data/literacy.csv (loaded as data/literacy.js, read by literacy-core.js).
    ===================================================================== */
 (function () {
   'use strict';
 
-  // ---------- Data ----------
-  const csv = window.LITERACY_CSV || '';
-  const series = new Map(); // entity -> [{ year, value, row }]
-  csv.split('\n').forEach((line, i) => {
-    if (i === 0 || !line.trim()) return;
-    const f = []; let cur = '', q = false;
-    for (let k = 0; k < line.length; k++) {
-      const c = line[k];
-      if (q) { if (c === '"' && line[k + 1] === '"') { cur += '"'; k++; } else if (c === '"') q = false; else cur += c; }
-      else if (c === '"') q = true; else if (c === ',') { f.push(cur); cur = ''; } else cur += c;
-    }
-    f.push(cur);
-    const [entity, year, value] = f;
-    if (!series.has(entity)) series.set(entity, []);
-    series.get(entity).push({ year: +year, value: +value, row: i + 1 }); // row = line number in the CSV file
-  });
-  series.forEach(pts => pts.sort((a, b) => a.year - b.year));
-
-  const WORLD = 'World';
-  const world = series.get(WORLD) || [];
-  const countries = [...series.keys()].filter(k => k !== WORLD).sort((a, b) => a.localeCompare(b));
-
-  function point(entity, year) {
-    const p = (series.get(entity) || []).find(d => d.year === +year);
-    if (!p) console.error(`No CSV row for ${entity} ${year}`);
-    return p;
-  }
-  // Round for display. A value just under 100 keeps one decimal, so 99.7 never shows as 100.
-  const fmt = (v, dp = 0) => {
-    v = Number(v);
-    if (dp === 0 && v >= 99.5 && v < 100) dp = 1;
-    return v.toFixed(dp);
-  };
-  const pct = (entity, year, dp = 0) => fmt(point(entity, year).value, dp) + '%';
-
-  // Fill every number in the prose from the data, so the text can't drift from the CSV.
-  document.querySelectorAll('.num[data-entity]').forEach(el => {
-    const p = point(el.dataset.entity, el.dataset.year);
-    if (p) el.textContent = fmt(p.value, +(el.dataset.dp || 0));
-  });
-  document.querySelectorAll('.num[data-year-of]').forEach(el => {
-    const [e, y] = el.dataset.yearOf.split('|');
-    const p = point(e, y);
-    if (p) el.textContent = String(p.year);
-  });
+  // ---------- Data (shared with the worksheet: literacy-core.js) ----------
+  const { series, world, countries, WORLD, point, fmt, pct } = window.Literacy;
+  window.Literacy.fillNumbers(document);
 
   // ---------- Motion ----------
   const cssMs = name => {
@@ -280,6 +238,12 @@
       });
     }
 
+    // Points the reader can hover, tap or step through with the arrow keys.
+    const hitSeries = [{ name: WORLD, kind: 'main', pts: world.filter(d => d.year <= s.extent) }];
+    if (s.highlight) hitSeries.push({ name: s.highlight, kind: 'highlight', pts: series.get(s.highlight) });
+    s.others.forEach(c => hitSeries.push({ name: c, kind: 'other', pts: series.get(c) }));
+    readout.setScene(hitSeries.map(h => ({ ...h, pts: h.pts.map(p => ({ year: p.year, value: p.value, cx: x(p.year), cy: y(p.value) })) })), W, H);
+
     // The running animation (if any) always draws into the latest SVG.
     live.setClip = setClip;
     live.over = over;
@@ -326,6 +290,102 @@
       requestAnimationFrame(() => requestAnimationFrame(() => { layer.style.opacity = '1'; }));
     });
   }
+
+  // ---------- Exact values: hover, tap or arrow keys ----------
+  const readout = (function () {
+    const tip = document.getElementById('chart-tip');
+    const live = document.getElementById('chart-readout');
+    let scene = [], size = [0, 0], active = null; // active = { si, pi }
+
+    const find = (name, year) => {
+      for (let si = 0; si < scene.length; si++) {
+        if (scene[si].name !== name) continue;
+        const pi = scene[si].pts.findIndex(p => p.year === year);
+        if (pi > -1) return { si, pi };
+      }
+      return null;
+    };
+    function textFor(a) {
+      const sr = scene[a.si], p = sr.pts[a.pi];
+      return { title: `${sr.name}, ${p.year}`, body: `${fmt(p.value, 1)}% of adults could read and write` };
+    }
+    function draw(announce) {
+      svg.querySelectorAll('.chart-focus').forEach(n => n.remove());
+      if (!active) { tip.hidden = true; return; }
+      const sr = scene[active.si], p = sr.pts[active.pi];
+      el('circle', { cx: p.cx, cy: p.cy, r: 8, class: 'chart-focus' }, svg);
+      const t = textFor(active);
+      tip.textContent = '';
+      const b = document.createElement('strong'); b.textContent = t.title;
+      const v = document.createElement('span'); v.textContent = t.body;
+      tip.append(b, v);
+      tip.hidden = false;
+      // Sit above the point; flip below near the top and to the left near the right edge.
+      const tw = tip.offsetWidth, th = tip.offsetHeight, gap = 14;
+      let left = p.cx - tw / 2, top = p.cy - th - gap;
+      if (top < 0) top = p.cy + gap;
+      left = Math.max(0, Math.min(size[0] - tw, left));
+      tip.style.left = left + 'px'; tip.style.top = top + 'px';
+      if (announce) live.textContent = `${t.title}: ${t.body}.`;
+    }
+    function nearest(px, py, reach) {
+      let best = null, bd = reach * reach;
+      scene.forEach((sr, si) => sr.pts.forEach((p, pi) => {
+        const d = (p.cx - px) ** 2 + (p.cy - py) ** 2;
+        if (d <= bd) { bd = d; best = { si, pi }; }
+      }));
+      return best;
+    }
+    function fromPointer(e) {
+      const r = chartBox.getBoundingClientRect();
+      const hit = nearest(e.clientX - r.left, e.clientY - r.top, e.pointerType === 'mouse' ? 24 : 36);
+      active = hit;
+      draw(false);
+    }
+    chartBox.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') fromPointer(e); });
+    chartBox.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') fromPointer(e); });
+    chartBox.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && document.activeElement !== chartBox) { active = null; draw(false); } });
+    document.addEventListener('pointerdown', e => { if (!chartBox.contains(e.target) && active) { active = null; draw(false); } });
+
+    chartBox.addEventListener('focus', () => {
+      if (!active && scene.length) active = { si: 0, pi: scene[0].pts.length - 1 };
+      draw(true);
+    });
+    chartBox.addEventListener('blur', () => { active = null; draw(false); });
+    chartBox.addEventListener('keydown', e => {
+      if (!scene.length) return;
+      if (!active) active = { si: 0, pi: scene[0].pts.length - 1 };
+      let { si, pi } = active;
+      const sr = scene[si];
+      switch (e.key) {
+        case 'ArrowLeft': pi = Math.max(0, pi - 1); break;
+        case 'ArrowRight': pi = Math.min(sr.pts.length - 1, pi + 1); break;
+        case 'Home': pi = 0; break;
+        case 'End': pi = sr.pts.length - 1; break;
+        case 'ArrowUp': case 'ArrowDown': {
+          // Move to another line, keeping the nearest year.
+          si = (si + (e.key === 'ArrowDown' ? 1 : scene.length - 1)) % scene.length;
+          const yr = sr.pts[pi].year, pts = scene[si].pts;
+          pi = pts.reduce((b, p, i) => Math.abs(p.year - yr) < Math.abs(pts[b].year - yr) ? i : b, 0);
+          break;
+        }
+        case 'Escape': active = null; draw(false); return;
+        default: return;
+      }
+      e.preventDefault();
+      active = { si, pi };
+      draw(true);
+    });
+
+    return {
+      setScene(next, W, H) {
+        const keep = active && scene[active.si] ? { name: scene[active.si].name, year: scene[active.si].pts[active.pi].year } : null;
+        scene = next.filter(sr => sr.pts.length); size = [W, H];
+        active = keep ? find(keep.name, keep.year) : null;
+        draw(false);
+      }
+    };
+  })();
 
   // ---------- Summary and table ----------
   const summaryEl = document.getElementById('chart-summary');
@@ -429,8 +489,10 @@
         explore.picked.push(c);
         if (!explore.highlight || !explore.picked.includes(explore.highlight)) explore.highlight = c;
         status.textContent = `Added ${c}.`;
+        linkTouched = true;
       } else {
         removeCountry(c, false);
+        linkTouched = true;
         status.textContent = `Removed ${c}.`;
       }
       syncExplore();
@@ -486,7 +548,7 @@
         hb.type = 'button'; hb.className = 'tl-btn tl-btn--quiet tl-btn--sm';
         hb.textContent = 'Highlight'; hb.setAttribute('aria-label', `Highlight ${c}`);
         hb.addEventListener('click', () => {
-          explore.highlight = c; status.textContent = `${c} is now highlighted.`;
+          explore.highlight = c; linkTouched = true; status.textContent = `${c} is now highlighted.`;
           syncExplore();
           const again = [...pickedList.querySelectorAll('button')].find(b => b.dataset.remove === c);
           if (again) again.focus();
@@ -498,6 +560,7 @@
       rb.textContent = 'Remove'; rb.dataset.remove = c; rb.setAttribute('aria-label', `Remove ${c}`);
       rb.addEventListener('click', () => {
         removeCountry(c);
+        linkTouched = true;
         status.textContent = `Removed ${c}.`;
         syncExplore();
         search.focus();
@@ -506,11 +569,72 @@
       li.append(name, actions);
       pickedList.appendChild(li);
     });
+    updateShare();
     if (activeStep === 5) apply(5, false);
   }
 
+  // ---------- Share link: ?countries=A,B,C#explore (the first one is highlighted) ----------
+  const shareUrl = document.getElementById('share-url');
+  const shareCopy = document.getElementById('share-copy');
+  const shareStatus = document.getElementById('share-status');
+  let linkTouched = false; // only rewrite the address bar once someone changes the picks or arrives by link
+
+  function linkFor() {
+    const order = explore.picked.includes(explore.highlight)
+      ? [explore.highlight, ...explore.picked.filter(c => c !== explore.highlight)] : explore.picked.slice();
+    const base = location.href.split('#')[0].split('?')[0];
+    const q = order.length ? '?countries=' + order.map(encodeURIComponent).join(',') : '';
+    return base + q + '#explore';
+  }
+  function updateShare() {
+    const url = linkFor();
+    shareUrl.value = url;
+    shareStatus.textContent = '';
+    if (linkTouched && history.replaceState) {
+      try { history.replaceState(null, '', url.slice(url.indexOf('?') > -1 ? url.indexOf('?') : url.indexOf('#'))); } catch (e) { /* file:// in some browsers */ }
+    }
+  }
+  shareUrl.addEventListener('focus', () => shareUrl.select());
+  shareCopy.addEventListener('click', async () => {
+    const url = shareUrl.value;
+    let ok = false;
+    try { await navigator.clipboard.writeText(url); ok = true; } catch (e) {
+      shareUrl.focus(); shareUrl.select();
+      try { ok = document.execCommand('copy'); } catch (e2) { ok = false; }
+    }
+    shareStatus.textContent = ok ? 'Link copied. Paste it into a message or your class page.' : 'Your browser blocked copying. The link is selected above: copy it with Ctrl+C or Cmd+C.';
+  });
+
+  // Read picks from the address, if any.
+  function readLink() {
+    const raw = new URLSearchParams(location.search).get('countries');
+    if (raw == null) return false;
+    const byKey = new Map(countries.map(c => [norm(c), c]));
+    const found = [], missing = [];
+    raw.split(',').map(t => t.trim()).filter(Boolean).forEach(t => {
+      const c = byKey.get(norm(t));
+      if (c && !found.includes(c)) found.push(c); else if (!c) missing.push(t);
+    });
+    explore.picked = found.slice(0, MAX);
+    explore.highlight = explore.picked[0] || null;
+    linkTouched = true;
+    const parts = [];
+    if (explore.picked.length) parts.push(`Showing the comparison from your link: ${explore.picked.join(', ')}.`);
+    if (found.length > MAX) parts.push(`The chart shows up to ${MAX} countries, so the rest were left out.`);
+    if (missing.length) parts.push(`We couldn’t find ${missing.map(m => '“' + m + '”').join(', ')} in the data.`);
+    status.textContent = parts.join(' ');
+    return true;
+  }
+
   // ---------- Start ----------
+  const fromLink = readLink();
   syncExplore();
   apply(1, false);
+  if (fromLink) {
+    // Arriving from a shared link: go straight to explore mode.
+    document.getElementById('explore').scrollIntoView();
+    activeStep = 5; apply(5, false);
+    document.fonts && document.fonts.ready.then(() => { if (activeStep === 5) document.getElementById('explore').scrollIntoView(); });
+  }
   onScroll();
 })();

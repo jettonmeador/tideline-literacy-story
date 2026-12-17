@@ -1,0 +1,116 @@
+/* =====================================================================
+   Two centuries of learning to read · worksheet styles (screen and print)
+   Requires tokens.css and components.css. Tokens only: no raw colors.
+   ===================================================================== */
+
+/* ---------- Screen ---------- */
+.ws-toolbar { background: var(--tl-bg); border-bottom: var(--tl-border-hairline) solid var(--tl-border); }
+.ws-toolbar__inner {
+  max-width: var(--tl-width-text); margin: 0 auto;
+  padding: var(--tl-space-3) var(--tl-space-5);
+  display: flex; flex-wrap: wrap; gap: var(--tl-space-3); align-items: center; justify-content: space-between;
+}
+.ws-toolbar .tl-btn--sm { min-height: 44px; }
+
+.ws {
+  max-width: var(--tl-width-text);
+  margin: var(--tl-space-6) auto var(--tl-space-8);
+  padding: var(--tl-space-7) var(--tl-space-6);
+  background: var(--tl-bg-raised);
+  border: var(--tl-border-hairline) solid var(--tl-border);
+  border-radius: var(--tl-radius-sm);
+}
+
+.ws-head { border-bottom: var(--tl-border-accent) solid var(--tl-accent); padding-bottom: var(--tl-space-5); margin-bottom: var(--tl-space-6); }
+.ws-head__logo { display: block; height: var(--tl-space-7); width: auto; margin-bottom: var(--tl-space-4); }
+.ws-title {
+  font-family: var(--tl-font-heading); font-weight: var(--tl-weight-regular);
+  font-size: var(--tl-text-2xl); line-height: var(--tl-leading-tight); letter-spacing: var(--tl-tracking-tight);
+  margin: var(--tl-space-2) 0 var(--tl-space-3);
+}
+.ws-intro { margin: 0 0 var(--tl-space-5); }
+.ws-name { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: var(--tl-space-5); }
+.ws-name p { display: flex; align-items: flex-end; gap: var(--tl-space-2); margin: 0; font-size: var(--tl-text-sm); font-weight: var(--tl-weight-semibold); }
+.ws-fill { flex: 1; min-width: var(--tl-space-7); border-bottom: var(--tl-border-hairline) solid var(--tl-border-control); height: var(--tl-space-5); }
+
+.ws-part { margin-bottom: var(--tl-space-7); }
+.ws-part__title {
+  font-family: var(--tl-font-heading); font-weight: var(--tl-weight-semibold);
+  font-size: var(--tl-text-lg); line-height: var(--tl-leading-snug);
+  margin: 0 0 var(--tl-space-4); padding-bottom: var(--tl-space-2);
+  border-bottom: var(--tl-border-hairline) solid var(--tl-border);
+}
+.ws-lede { margin: 0 0 var(--tl-space-4); }
+
+.ws-figure { margin: 0 0 var(--tl-space-5); }
+.ws-figure__title { font-weight: var(--tl-weight-semibold); font-size: var(--tl-text-sm); margin-bottom: var(--tl-space-2); }
+.ws-figure__note { font-size: var(--tl-text-xs); color: var(--tl-text-muted); margin: var(--tl-space-2) 0 0; }
+.ws-chart { display: block; width: 100%; height: auto; }
+.ws-chart__grid { stroke: var(--tl-chart-grid); stroke-width: 1; }
+.ws-chart__base { stroke: var(--tl-chart-axis); stroke-width: 1; }
+.ws-chart__tick { fill: var(--tl-chart-axis); font-family: var(--tl-font-body); font-size: var(--tl-text-xs); }
+.ws-chart__line { fill: none; stroke: var(--tl-chart-primary); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.ws-chart__line--gap { stroke-dasharray: 2 5; }
+.ws-chart__dot { fill: var(--tl-chart-primary); }
+
+.ws-questions { margin: 0; padding-left: var(--tl-space-5); }
+.ws-q { margin-bottom: var(--tl-space-5); break-inside: avoid; }
+.ws-q > p { margin: 0 0 var(--tl-space-1); }
+.ws-lines span { display: block; height: var(--tl-space-6); border-bottom: var(--tl-border-hairline) solid var(--tl-border-control); }
+
+.ws-table { width: 100%; max-width: 28rem; border-collapse: collapse; font-size: var(--tl-text-sm); margin: 0 0 var(--tl-space-5); }
+.ws-table caption { text-align: left; font-weight: var(--tl-weight-semibold); padding-bottom: var(--tl-space-2); }
+.ws-table th, .ws-table td { text-align: left; padding: var(--tl-space-1) var(--tl-space-3); border-bottom: var(--tl-border-hairline) solid var(--tl-border); }
+.ws-table thead th { border-bottom: var(--tl-border-hairline) solid var(--tl-border-control); }
+.ws-table .is-num { text-align: right; font-variant-numeric: tabular-nums; }
+
+.ws-boxes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--tl-space-4); }
+.ws-box { border: var(--tl-border-hairline) solid var(--tl-border-control); border-radius: var(--tl-radius-sm); padding: var(--tl-space-3) var(--tl-space-4) var(--tl-space-4); break-inside: avoid; }
+.ws-box h3 { font-size: var(--tl-text-sm); font-weight: var(--tl-weight-semibold); margin: 0; }
+
+/* Answers: hidden on the student version, shown with ?answers=1 */
+.ws-answer { display: none; margin: var(--tl-space-2) 0 0; padding: var(--tl-space-2) var(--tl-space-3); background: var(--tl-color-teal-tint); border-left: var(--tl-border-accent) solid var(--tl-color-teal); }
+.ws-answer__tag { font-weight: var(--tl-weight-semibold); color: var(--tl-color-teal); }
+.show-answers .ws-answer { display: block; }
+.show-answers .ws-lines { display: none; }
+
+.ws-foot { border-top: var(--tl-border-hairline) solid var(--tl-border); padding-top: var(--tl-space-3); }
+.ws-foot p { margin: 0; font-size: var(--tl-text-xs); color: var(--tl-text-muted); }
+
+@media (max-width: 640px) {
+  .ws { margin: 0; padding: var(--tl-space-5) var(--tl-space-4); border: 0; border-radius: 0; }
+  .ws-toolbar__inner { padding: var(--tl-space-3) var(--tl-space-4); }
+  .ws-name { grid-template-columns: minmax(0, 1fr); gap: var(--tl-space-3); }
+  .ws-boxes { grid-template-columns: minmax(0, 1fr); }
+  .ws-title { font-size: var(--tl-text-xl); }
+}
+
+/* ---------- Print ----------
+   Letter or A4, black text on white. The page margin is the one raw
+   length here: custom properties don't reach the @page context. */
+@page { margin: 14mm 16mm; }
+
+@media print {
+  body.tl-base { background: var(--tl-color-surface); font-size: var(--tl-text-sm); }
+  .ws-toolbar { display: none; }
+  .ws { max-width: none; margin: 0; padding: 0; border: 0; }
+  .ws-head { padding-bottom: var(--tl-space-3); margin-bottom: var(--tl-space-3); }
+  .ws-part__title { margin-bottom: var(--tl-space-3); }
+  .ws-head__logo { height: var(--tl-space-5); margin-bottom: var(--tl-space-1); }
+  .ws-title { margin: var(--tl-space-1) 0 var(--tl-space-2); }
+  .ws-title { font-size: var(--tl-text-xl); }
+  .ws-part { margin-bottom: var(--tl-space-5); }
+  .ws-part--break { break-before: page; }
+  .ws-intro { margin-bottom: var(--tl-space-3); }
+  .ws-figure { margin-bottom: var(--tl-space-3); }
+  .ws-table th, .ws-table td { padding-top: 0; padding-bottom: 0; }
+  .ws-table { margin-bottom: var(--tl-space-3); }
+  .ws-part__title { break-after: avoid; }
+  .ws-figure { break-inside: avoid; }
+  .ws-q { margin-bottom: var(--tl-space-3); }
+  .ws-lines span { height: var(--tl-space-6); }
+  .ws-table { break-inside: avoid; }
+  .ws-answer { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .ws-chart__line, .ws-chart__dot { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  a { color: var(--tl-text); text-decoration: none; }
+}

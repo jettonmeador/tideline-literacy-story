@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student worksheet · Two centuries of learning to read · Tideline Learning Studio</title>
+<meta name="description" content="A printable student worksheet for the data story Two centuries of learning to read.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="worksheet.css">
+</head>
+<body class="tl-base">
+
+<div class="ws-toolbar" role="region" aria-label="Worksheet tools">
+  <div class="ws-toolbar__inner">
+    <a class="tl-btn tl-btn--quiet tl-btn--sm" href="index.html">Back to the story</a>
+    <div class="tl-btn-group">
+      <a class="tl-btn tl-btn--secondary tl-btn--sm" id="answers-toggle" href="worksheet.html?answers=1">Show answers</a>
+      <button type="button" class="tl-btn tl-btn--primary tl-btn--sm" id="print-btn">Print worksheet</button>
+    </div>
+  </div>
+</div>
+
+<main class="ws">
+  <header class="ws-head">
+    <img class="ws-head__logo" src="assets/logo-lockup.svg" alt="Tideline Learning Studio" width="158" height="48">
+    <span class="tl-label ws-head__kind" id="ws-kind">Student worksheet</span>
+    <h1 class="ws-title">Two centuries of learning to read</h1>
+    <p class="ws-intro">Use the chart, the table and the online story to answer the questions. Each figure is the share of adults (15 and over) who can read and write. “Percentage points” means the difference between two percentages: going from <span class="num" data-entity="World" data-year="1870">19</span>% to <span class="num" data-entity="World" data-year="1900">21</span>% is a rise of <span class="num" data-diff="World|1870|World|1900">2</span> points.</p>
+    <div class="ws-name">
+      <p><span>Name</span><span class="ws-fill"></span></p>
+      <p><span>Class</span><span class="ws-fill"></span></p>
+      <p><span>Date</span><span class="ws-fill"></span></p>
+    </div>
+  </header>
+
+  <section class="ws-part" aria-labelledby="part-a">
+    <h2 class="ws-part__title" id="part-a">Part A: Read the chart</h2>
+    <figure class="ws-figure">
+      <figcaption class="ws-figure__title">Share of the world’s adults who can read and write, <span class="num" data-year-of="World|1820">1820</span> to <span class="num" data-year-of="World|2024">2024</span></figcaption>
+      <svg class="ws-chart" id="ws-chart" role="img" aria-labelledby="ws-chart-desc" viewBox="0 0 640 300"></svg>
+      <p class="ws-figure__note" id="ws-chart-desc">Line chart of the world share. Dots mark estimates. A dashed line means there are no estimates for a long stretch. The table in Part B lists key values.</p>
+    </figure>
+    <ol class="ws-questions">
+      <li class="ws-q"><p>About what share of the world’s adults could read and write in the first year on the chart?</p><div class="ws-lines" aria-hidden="true"><span></span></div><p class="ws-answer"><span class="ws-answer__tag">Answer:</span> <span class="num" data-entity="World" data-year="1820">12</span>%.</p></li>
+      <li class="ws-q"><p>Find the decade where the line is almost flat. Which decade is it, and what are the values at each end?</p><div class="ws-lines" aria-hidden="true"><span></span></div><p class="ws-answer"><span class="ws-answer__tag">Answer:</span> The <span class="num" data-year-of="World|1920">1920</span>s: from <span class="num" data-entity="World" data-year="1920">32</span>% to <span class="num" data-entity="World" data-year="1930">33</span>%.</p></li>
+      <li class="ws-q"><p>What happens to the line between <span class="num" data-year-of="World|1940">1940</span> and <span class="num" data-year-of="World|1950">1950</span>? Give both values.</p><div class="ws-lines" aria-hidden="true"><span></span></div><p class="ws-answer"><span class="ws-answer__tag">Answer:</span> It falls, from <span class="num" data-entity="World" data-year="1940">42</span>% to <span class="num" data-entity="World" data-year="1950">36</span>%.</p></li>
+      <li class="ws-q"><p>What is the first year on the chart when more than half of adults could read? Why can’t we tell the exact year the line passed half?</p><div class="ws-lines" aria-hidden="true"><span></span><span></span></div><p class="ws-answer"><span class="ws-answer__tag">Answer:</span> <span class="num" data-year-of="World|1975">1975</span> (<span class="num" data-entity="World" data-year="1975">65</span>%). The estimate before it is <span class="num" data-entity="World" data-year="1960">42</span>% in <span class="num" data-year-of="World|1960">1960</span>, with no estimates in between.</p></li>
+    </ol>
+  </section>
+
+  <section class="ws-part ws-part--break" aria-labelledby="part-b">
+    <h2 class="ws-part__title" id="part-b">Part B: Work with the numbers</h2>
+    <table class="ws-table">
+      <caption>Share of adults who can read and write, rounded to whole percentages</caption>
+      <thead><tr><th scope="col">Country or region</th><th scope="col" class="is-num">Year</th><th scope="col" class="is-num">Share</th></tr></thead>
+      <tbody>
+            <tr><th scope="row">World</th><td class="is-num"><span class="num" data-year-of="World|1820">1820</span></td><td class="is-num"><span class="num" data-entity="World" data-year="1820">12</span>%</td></tr>
+            <tr><th scope="row">World</th><td class="is-num"><span class="num" data-year-of="World|1870">1870</span></td><td class="is-num"><span class="num" data-entity="World" data-year="1870">19</span>%</td></tr>
+            <tr><th scope="row">World</th><td class="is-num"><span class="num" data-year-of="World|1900">1900</span></td><td class="is-num"><span class="num" data-entity="World" data-year="1900">21</span>%</td></tr>
+            <tr><th scope="row">World</th><td class="is-num"><span class="num" data-year-of="World|1950">1950</span></td><td class="is-num"><span class="num" data-entity="World" data-year="1950">36</span>%</td></tr>
+            <tr><th scope="row">World</th><td class="is-num"><span class="num" data-year-of="World|2000">2000</span></td><td class="is-num"><span class="num" data-entity="World" data-year="2000">81</span>%</td></tr>
+            <tr><th scope="row">World</th><td class="is-num"><span class="num" data-year-of="World|2024">2024</span></td><td class="is-num"><span class="num" data-entity="World" data-year="2024">88</span>%</td></tr>
+            <tr><th scope="row">India</th><td class="is-num"><span class="num" data-year-of="India|1901">1901</span></td><td class="is-num"><span class="num" data-entity="India" data-year="1901">6</span>%</td></tr>
+            <tr><th scope="row">India</th><td class="is-num"><span class="num" data-year-of="India|2024">2024</span></td><td class="is-num"><span class="num" data-entity="India" data-year="2024">78</span>%</td></tr>
+            <tr><th scope="row">Mexico</th><td class="is-num"><span class="num" data-year-of="Mexico|1900">1900</span></td><td class="is-num"><span class="num" data-entity="Mexico" data-year="1900">22</span>%</td></tr>
+            <tr><th scope="row">Mexico</th><td class="is-num"><span class="num" data-year-of="Mexico|2024">2024</span></td><td class="is-num"><span class="num" data-entity="Mexico" data-year="2024">96</span>%</td></tr>
+            <tr><th scope="row">Italy</th><td class="is-num"><span class="num" data-year-of="Italy|1901">1901</span></td><td class="is-num"><span class="num" data-entity="Italy" data-year="1901">52</span>%</td></tr>
+            <tr><th scope="row">Italy</th><td class="is-num"><span class="num" data-year-of="Italy|2019">2019</span></td><td class="is-num"><span class="num" data-entity="Italy" data-year="2019">99</span>%</td></tr>
+      </tbody>
+    </table>
+    <ol class="ws-questions" start="5">
+      <li class="ws-q"><p>By how many percentage points did world literacy rise from <span class="num" data-year-of="World|1820">1820</span> to <span class="num" data-year-of="World|1900">1900</span>?</p><div class="ws-lines" aria-hidden="true"><span></span></div><p class="ws-answer"><span class="ws-answer__tag">Answer:</span> <span class="num" data-diff="World|1820|World|1900">9</span> points (<span class="num" data-entity="World" data-year="1900">21</span>% minus <span class="num" data-entity="World" data-year="1820">12</span>%).</p></li>
+      <li class="ws-q"><p>By how many percentage points did it rise from <span class="num" data-year-of="World|1900">1900</span> to <span class="num" data-year-of="World|2000">2000</span>?</p><div class="ws-lines" aria-hidden="true"><span></span></div><p class="ws-answer"><span class="ws-answer__tag">Answer:</span> <span class="num" data-diff="World|1900|World|2000">60</span> points (<span class="num" data-entity="World" data-year="2000">81</span>% minus <span class="num" data-entity="World" data-year="1900">21</span>%).</p></li>
+      <li class="ws-q"><p>Which period saw the larger rise: <span class="num" data-year-of="World|1820">1820</span> to <span class="num" data-year-of="World|1900">1900</span>, or <span class="num" data-year-of="World|1900">1900</span> to <span class="num" data-year-of="World|2000">2000</span>?</p><div class="ws-lines" aria-hidden="true"><span></span></div><p class="ws-answer"><span class="ws-answer__tag">Answer:</span> <span class="num" data-year-of="World|1900">1900</span> to <span class="num" data-year-of="World|2000">2000</span>.</p></li>
+      <li class="ws-q"><p>How many points did India rise between <span class="num" data-year-of="India|1901">1901</span> and <span class="num" data-year-of="India|2024">2024</span>? How many did Mexico rise between <span class="num" data-year-of="Mexico|1900">1900</span> and <span class="num" data-year-of="Mexico|2024">2024</span>? Which rose more?</p><div class="ws-lines" aria-hidden="true"><span></span><span></span></div><p class="ws-answer"><span class="ws-answer__tag">Answer:</span> India <span class="num" data-diff="India|1901|India|2024">72</span> points, Mexico <span class="num" data-diff="Mexico|1900|Mexico|2024">74</span> points. Mexico rose more, even though India started lower.</p></li>
+      <li class="ws-q"><p>In <span class="num" data-year-of="World|2024">2024</span>, how many points below the world figure was India?</p><div class="ws-lines" aria-hidden="true"><span></span></div><p class="ws-answer"><span class="ws-answer__tag">Answer:</span> <span class="num" data-diff="India|2024|World|2024">10</span> points (<span class="num" data-entity="World" data-year="2024">88</span>% minus <span class="num" data-entity="India" data-year="2024">78</span>%).</p></li>
+    </ol>
+  </section>
+
+  <section class="ws-part ws-part--break" aria-labelledby="part-c">
+    <h2 class="ws-part__title" id="part-c">Part C: Think about the data</h2>
+    <ol class="ws-questions" start="10">
+      <li class="ws-q"><p>The world line dips between <span class="num" data-year-of="World|1940">1940</span> and <span class="num" data-year-of="World|1950">1950</span>. Give two reasons a dip could appear in the data even if people didn’t lose the ability to read.</p><div class="ws-lines" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div><p class="ws-answer"><span class="ws-answer__tag">Answer:</span> Answers vary. Strong answers name two of these: the estimates come from different sources; early records often counted anyone who could sign their name; the age groups counted changed; mid-century figures were reported as ranges; some countries had no census.</p></li>
+      <li class="ws-q"><p>Write a claim about how literacy changed between <span class="num" data-year-of="World|1820">1820</span> and <span class="num" data-year-of="World|2024">2024</span>. Use two numbers from this worksheet as evidence.</p><div class="ws-lines" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div><p class="ws-answer"><span class="ws-answer__tag">Answer:</span> Answers vary. Example: “Reading went from rare to common: <span class="num" data-entity="World" data-year="1820">12</span>% of adults could read in <span class="num" data-year-of="World|1820">1820</span> and <span class="num" data-entity="World" data-year="2024">88</span>% in <span class="num" data-year-of="World|2024">2024</span>.”</p></li>
+    </ol>
+  </section>
+
+  <section class="ws-part ws-part--break" aria-labelledby="part-d">
+    <h2 class="ws-part__title" id="part-d">Part D: Group comparison</h2>
+    <p class="ws-lede">Open the link your teacher gives you. It shows the explore step with your group’s countries. Hover over or tap a dot to read its exact value.</p>
+    <div class="ws-boxes">
+      <div class="ws-box"><h3>Our countries</h3><div class="ws-lines" aria-hidden="true"><span></span><span></span></div></div>
+      <div class="ws-box"><h3>First value for each country, and its year</h3><div class="ws-lines" aria-hidden="true"><span></span><span></span><span></span></div></div>
+      <div class="ws-box"><h3>Latest value for each country, and its year</h3><div class="ws-lines" aria-hidden="true"><span></span><span></span><span></span></div></div>
+      <div class="ws-box"><h3>The biggest change we noticed</h3><div class="ws-lines" aria-hidden="true"><span></span><span></span><span></span></div></div>
+      <div class="ws-box"><h3>A gap, dip or jump in the data, and what might explain it</h3><div class="ws-lines" aria-hidden="true"><span></span><span></span><span></span></div></div>
+      <div class="ws-box"><h3>One question we’d research next</h3><div class="ws-lines" aria-hidden="true"><span></span><span></span><span></span></div></div>
+    </div>
+    <p class="ws-answer"><span class="ws-answer__tag">Answer:</span> Answers depend on each group’s countries. Check values against the chart in the story: hovering over or tapping a dot shows its exact value.</p>
+  </section>
+
+  <footer class="ws-foot">
+    <p>Data: UNESCO and other sources, with major processing by Our World in Data. Literate and illiterate world population. Licensed under CC BY 4.0. A Tideline Learning Studio worksheet.</p>
+  </footer>
+</main>
+
+<script src="data/literacy.js"></script>
+<script src="literacy-core.js"></script>
+<script src="worksheet.js"></script>
+</body>
+</html>

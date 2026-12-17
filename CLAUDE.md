@@ -72,6 +72,6 @@ Save finished work to `main` unless told otherwise.
 ## This project: Two centuries of learning to read
 
 - The rules above are copied unchanged from the brand kit (github.com/jettonmeador/brand-kit). Project notes follow.
-- Every number on the page must come from `data/literacy.csv`. In the prose, wrap numbers in `<span class="num" data-entity=".." data-year="..">` or `data-year-of="Entity|Year"`. The script fills them from the data, and `node scripts/verify-numbers.cjs` fails if any of them, or any chart label or summary, doesn't match the CSV.
-- After changing the page, run `node scripts/check.cjs index.html` and `node scripts/verify-numbers.cjs`, then look at desktop and phone screenshots.
+- Every number on `index.html` and `worksheet.html` must come from `data/literacy.csv`. In the prose, wrap numbers in `<span class="num" data-entity=".." data-year="..">`, `data-year-of="Entity|Year"`, or `data-diff="Entity|Year|Entity|Year"` for a change in points (worked out from the rounded values). Numbers that aren't data (step numbers, ages, the license version) go in the `NOT_DATA` list in `scripts/verify-numbers.cjs`. The script fills them from the data, and `node scripts/verify-numbers.cjs` fails if any of them, or any chart label or summary, doesn't match the CSV.
+- After changing the page, run `node scripts/check.cjs index.html worksheet.html` and `node scripts/verify-numbers.cjs`, then look at desktop and phone screenshots. After changing the worksheet, print it to PDF on Letter and A4 and check it is still 4 pages.
 - To refresh the data, replace the files in `data/raw/`, run `node scripts/build-data.cjs` and `node scripts/fill-numbers.cjs`, then check the step text still says something true.
