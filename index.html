@@ -30,7 +30,7 @@
     <h1 id="title" class="tl-h1">Two centuries of <em>learning to read</em></h1>
     <hr class="tl-accent-rule">
     <p class="tl-lead">Not long ago, most adults in the world couldn’t read. Scroll to see how that changed, then explore any country yourself.</p>
-    <p class="tl-small intro__note">Each figure is the share of adults (age 15 and over) who can read and write. Hover over or tap any dot on the chart for its exact value. Data: Our World in Data, CC BY 4.0. <a href="#about">About the data</a></p>
+    <p class="tl-small intro__note">Each figure is an estimate of the share of adults who can read and write. Recent figures count adults 15 and over; older records used different ages and definitions. Hover over or tap any dot on the chart for its exact value. Data: Our World in Data, CC BY 4.0. <a href="#about">About the data</a></p>
   </section>
 
   <div class="story" id="story">
@@ -39,7 +39,7 @@
         <h2 id="chart-title" class="chart-head__title">Share of adults who can read and write</h2>
         <button type="button" class="tl-btn tl-btn--secondary tl-btn--sm" id="table-toggle" aria-expanded="false" aria-controls="table-panel">Show table</button>
       </div>
-      <div class="chart" id="chart" tabindex="0" role="group" aria-label="Chart points" aria-describedby="chart-hint">
+      <div class="chart" id="chart" tabindex="0" role="group" aria-label="Literacy chart: use the arrow keys to read exact values" aria-describedby="chart-hint">
         <svg id="chart-svg" aria-hidden="true" focusable="false"></svg>
         <div class="chart-tip" id="chart-tip" hidden></div>
       </div>
@@ -58,6 +58,7 @@
           <h2 id="s1-h" class="tl-card__title">Reading was rare</h2>
           <p class="big-number" aria-hidden="true"><span class="num" data-entity="World" data-year="1820">12</span>%</p>
           <p>In <span class="num" data-year-of="World|1820">1820</span>, an estimated <span class="num" data-entity="World" data-year="1820">12</span>% of the world’s adults could read and write. Most people lived their whole lives without reading a book, a letter or a sign.</p>
+          <p class="tl-small">Why “estimated”? No one tested every adult in <span class="num" data-year-of="World|1820">1820</span>. Historians piece these figures together from sources such as old censuses, school records and counts of people who could sign their name.</p>
         </div>
       </section>
 
@@ -80,7 +81,7 @@
           <ul class="turns">
             <li><strong>A pause.</strong> Between <span class="num" data-year-of="World|1920">1920</span> and <span class="num" data-year-of="World|1930">1930</span> the line barely moves, from <span class="num" data-entity="World" data-year="1920">32</span>% to <span class="num" data-entity="World" data-year="1930">33</span>%.</li>
             <li><strong>A dip to question.</strong> The line falls from <span class="num" data-entity="World" data-year="1940">42</span>% in <span class="num" data-year-of="World|1940">1940</span> to <span class="num" data-entity="World" data-year="1950">36</span>% in <span class="num" data-year-of="World|1950">1950</span>. Early records often counted anyone who could sign their name, and definitions changed over time, so this dip may come from how literacy was counted rather than a real fall.</li>
-            <li><strong>A clear majority.</strong> By <span class="num" data-year-of="World|1975">1975</span>, <span class="num" data-entity="World" data-year="1975">65</span>% of adults could read.</li>
+            <li><strong>A clear majority.</strong> By <span class="num" data-year-of="World|1975">1975</span>, <span class="num" data-entity="World" data-year="1975">65</span>% of adults could read. Treat the size of this jump with care too: there are no world estimates between <span class="num" data-year-of="World|1960">1960</span> and <span class="num" data-year-of="World|1975">1975</span>, and the world figures switch to a different source, UNESCO, around then. Part of the rise from <span class="num" data-entity="World" data-year="1960">42</span>% may come from that switch.</li>
           </ul>
           <p>Since <span class="num" data-year-of="World|2000">2000</span>, when the share was <span class="num" data-entity="World" data-year="2000">81</span>%, gains have slowed as it gets closer to the top.</p>
         </div>
@@ -107,6 +108,10 @@
             <h3 class="picked__title" id="picked-h">On the chart</h3>
             <ul class="picked__list" id="picked" aria-labelledby="picked-h"></ul>
             <p class="tl-small picked__empty" id="picked-empty" hidden>No countries picked yet. The chart shows the world line only.</p>
+            <div class="tl-callout coverage-note" id="coverage-note" hidden>
+              <span class="tl-callout__title">Mind the gaps</span>
+              <p id="coverage-text"></p>
+            </div>
           </div>
 
           <div class="share">
@@ -121,7 +126,7 @@
 
           <div class="tl-field picker">
             <label class="tl-label-text" for="country-search">Search countries</label>
-            <p class="tl-hint" id="search-hint">Type to filter the list, then check a box to add a country.</p>
+            <p class="tl-hint" id="search-hint">Type to filter the list, then check a box to add a country. The years beside each name show when its estimates start and end.</p>
             <input class="tl-input" type="search" id="country-search" autocomplete="off" aria-describedby="search-hint picker-status" aria-controls="country-list">
           </div>
           <p class="tl-small picker__status" id="picker-status" aria-live="polite"></p>
@@ -139,7 +144,7 @@
       <span class="tl-label">For teachers</span>
       <h2 id="teachers-h" class="tl-h2">Teaching with this story</h2>
       <hr class="tl-accent-rule">
-      <p class="tl-lead">Made for high school world history and for teacher professional development. Plan on one class period: the story together, then the activity in groups, then a short share-out.</p>
+      <p class="tl-lead">Made for high school world history and for teacher professional development. Plan on about one class period: the story together, then the worksheet, then the activity in groups and a short share-out. The <a href="pilot.html">pilot plan</a> has a minute-by-minute outline, what to prepare and what to watch for.</p>
 
       <div class="teachers__grid">
         <div class="tl-card teachers__card">
@@ -149,7 +154,7 @@
             <li>describe how the share of adults who can read changed from <span class="num" data-year-of="World|1820">1820</span> to <span class="num" data-year-of="World|2024">2024</span>, using numbers from the chart as evidence</li>
             <li>compare how countries that started in different places changed over time</li>
             <li>explain why changes in how literacy was counted can make a line jump or dip</li>
-            <li>read a line chart with gaps, dashed lines and direct labels</li>
+            <li>read a line chart with gaps, dashed lines and labels at the end of each line</li>
           </ul>
         </div>
 
@@ -158,7 +163,7 @@
           <ol class="teachers__list">
             <li><strong>The starting point.</strong> In <span class="num" data-year-of="World|1820">1820</span>, <span class="num" data-entity="World" data-year="1820">12</span>% of adults could read. Who do you think those readers were, and what did they use reading for?</li>
             <li><strong>The 1800s.</strong> The line rose slowly before <span class="num" data-year-of="World|1900">1900</span>. What would a country need in place before most people could learn to read?</li>
-            <li><strong>The 1900s to today.</strong> Pick one turning point: the pause, the dip or the majority. What was happening in the world then that might help explain it?</li>
+            <li><strong>The 1900s to today.</strong> Pick one turning point: the pause, the dip or the majority. What was happening in the world then that might help explain it? <em>Teacher note:</em> for the dip and the big jump after it, steer students toward how literacy was counted, not only toward events like the Second World War.</li>
             <li><strong>Different starting lines.</strong> India started furthest back of the three countries. What could make one country’s climb faster than another’s?</li>
             <li><strong>Explore.</strong> Find a country whose line surprised you. What would you need to find out to explain it?</li>
           </ol>
@@ -173,10 +178,10 @@
             <li>Each group shares one finding and one question. As a class, look for patterns: who started where, who climbed fastest, and where the data has gaps.</li>
           </ol>
           <ul class="teachers__links">
-              <li><a href="index.html?countries=India,Sri%20Lanka,Pakistan#explore">Neighbors, different paths: India, Sri Lanka and Pakistan</a><span class="tl-small"> Sri Lanka was at <span class="num" data-entity="Sri Lanka" data-year="1901">26</span>% in <span class="num" data-year-of="Sri Lanka|1901">1901</span>, India at <span class="num" data-entity="India" data-year="1901">6</span>%.</span></li>
-              <li><a href="index.html?countries=Brazil,Portugal,Spain#explore">Old empires and their colonies: Brazil, Portugal and Spain</a><span class="tl-small"> In <span class="num" data-year-of="Brazil|1900">1900</span>, Brazil (<span class="num" data-entity="Brazil" data-year="1900">35</span>%) was ahead of Portugal (<span class="num" data-entity="Portugal" data-year="1900">27</span>%).</span></li>
-              <li><a href="index.html?countries=Vietnam,Indonesia,Iran#explore">Fast change after <span class="num" data-year-of="Vietnam|1950">1950</span>: Vietnam, Indonesia and Iran</a><span class="tl-small"> All three were at or below <span class="num" data-entity="Vietnam" data-year="1950">18</span>% in <span class="num" data-year-of="Vietnam|1950">1950</span>.</span></li>
-              <li><a href="index.html?countries=Ethiopia,Nigeria,Mali#explore">Still climbing: Ethiopia, Nigeria and Mali</a><span class="tl-small"> Ethiopia started at <span class="num" data-entity="Ethiopia" data-year="1950">3</span>% in <span class="num" data-year-of="Ethiopia|1950">1950</span>. Mali’s latest figure is <span class="num" data-entity="Mali" data-year="2024">36</span>%.</span></li>
+              <li><a href="index.html?countries=India,Sri%20Lanka,Pakistan#explore">Neighbors, different paths: India, Sri Lanka and Pakistan</a><span class="tl-small"> Before 1947, “India” here means British India, which included today’s Pakistan and Bangladesh. Sri Lanka was at <span class="num" data-entity="Sri Lanka" data-year="1901">26</span>% in <span class="num" data-year-of="Sri Lanka|1901">1901</span>, India at <span class="num" data-entity="India" data-year="1901">6</span>%.</span></li>
+              <li><a href="index.html?countries=Brazil,Portugal,Spain#explore">Across the Atlantic: Brazil, Portugal and Spain</a><span class="tl-small"> In <span class="num" data-year-of="Brazil|1900">1900</span>, Brazil (<span class="num" data-entity="Brazil" data-year="1900">35</span>%) was ahead of Portugal (<span class="num" data-entity="Portugal" data-year="1900">27</span>%).</span></li>
+              <li><a href="index.html?countries=Vietnam,Indonesia,Iran#explore">Fast change after <span class="num" data-year-of="Vietnam|1950">1950</span>: Vietnam, Indonesia and Iran</a><span class="tl-small"> All three were at or below <span class="num" data-entity="Vietnam" data-year="1950">18</span>% in <span class="num" data-year-of="Vietnam|1950">1950</span>. The <span class="num" data-year-of="Vietnam|1950">1950</span> figures are midpoints of rough ranges, which is why several countries share the same value.</span></li>
+              <li><a href="index.html?countries=Ethiopia,Nigeria,Mali#explore">Still climbing: Ethiopia, Nigeria and Mali</a><span class="tl-small"> Ethiopia started at <span class="num" data-entity="Ethiopia" data-year="1950">3</span>% in <span class="num" data-year-of="Ethiopia|1950">1950</span>. Mali’s latest figure is <span class="num" data-entity="Mali" data-year="2024">36</span>%. Watch for Nigeria’s drop from <span class="num" data-entity="Nigeria" data-year="2006">70</span>% in <span class="num" data-year-of="Nigeria|2006">2006</span> to <span class="num" data-entity="Nigeria" data-year="2016">58</span>% in <span class="num" data-year-of="Nigeria|2016">2016</span>, and ask the group what could cause it.</span></li>
           </ul>
           <p class="tl-small">To make your own link, pick countries in the explore step and use Copy link.</p>
         </div>
@@ -188,36 +193,10 @@
             <a class="tl-btn tl-btn--primary" href="worksheet.html">Open the worksheet</a>
             <a class="tl-btn tl-btn--secondary" href="worksheet.html?answers=1">Open the answer key</a>
           </div>
+          <p class="tl-small">The answer key is for teachers. The student worksheet doesn’t link to it, so don’t project this section while students work.</p>
         </div>
       </div>
 
-      <details class="answer-key" id="answer-key">
-        <summary>Show the worksheet answer key</summary>
-        <div class="answer-key__body">
-          <h3 class="answer-key__part">Part A: Read the chart</h3>
-          <ol class="answer-key__list">
-            <li><span class="num" data-entity="World" data-year="1820">12</span>%.</li>
-            <li>The <span class="num" data-year-of="World|1920">1920</span>s: the line goes from <span class="num" data-entity="World" data-year="1920">32</span>% in <span class="num" data-year-of="World|1920">1920</span> to <span class="num" data-entity="World" data-year="1930">33</span>% in <span class="num" data-year-of="World|1930">1930</span>.</li>
-            <li>It falls, from <span class="num" data-entity="World" data-year="1940">42</span>% in <span class="num" data-year-of="World|1940">1940</span> to <span class="num" data-entity="World" data-year="1950">36</span>% in <span class="num" data-year-of="World|1950">1950</span>.</li>
-            <li><span class="num" data-year-of="World|1975">1975</span> (<span class="num" data-entity="World" data-year="1975">65</span>%). The estimate before it is <span class="num" data-entity="World" data-year="1960">42</span>% in <span class="num" data-year-of="World|1960">1960</span>, and there are no estimates in between, so we can’t tell exactly when the line passed half.</li>
-          </ol>
-          <h3 class="answer-key__part">Part B: Work with the numbers</h3>
-          <ol class="answer-key__list" start="5">
-            <li><span class="num" data-diff="World|1820|World|1900">9</span> percentage points (<span class="num" data-entity="World" data-year="1900">21</span>% minus <span class="num" data-entity="World" data-year="1820">12</span>%).</li>
-            <li><span class="num" data-diff="World|1900|World|2000">60</span> percentage points (<span class="num" data-entity="World" data-year="2000">81</span>% minus <span class="num" data-entity="World" data-year="1900">21</span>%).</li>
-            <li><span class="num" data-year-of="World|1900">1900</span> to <span class="num" data-year-of="World|2000">2000</span>.</li>
-            <li>India rose <span class="num" data-diff="India|1901|India|2024">72</span> points and Mexico rose <span class="num" data-diff="Mexico|1900|Mexico|2024">74</span> points, so Mexico rose more, even though India started much lower.</li>
-            <li><span class="num" data-diff="India|2024|World|2024">10</span> percentage points (<span class="num" data-entity="World" data-year="2024">88</span>% minus <span class="num" data-entity="India" data-year="2024">78</span>%).</li>
-          </ol>
-          <h3 class="answer-key__part">Part C: Think about the data</h3>
-          <ol class="answer-key__list" start="10">
-            <li>Answers vary. Strong answers name two of these: the estimates come from different sources; early records often counted anyone who could sign their name; the age groups counted changed; the mid-century figures were reported as ranges and turned into single numbers; some countries had no census at all.</li>
-            <li>Answers vary. Example: “Reading went from rare to common: <span class="num" data-entity="World" data-year="1820">12</span>% of adults could read in <span class="num" data-year-of="World|1820">1820</span> and <span class="num" data-entity="World" data-year="2024">88</span>% in <span class="num" data-year-of="World|2024">2024</span>.” Look for a clear claim and two numbers that support it.</li>
-          </ol>
-          <h3 class="answer-key__part">Part D: Group comparison</h3>
-          <p>Answers depend on each group’s countries. Check values against the chart: hovering over or tapping a dot shows its exact value.</p>
-        </div>
-      </details>
     </div>
   </section>
 
@@ -227,6 +206,9 @@
         <h2 id="about-h" class="tl-h3">About the data</h2>
         <p>The world line and the country lines both come from Our World in Data’s <em>Literate and illiterate world population</em> dataset, last updated in May 2026. It combines estimates from OECD’s <em>How Was Life?</em> report, two mid-century UNESCO studies, and the UNESCO Institute for Statistics for recent decades.</p>
         <p>Early records often counted anyone who could sign their name, and the age groups counted varied. Recent figures count adults (15 and over) who can read and write a short, simple sentence about everyday life. That is basic literacy, not the reading needed for a job application.</p>
+        <p>Coverage changed too. Different countries were counted in different years, and some had no census at all. The <span class="num" data-year-of="World|1950">1950</span> country figures were first reported as rough ranges, and the dataset uses the middle of each range. The world line switches from one source to another between <span class="num" data-year-of="World|1960">1960</span> and <span class="num" data-year-of="World|1975">1975</span>, so part of the big jump in those years may come from the change of source. The world values for <span class="num" data-year-of="World|1880">1880</span> and <span class="num" data-year-of="World|1890">1890</span> sit on a straight line between <span class="num" data-year-of="World|1870">1870</span> and <span class="num" data-year-of="World|1900">1900</span>, so they look filled in rather than measured.</p>
+        <p>Some countries stop early or have only one estimate. Many wealthier countries stopped measuring basic literacy once nearly every adult could read, so the United States, the United Kingdom and Japan have nothing after <span class="num" data-year-of="United States|1950">1950</span>. The USSR and Russia are listed separately.</p>
+        <p>A change between two percentages is given in percentage points: going from <span class="num" data-entity="World" data-year="1870">19</span>% to <span class="num" data-entity="World" data-year="1900">21</span>% is a rise of <span class="num" data-diff="World|1870|World|1900">2</span> points.</p>
         <p>Sources don’t always agree with each other, so treat small year-to-year changes with care. Dots mark each estimate, except where there is one every year. Dashed lines join estimates that are more than 20 years apart. Figures in the text are rounded to whole percentages unless shown with a decimal; tables show one decimal place.</p>
         <p class="tl-small">Data: UNESCO and other sources, with major processing by Our World in Data. <a href="https://ourworldindata.org/grapher/literate-and-illiterate-world-population">Literate and illiterate world population</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="data/literacy.csv">Download the CSV used on this page</a>.</p>
       </div>

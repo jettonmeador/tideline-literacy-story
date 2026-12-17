@@ -4,7 +4,7 @@
   data/literacy.csv, so each page reads correctly even before its script
   runs (and when printed). Run after changing the data or the prose:
 
-    node scripts/fill-numbers.cjs                 # index.html and worksheet.html
+    node scripts/fill-numbers.cjs                 # index.html, worksheet.html and pilot.html
     node scripts/fill-numbers.cjs some-page.html
 
   Span types (the same rules as literacy-core.js):
@@ -39,7 +39,7 @@ function valueFor(attrs) {
   return { miss: 'span with no data attribute: ' + attrs };
 }
 
-const pages = process.argv.slice(2).length ? process.argv.slice(2) : ['index.html', 'worksheet.html'];
+const pages = process.argv.slice(2).length ? process.argv.slice(2) : ['index.html', 'worksheet.html', 'pilot.html'];
 let missing = 0;
 for (const rel of pages) {
   const file = path.join(root, rel);

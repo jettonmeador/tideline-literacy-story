@@ -21,6 +21,13 @@
   // ---------- Story states ----------
   const GAP_YEARS = 20; // estimates further apart than this are joined with a dashed line
   const firstYear = world[0].year, lastYear = world[world.length - 1].year;
+  // A country's estimates are "old" when the latest is more than 20 years before the world's latest:
+  // the same gap that makes a dashed line.
+  const OLD_GAP = 20;
+  function coverage(c) {
+    const pts = series.get(c), first = pts[0].year, last = pts[pts.length - 1].year;
+    return { n: pts.length, first, last, one: pts.length === 1, old: last < lastYear - OLD_GAP };
+  }
 
   const COMPARE = { highlight: 'India', others: ['Italy', 'Mexico'] };
   const explore = { picked: ['Brazil'], highlight: 'Brazil' };
@@ -60,8 +67,9 @@
       case 4: return `India (highlighted) rose from ${pct('India', 1901)} in 1901 to ${pct('India', 2024)} in 2024, Mexico from ${pct('Mexico', 1900)} in 1900 to ${pct('Mexico', 2024)} in 2024 and Italy from ${pct('Italy', 1901)} in 1901 to ${pct('Italy', 2019)} in 2019, while the world reached ${pct(WORLD, lastYear)} in ${lastYear}.`;
       default: {
         const parts = [];
-        if (s.highlight) parts.push(`${s.highlight} (highlighted) ${rangeText(s.highlight)}`);
-        s.others.forEach(c => parts.push(`${c} ${rangeText(c)}`));
+        const caveat = c => { const k = coverage(c); return k.one ? ' (its only estimate)' : k.old ? ' (its latest estimate)' : ''; };
+        if (s.highlight) parts.push(`${s.highlight} (highlighted) ${rangeText(s.highlight)}${caveat(s.highlight)}`);
+        s.others.forEach(c => parts.push(`${c} ${rangeText(c)}${caveat(c)}`));
         const w = `the world line, ${rangeText(WORLD)}`;
         if (!parts.length) return `The chart shows ${w}. Pick a country to compare.`;
         return `The chart shows ${w}, with ${parts.length > 1 ? parts.slice(0, -1).join(', ') + ' and ' + parts[parts.length - 1] : parts[0]}.`;
@@ -206,6 +214,9 @@
           const sp = el('tspan', { x: px, dy: i ? lineH - 1 : 0, class: i ? '' : 'chart-note__year' }, t);
           sp.textContent = ln;
         });
+        // Keep the note clear of the y-axis labels on narrow charts: slide it right if it would cross them.
+        const over_ = x(firstYear) + 4 - t.getBBox().x;
+        if (over_ > 0) [t, ...t.children].forEach(node => node.setAttribute('x', px + over_));
       });
     }
 
@@ -379,7 +390,10 @@
 
     return {
       setScene(next, W, H) {
-        const keep = active && scene[active.si] ? { name: scene[active.si].name, year: scene[active.si].pts[active.pi].year } : null;
+        // Keep the chosen dot through a resize, but not when the lines on the chart change.
+        const names = list => list.map(sr => sr.name).join('|');
+        const same = names(scene) === names(next.filter(sr => sr.pts.length));
+        const keep = same && active && scene[active.si] ? { name: scene[active.si].name, year: scene[active.si].pts[active.pi].year } : null;
         scene = next.filter(sr => sr.pts.length); size = [W, H];
         active = keep ? find(keep.name, keep.year) : null;
         draw(false);
@@ -480,7 +494,8 @@
     box.type = 'checkbox'; box.value = c;
     const name = document.createElement('span'); name.textContent = c;
     const meta = document.createElement('span'); meta.className = 'picker__meta';
-    meta.textContent = pts.length === 1 ? String(pts[0].year) : `${pts[0].year}–${pts[pts.length - 1].year}`;
+    const k = coverage(c);
+    meta.textContent = k.one ? `${k.last} only` : `${k.first}–${k.last}${k.old ? ', none since' : ''}`;
     label.append(box, name, meta);
     li.appendChild(label);
     box.addEventListener('change', () => {
@@ -512,13 +527,41 @@
     none.textContent = `No countries match “${search.value.trim()}”. Try another spelling.`;
   }
   search.addEventListener('input', filter);
+  // On phones the chart shrinks while the search box has focus (see story.css). Once it has,
+  // bring the box up under it, so it stays visible above the on-screen keyboard.
+  const phone = window.matchMedia('(max-width: 900px)');
+  search.addEventListener('focus', () => {
+    if (!phone.matches) return;
+    requestAnimationFrame(() => requestAnimationFrame(() => search.scrollIntoView({ block: 'start' })));
+  });
 
   function removeCountry(c) {
     explore.picked = explore.picked.filter(x => x !== c);
     if (explore.highlight === c) explore.highlight = explore.picked[0] || null;
   }
 
-  function syncExplore() {
+  // A titled note when a picked country has 1 estimate or only old ones, so a short line isn't read as "no change".
+  const covBox = document.getElementById('coverage-note');
+  const covText = document.getElementById('coverage-text');
+  const list3 = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : a[0];
+  function coverageNote() {
+    const one = explore.picked.filter(c => coverage(c).one);
+    const old = explore.picked.filter(c => !coverage(c).one && coverage(c).old);
+    covBox.hidden = !one.length && !old.length;
+    if (covBox.hidden) return;
+    const parts = [];
+    if (one.length) parts.push(one.length === 1
+      ? `${one[0]} has only 1 estimate, from ${coverage(one[0]).last}, so it shows as a single dot.`
+      : `${list3(one)} each have only 1 estimate, so they show as single dots.`);
+    if (old.length) parts.push(old.length === 1
+      ? `${old[0]}: the estimates stop in ${coverage(old[0]).last}.`
+      : `The estimates stop early: ${list3(old.map(c => `${c} in ${coverage(c).last}`))}.`);
+    if (explore.picked.some(c => coverage(c).old)) parts.push('When a line stops, the data stops, not the change. Many wealthier countries stopped measuring basic literacy once nearly every adult could read. For others, there are no recent surveys in this dataset.');
+    else parts.push('With 1 estimate there’s no line, so we can’t see how the share changed.');
+    covText.textContent = parts.join(' ');
+  }
+
+  function syncExplore(quiet) {
     const full = explore.picked.length >= MAX;
     options.forEach(o => {
       const on = explore.picked.includes(o.c);
@@ -526,7 +569,7 @@
       o.box.disabled = full && !on;
       o.label.classList.toggle('is-disabled', full && !on);
     });
-    if (full) status.textContent = `${status.textContent} You’ve picked ${MAX} countries, the most the chart can show. Remove one to add another.`.trim();
+    if (full && !quiet) status.textContent = `${status.textContent} You’ve picked ${MAX} countries, the most the chart can show. Remove one to add another.`.trim();
 
     pickedList.textContent = '';
     pickedEmpty.hidden = explore.picked.length > 0;
@@ -541,6 +584,12 @@
       if (isHl) {
         const tag = document.createElement('span'); tag.className = 'tl-tag tl-tag--gold'; tag.textContent = 'Highlighted';
         name.appendChild(tag);
+      }
+      const k = coverage(c);
+      const note = (k.one || k.old) ? document.createElement('span') : null;
+      if (note) {
+        note.className = 'picked__note';
+        note.textContent = k.one ? `Only 1 estimate, from ${k.last}: a single dot, not a line.` : `The latest estimate is from ${k.last}.`;
       }
       const actions = document.createElement('span'); actions.className = 'picked__actions';
       if (!isHl) {
@@ -567,8 +616,10 @@
       });
       actions.appendChild(rb);
       li.append(name, actions);
+      if (note) li.appendChild(note);
       pickedList.appendChild(li);
     });
+    coverageNote();
     updateShare();
     if (activeStep === 5) apply(5, false);
   }
@@ -628,7 +679,7 @@
 
   // ---------- Start ----------
   const fromLink = readLink();
-  syncExplore();
+  syncExplore(true); // no "remove one" hint on arrival: the reader didn't pick these
   apply(1, false);
   if (fromLink) {
     // Arriving from a shared link: go straight to explore mode.

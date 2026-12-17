@@ -3,6 +3,9 @@
    Requires tokens.css and components.css. Tokens only: no raw colors.
    ===================================================================== */
 
+/* The hidden attribute always wins, even over a component's display value. */
+[hidden] { display: none !important; }
+
 /* ---------- Screen ---------- */
 .ws-toolbar { background: var(--tl-bg); border-bottom: var(--tl-border-hairline) solid var(--tl-border); }
 .ws-toolbar__inner {
@@ -90,6 +93,14 @@
    length here: custom properties don't reach the @page context. */
 @page { margin: 14mm 16mm; }
 
+/* ---------- Pilot plan (pilot.html shares this sheet) ---------- */
+.pilot__list { margin: 0 0 var(--tl-space-4); padding-left: var(--tl-space-5); max-width: var(--tl-width-text); }
+.pilot__list li { margin-bottom: var(--tl-space-2); }
+.pilot__note { margin: 0 0 var(--tl-space-3); max-width: var(--tl-width-text); }
+.pilot__table { max-width: var(--tl-width-text); }
+.pilot__table td { vertical-align: top; }
+.pilot__table td:first-child { font-variant-numeric: tabular-nums; font-weight: var(--tl-weight-semibold); }
+
 @media print {
   body.tl-base { background: var(--tl-color-surface); font-size: var(--tl-text-sm); }
   .ws-toolbar { display: none; }
@@ -110,7 +121,10 @@
   .ws-q { margin-bottom: var(--tl-space-3); }
   .ws-lines span { height: var(--tl-space-6); }
   .ws-table { break-inside: avoid; }
+  .pilot__list li { margin-bottom: var(--tl-space-1); }
+  .pilot .ws-part { break-inside: avoid; }
   .ws-answer { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .show-answers .ws-answer { margin-top: var(--tl-space-1); padding: var(--tl-space-1) var(--tl-space-2); font-size: var(--tl-text-xs); }
   .ws-chart__line, .ws-chart__dot { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   a { color: var(--tl-text); text-decoration: none; }
 }

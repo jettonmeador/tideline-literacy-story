@@ -2,8 +2,9 @@
 /*
   Number audit: every number on every page must come from data/literacy.csv.
 
-  Pages: index.html (the story and the For teachers section) and
-  worksheet.html (student and answer-key versions).
+  Pages: index.html (the story and the For teachers section),
+  worksheet.html (student and answer-key versions) and pilot.html (the
+  pilot plan; its lesson minutes are listed as page-only non-data numbers).
 
   1. Written numbers. Every <span class="num"> must name CSV rows, and its
      text must match:
@@ -52,7 +53,8 @@ const NOT_DATA = {
   '20': 'the rule for dashed lines: estimates more than 20 years apart',
   '1800s': 'decade name in a step heading', '1900s': 'decade name in a step heading',
   '2026': 'the dataset’s update date, May 2026 (from the source metadata)',
-  '4.0': 'the license name, CC BY 4.0'
+  '4.0': 'the license name, CC BY 4.0',
+  '1947': 'a date in history, not data: the end of British rule in India (teacher note on the India, Sri Lanka and Pakistan link)'
 };
 
 let failures = 0;
@@ -79,12 +81,21 @@ const PAGES = [
     file: 'index.html',
     marks: [['<body', 'Chart summary'], ['data-step="1"', 'Step 1 text'], ['data-step="2"', 'Step 2 text'], ['data-step="3"', 'Step 3 text'],
       ['data-step="4"', 'Step 4 text'], ['data-step="5"', 'Step 5 text'], ['id="teachers"', 'For teachers'],
-      ['class="teachers__links"', 'For teachers: activity links'], ['id="answer-key"', 'For teachers: answer key'], ['id="about"', 'About the data']]
+      ['class="teachers__links"', 'For teachers: activity links'], ['id="about"', 'About the data']]
   },
   {
     file: 'worksheet.html',
     marks: [['<body', 'Worksheet intro'], ['id="part-a"', 'Worksheet Part A'], ['id="part-b"', 'Worksheet Part B'],
       ['id="part-c"', 'Worksheet Part C'], ['id="part-d"', 'Worksheet Part D']]
+  },
+  {
+    file: 'pilot.html',
+    marks: [['<body', 'Pilot plan'], ['id="lesson"', 'Pilot plan: lesson outline'], ['id="watch"', 'Pilot plan: what to watch for']],
+    // Lesson timing and counts, not data.
+    notData: {
+      '10': 'pilot plan: minutes for a lesson segment', '50': 'pilot plan: total lesson minutes',
+      '100': 'pilot plan warm-up: “out of every 100 adults”'
+    }
   }
 ];
 
@@ -124,9 +135,10 @@ for (const pg of PAGES) {
     .replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '').replace(/<head>[\s\S]*?<\/head>/, '')
     .replace(/<span class="num"[^>]*>[^<]*<\/span>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;/g, ' ');
   const loose = [...new Set([...text.matchAll(/\d+(?:\.\d+)?s?/g)].map(m => m[0]))];
-  const bad = loose.filter(t => !(t in NOT_DATA));
+  const allowed = { ...NOT_DATA, ...(pg.notData || {}) };
+  const bad = loose.filter(t => !(t in allowed));
   bad.forEach(t => fail(`${pg.file}: "${t}" is written outside a data span and isn't on the non-data list`));
-  console.log(`  ${n} number spans checked. Non-data numbers in text: ${loose.filter(t => t in NOT_DATA).join(', ') || 'none'}`);
+  console.log(`  ${n} number spans checked. Non-data numbers in text: ${loose.filter(t => t in allowed).join(', ') || 'none'}`);
 }
 
 // ---------- 2 and 3. In the browser ----------
@@ -134,7 +146,8 @@ const AXIS = new Set(['0%', '25%', '50%', '75%', '100%', '1820', '1870', '1900',
 const STATES = [
   { step: 1, ents: ['World'] }, { step: 2, ents: ['World'] }, { step: 3, ents: ['World'] },
   { step: 4, ents: ['World', 'India', 'Italy', 'Mexico'] }, { step: 5, ents: ['World', 'Brazil'] },
-  { step: 5, ents: ['World', 'India', 'Sri Lanka', 'Pakistan'], query: '?countries=India,Sri%20Lanka,Pakistan', label: 'Step 5 (shared link)' }
+  { step: 5, ents: ['World', 'India', 'Sri Lanka', 'Pakistan'], query: '?countries=India,Sri%20Lanka,Pakistan', label: 'Step 5 (shared link)' },
+  { step: 5, ents: ['World', 'Japan', 'United States', 'India'], query: '?countries=Japan,United%20States,India', label: 'Step 5 (1 estimate and old estimates)' }
 ];
 const YEAR = /\b(1[89]\d\d|20\d\d)\b/g;
 
@@ -177,6 +190,15 @@ const YEAR = /\b(1[89]\d\d|20\d\d)\b/g;
     };
     got.svg.forEach(t => check(t, 'chart'));
     check(got.summary, 'summary');
+    const gaps = await page.evaluate(() => [...document.querySelectorAll('.picked__note')].map(n => [n.closest('li').querySelector('.picked__name > span:nth-child(2)').textContent, n.textContent])
+      .concat(document.getElementById('coverage-note').hidden ? [] : [['', document.getElementById('coverage-text').textContent]]));
+    for (const [c, t] of gaps) {
+      for (const m of t.matchAll(YEAR)) {
+        const pts = rows.filter(r => r.entity !== 'World' && (c ? r.entity === c : st.ents.includes(r.entity)));
+        if (!pts.some(r => r.year === +m[1])) fail(`${label} gap note: year ${m[1]} in "${t}" has no row`);
+        else if (c && m[1] != Math.max(...pts.map(r => r.year))) fail(`${label} gap note: ${c} latest year should be ${Math.max(...pts.map(r => r.year))}`);
+      }
+    }
 
     // Hover readouts: step through every dot of every line with the keyboard.
     await page.focus('#chart');
@@ -205,7 +227,9 @@ const YEAR = /\b(1[89]\d\d|20\d\d)\b/g;
   const metas = await page.$$eval('#country-list label', ls => ls.map(l => [l.querySelector('input').value, l.querySelector('.picker__meta').textContent]));
   metas.forEach(([c, t]) => {
     const pts = rows.filter(r => r.entity === c).sort((a, b) => a.year - b.year);
-    const want = pts.length === 1 ? String(pts[0].year) : `${pts[0].year}–${pts[pts.length - 1].year}`;
+    const worldLast = Math.max(...rows.filter(r => r.entity === 'World').map(r => r.year));
+    const old = pts[pts.length - 1].year < worldLast - 20;
+    const want = pts.length === 1 ? `${pts[0].year} only` : `${pts[0].year}–${pts[pts.length - 1].year}${old ? ', none since' : ''}`;
     if (t !== want) fail(`explore list: ${c} shows ${t}, CSV gives ${want}`);
   });
   console.log(`  ok   explore list: ${metas.length} year ranges match`);
@@ -252,12 +276,13 @@ const YEAR = /\b(1[89]\d\d|20\d\d)\b/g;
     '| Shown (points) | Where | From | To | Working |', '| --- | --- | --- | --- | --- |');
   [...derived.values()].forEach(d => out.push(`| ${d.shown} | ${[...d.where].join('; ')} | ${d.a.entity} ${d.a.year}, line ${d.a.line} | ${d.b.entity} ${d.b.year}, line ${d.b.line} | ${fmt(d.b.value)} − ${fmt(d.a.value)} |`));
   out.push('', '## Checked in the browser, not listed above', '',
-    `- Hover readouts: ${readouts} dots across 6 chart states, each matched to its CSV row at one decimal place.`,
+    `- Hover readouts: ${readouts} dots across 7 chart states, each matched to its CSV row at one decimal place.`,
     `- The explore list's year range for each of ${metas.length} countries and territories.`,
-    '- Explore mode can show any country in the CSV. Its labels, summary, readouts and table come from the rows at runtime; the default pick (Brazil) and a shared link (India, Sri Lanka, Pakistan) are checked.', '',
+    '- Explore mode can show any country in the CSV. Its labels, summary, readouts and table come from the rows at runtime; the default pick (Brazil) and a shared link (India, Sri Lanka, Pakistan) and a link with 1-estimate and old-estimate countries (Japan, United States) are checked, including the notes about gaps.', '',
     '## Numbers that are not data, by design', '',
     '- Axis scale labels: 0% to 100%, and year ticks that are all years with a world estimate.');
   Object.entries(NOT_DATA).forEach(([k, v]) => out.push(`- "${k}": ${v}.`));
+  PAGES.filter(pg => pg.notData).forEach(pg => Object.entries(pg.notData).forEach(([k, v]) => out.push(`- "${k}" (${pg.file} only): ${v}.`)));
   fs.mkdirSync(path.join(root, 'docs'), { recursive: true });
   fs.writeFileSync(path.join(root, 'docs/number-sources.md'), out.join('\n') + '\n');
   console.log(`\nWrote docs/number-sources.md (${used.size} CSV rows, ${derived.size} worked changes).`);

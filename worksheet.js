@@ -13,8 +13,8 @@
   const showAnswers = new URLSearchParams(location.search).get('answers') === '1';
   document.body.classList.toggle('show-answers', showAnswers);
   const toggle = document.getElementById('answers-toggle');
-  toggle.textContent = showAnswers ? 'Hide answers' : 'Show answers';
-  toggle.href = showAnswers ? 'worksheet.html' : 'worksheet.html?answers=1';
+  // Students never see a way to the answers: only the answer key links back to the student version.
+  toggle.hidden = !showAnswers;
   document.getElementById('print-btn').textContent = showAnswers ? 'Print answer key' : 'Print worksheet';
   if (showAnswers) {
     document.getElementById('ws-kind').textContent = 'Answer key';

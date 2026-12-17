@@ -8,34 +8,41 @@ Text and labels round to whole percentages (one decimal for values between 99.5 
 
 | Shown | Where | Entity | Year | Exact CSV value | CSV line |
 | --- | --- | --- | --- | --- | --- |
-| 1820 (year), 12% | Chart summary; Step 1 text; Step 2 text; For teachers; For teachers: answer key; Worksheet Part A; Worksheet Part A (answer key); Worksheet Part B; Worksheet Part B (answer key); Worksheet Part C; Worksheet Part C (answer key); Step 1 chart; Step 1 summary; Step 2 summary; Step 5 summary; Step 5 (shared link) summary | World | 1820 | 12.046689 | 2 |
-| 19%, 1870 (year) | Step 2 text; Worksheet intro; Worksheet Part B | World | 1870 | 18.740555 | 3 |
-| 21%, 1900 (year) | Step 2 text; For teachers; For teachers: answer key; Worksheet intro; Worksheet Part B; Worksheet Part B (answer key); Step 2 chart; Step 2 summary; Step 3 summary | World | 1900 | 21.404259 | 6 |
-| 1920 (year), 32% | Step 3 text; For teachers: answer key; Worksheet Part A (answer key); Step 3 chart | World | 1920 | 31.623163 | 8 |
-| 1930 (year), 33% | Step 3 text; For teachers: answer key; Worksheet Part A (answer key); Step 3 chart | World | 1930 | 32.52763 | 9 |
-| 42%, 1940 (year) | Step 3 text; For teachers: answer key; Worksheet Part A; Worksheet Part A (answer key); Worksheet Part C; Step 3 summary | World | 1940 | 41.879223 | 10 |
-| 36%, 1950 (year) | Step 3 text; For teachers: answer key; Worksheet Part A; Worksheet Part A (answer key); Worksheet Part B; Worksheet Part C; Step 3 chart; Step 3 summary | World | 1950 | 35.959377 | 11 |
-| 42%, 1960 (year) | For teachers: answer key; Worksheet Part A (answer key) | World | 1960 | 41.620377 | 12 |
-| 1975 (year), 65% | Step 3 text; For teachers: answer key; Worksheet Part A (answer key); Step 3 chart; Step 3 summary | World | 1975 | 65.42 | 13 |
-| 2000 (year), 81% | Step 3 text; For teachers: answer key; Worksheet Part B; Worksheet Part B (answer key) | World | 2000 | 81.12 | 38 |
-| 88%, 2024 (year) | Step 3 text; Step 4 text; For teachers; For teachers: answer key; Worksheet Part A; Worksheet Part B; Worksheet Part B (answer key); Worksheet Part C; Worksheet Part C (answer key); Step 3 chart; Step 3 summary; Step 4 chart; Step 4 summary; Step 5 chart; Step 5 summary; Step 5 (shared link) chart; Step 5 (shared link) summary | World | 2024 | 87.74 | 62 |
+| 1820 (year), 12% | Chart summary; Step 1 text; Step 2 text; For teachers; Worksheet Part A; Worksheet Part A (answer key); Worksheet Part B; Worksheet Part B (answer key); Worksheet Part C; Worksheet Part C (answer key); Pilot plan: lesson outline; Step 1 chart; Step 1 summary; Step 2 summary; Step 5 summary; Step 5 (shared link) summary; Step 5 (1 estimate and old estimates) summary | World | 1820 | 12.046689 | 2 |
+| 19%, 1870 (year) | Step 2 text; About the data; Worksheet intro; Worksheet Part B | World | 1870 | 18.740555 | 3 |
+| 1880 (year) | About the data | World | 1880 | 19.628456 | 4 |
+| 1890 (year) | About the data | World | 1890 | 20.516357 | 5 |
+| 21%, 1900 (year) | Step 2 text; For teachers; About the data; Worksheet intro; Worksheet Part A; Worksheet Part B; Worksheet Part B (answer key); Step 2 chart; Step 2 summary; Step 3 summary | World | 1900 | 21.404259 | 6 |
+| 1920 (year), 32% | Step 3 text; Worksheet Part A (answer key); Worksheet Part B; Step 3 chart | World | 1920 | 31.623163 | 8 |
+| 1930 (year), 33% | Step 3 text; Worksheet Part A (answer key); Worksheet Part B; Step 3 chart | World | 1930 | 32.52763 | 9 |
+| 42%, 1940 (year) | Step 3 text; Worksheet Part A; Worksheet Part A (answer key); Worksheet Part B; Worksheet Part C; Pilot plan: what to watch for; Step 3 summary | World | 1940 | 41.879223 | 10 |
+| 36%, 1950 (year) | Step 3 text; About the data; Worksheet Part A; Worksheet Part A (answer key); Worksheet Part B; Worksheet Part C; Worksheet Part C (answer key); Pilot plan: what to watch for; Step 3 chart; Step 3 summary | World | 1950 | 35.959377 | 11 |
+| 1960 (year), 42% | Step 3 text; About the data; Worksheet Part A (answer key); Worksheet Part B | World | 1960 | 41.620377 | 12 |
+| 1975 (year), 65% | Step 3 text; About the data; Worksheet Part A (answer key); Step 3 chart; Step 3 summary | World | 1975 | 65.42 | 13 |
+| 2000 (year), 81% | Step 3 text; Worksheet Part B; Worksheet Part B (answer key) | World | 2000 | 81.12 | 38 |
+| 88%, 2024 (year) | Step 3 text; Step 4 text; For teachers; Worksheet Part A; Worksheet Part B; Worksheet Part B (answer key); Worksheet Part C; Worksheet Part C (answer key); Step 3 chart; Step 3 summary; Step 4 chart; Step 4 summary; Step 5 chart; Step 5 summary; Step 5 (shared link) chart; Step 5 (shared link) summary; Step 5 (1 estimate and old estimates) chart; Step 5 (1 estimate and old estimates) summary | World | 2024 | 87.74 | 62 |
 | 1900 (year), 35% | For teachers: activity links; Step 5 summary | Brazil | 1900 | 34.7 | 199 |
 | 95% | Step 5 chart; Step 5 summary | Brazil | 2024 | 94.74 | 224 |
 | 3%, 1950 (year) | For teachers: activity links | Ethiopia | 1950 | 3 | 533 |
-| 6%, 1901 (year) | Step 4 text; For teachers: activity links; Worksheet Part B; Step 4 summary; Step 5 (shared link) summary | India | 1901 | 6.2 | 689 |
+| 6%, 1901 (year) | Step 4 text; For teachers: activity links; Worksheet Part B; Step 4 summary; Step 5 (shared link) summary; Step 5 (1 estimate and old estimates) summary | India | 1901 | 6.2 | 689 |
 | 1950 (year), 18% | Step 4 text; Step 5 (shared link) summary | India | 1950 | 17.5 | 693 |
 | 82%, 2023 (year) | Step 4 text | India | 2023 | 81.7 | 706 |
-| 78%, 2024 (year) | Step 4 text; For teachers: answer key; Worksheet Part B; Worksheet Part B (answer key); Step 4 chart; Step 4 summary; Step 5 (shared link) chart; Step 5 (shared link) summary | India | 2024 | 78.16254 | 707 |
+| 78%, 2024 (year) | Step 4 text; Worksheet Part B; Worksheet Part B (answer key); Step 4 chart; Step 4 summary; Step 5 (shared link) chart; Step 5 (shared link) summary; Step 5 (1 estimate and old estimates) chart; Step 5 (1 estimate and old estimates) summary | India | 2024 | 78.16254 | 707 |
 | 52%, 1901 (year) | Step 4 text; Worksheet Part B; Step 4 summary | Italy | 1901 | 51.8 | 757 |
 | 99%, 2019 (year) | Step 4 text; Worksheet Part B; Step 4 chart; Step 4 summary | Italy | 2019 | 99.35 | 765 |
+| 98% | Step 5 (1 estimate and old estimates) chart; Step 5 (1 estimate and old estimates) summary | Japan | 1950 | 97.5 | 768 |
 | 36% | For teachers: activity links | Mali | 2024 | 35.63 | 936 |
 | 1900 (year), 22% | Step 4 text; Worksheet Part B; Step 4 summary | Mexico | 1900 | 22.3 | 962 |
 | 96%, 2024 (year) | Step 4 text; Worksheet Part B; Step 4 chart; Step 4 summary | Mexico | 2024 | 95.55 | 992 |
+| 70%, 2006 (year) | For teachers: activity links | Nigeria | 2006 | 70.2 | 1081 |
+| 58%, 2016 (year) | For teachers: activity links | Nigeria | 2016 | 58.22 | 1082 |
 | 18% | Step 5 (shared link) summary | Pakistan | 1950 | 17.5 | 1114 |
 | 59% | Step 5 (shared link) chart; Step 5 (shared link) summary | Pakistan | 2021 | 58.86 | 1130 |
 | 27% | For teachers: activity links | Portugal | 1900 | 26.6 | 1218 |
 | 26%, 1901 (year) | For teachers: activity links; Step 5 (shared link) summary | Sri Lanka | 1901 | 26.4 | 1438 |
 | 93% | Step 5 (shared link) chart; Step 5 (shared link) summary | Sri Lanka | 2024 | 92.74 | 1458 |
+| 89% | Step 5 (1 estimate and old estimates) summary | United States | 1900 | 89.3 | 1621 |
+| 1950 (year), 97% | About the data; Pilot plan: what to watch for; Step 5 (1 estimate and old estimates) chart; Step 5 (1 estimate and old estimates) summary | United States | 1950 | 96.5 | 1626 |
 | 1950 (year), 18% | For teachers: activity links | Vietnam | 1950 | 17.5 | 1681 |
 
 ## Changes worked out from two rows
@@ -44,18 +51,18 @@ Each is the later whole-number value minus the earlier one, as a reader would wo
 
 | Shown (points) | Where | From | To | Working |
 | --- | --- | --- | --- | --- |
-| 9 | For teachers: answer key; Worksheet Part B (answer key) | World 1820, line 2 | World 1900, line 6 | 21 − 12 |
-| 60 | For teachers: answer key; Worksheet Part B (answer key) | World 1900, line 6 | World 2000, line 38 | 81 − 21 |
-| 72 | For teachers: answer key; Worksheet Part B (answer key) | India 1901, line 689 | India 2024, line 707 | 78 − 6 |
-| 74 | For teachers: answer key; Worksheet Part B (answer key) | Mexico 1900, line 962 | Mexico 2024, line 992 | 96 − 22 |
-| 10 | For teachers: answer key; Worksheet Part B (answer key) | India 2024, line 707 | World 2024, line 62 | 88 − 78 |
-| 2 | Worksheet intro | World 1870, line 3 | World 1900, line 6 | 21 − 19 |
+| 2 | About the data; Worksheet intro | World 1870, line 3 | World 1900, line 6 | 21 − 19 |
+| 9 | Worksheet Part B (answer key) | World 1820, line 2 | World 1900, line 6 | 21 − 12 |
+| 60 | Worksheet Part B (answer key) | World 1900, line 6 | World 2000, line 38 | 81 − 21 |
+| 72 | Worksheet Part B (answer key) | India 1901, line 689 | India 2024, line 707 | 78 − 6 |
+| 74 | Worksheet Part B (answer key) | Mexico 1900, line 962 | Mexico 2024, line 992 | 96 − 22 |
+| 10 | Worksheet Part B (answer key) | India 2024, line 707 | World 2024, line 62 | 88 − 78 |
 
 ## Checked in the browser, not listed above
 
-- Hover readouts: 392 dots across 6 chart states, each matched to its CSV row at one decimal place.
+- Hover readouts: 479 dots across 7 chart states, each matched to its CSV row at one decimal place.
 - The explore list's year range for each of 230 countries and territories.
-- Explore mode can show any country in the CSV. Its labels, summary, readouts and table come from the rows at runtime; the default pick (Brazil) and a shared link (India, Sri Lanka, Pakistan) are checked.
+- Explore mode can show any country in the CSV. Its labels, summary, readouts and table come from the rows at runtime; the default pick (Brazil) and a shared link (India, Sri Lanka, Pakistan) and a link with 1-estimate and old-estimate countries (Japan, United States) are checked, including the notes about gaps.
 
 ## Numbers that are not data, by design
 
@@ -67,7 +74,11 @@ Each is the later whole-number value minus the earlier one, as a reader would wo
 - "5": step labels ("of 5").
 - "15": the age definition, adults 15 and over (from the source description).
 - "20": the rule for dashed lines: estimates more than 20 years apart.
+- "1947": a date in history, not data: the end of British rule in India (teacher note on the India, Sri Lanka and Pakistan link).
 - "2026": the dataset’s update date, May 2026 (from the source metadata).
 - "1800s": decade name in a step heading.
 - "1900s": decade name in a step heading.
 - "4.0": the license name, CC BY 4.0.
+- "10" (pilot.html only): pilot plan: minutes for a lesson segment.
+- "50" (pilot.html only): pilot plan: total lesson minutes.
+- "100" (pilot.html only): pilot plan warm-up: “out of every 100 adults”.
